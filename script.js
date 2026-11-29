@@ -52,13 +52,16 @@ const CHRONOLOGICAL_CENTURIES = [
   "XXIe siècle"
 ];
 /* =========================================================================
-   Fusion des données POI (Volume 1 + Volume 2 + Volume 3)
+   Fusion des données POI (Volume 1 + Volume 2 + Volume 3 + Volume 4)
    ========================================================================= */
 if (typeof SPOTS_2 !== 'undefined' && Array.isArray(SPOTS_2)) {
   travelSpots.unshift(...SPOTS_2);
 }
 if (typeof SPOTS_3 !== 'undefined' && Array.isArray(SPOTS_3)) {
   travelSpots.unshift(...SPOTS_3);
+}
+if (typeof SPOTS_4 !== 'undefined' && Array.isArray(SPOTS_4)) {
+  travelSpots.unshift(...SPOTS_4);
 }
 /* =========================================================================
    Logique d'affichage, Globe 3D, Leaflet, Modales & Filtres
