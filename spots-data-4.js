@@ -7,6 +7,133 @@
 const SPOTS_4 = [
   // ▼ INSÉRER LES NOUVEAUX POI ICI (EN HAUT DE LA LISTE) ▼
 {
+    id: "munich_bmw_welt",
+    name: "Munich (München) - Le BMW Welt & Le Musée BMW (Olympiapark)",
+    country: "Allemagne",
+    continent: "Europe",
+    flag: "🇩🇪",
+    region_admin: "Bavière",
+    department: "Haute-Bavière",
+    subdiv: "Munich",
+    altitude: 511,
+    transport: "a_pied",
+    era_group: "contemporain",
+    era_label: "Architecture Contemporaine de Coop Himmelb(l)au (2007), Tour-Cylindre Historique & Histoire Automobile de Munich",
+    century: "XXIe siècle",
+    category: "musee",
+    counts: { musee: 1 },
+    lat: 48.17711,
+    lng: 11.55627,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczMu3eeODNdvQUCysYlD0quKBcfIvFCCfpgxkSpZAQVBr4N3L1FbgGNK1QohxcO2SyM9zgCSYqFlYdu7V4seCLSIYdXbXHhKc2HNS4s08gn0mXRFf1ubUtzDqaD1NMb-kPumdxK-ttiLZeAlJ0T5fdTDOg=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMPtOaV5ctEDmnyc-4OK-FYYGafFKuFPxlmXsuLHsv4kPDkjFrA9re817Qt5FRWWxNVLXWL7Mkhh4Uq_5I62YAJTqsGvC5OFLI-JcvP9T_ITuto7hi2qEKVwacySH7mPnjMwHKQJDkP7aFOPZHfwhz5vg=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOsGpPmBnwTsH2cIhYIYEJGhYoZi2yT7YdTDK2otdOlTDZMW0lTktGeDrEe5jnTG1zIuq1gkyhQ7-BfuR9MeIVwCcOxRGQ2a8Boka_AVOQCVEEgXz4-geOTWpvq1QeI_HenytJUjUpNiZY5I_MeTQ0b4A=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOuER1EBybOxhQc1QsQ2pXaw9VXjKb94QKiFSiAvBxT9yvmV19HvLBf9Fxz7DnUSO8Mo1F3xcDSgAXpLNjcULqVFVOx5hNbKVp9FY3jr0YhrYZuSvsbPdvjvtxbZtrm4QDcImFGJpKCt_BlpY4l7B4sqA=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "À la lisière septentrionale du parc olympique de Munich en Haute-Bavière, face au siège historique de la marque en forme de quatre cylindres, le BMW Welt et le Musée BMW composent un ensemble architectural emblématique de la vitalité industrielle et culturelle de la capitale bavaroise. Inauguré en 2007 selon les plans audacieux du cabinet Coop Himmelb(l)au, le BMW Welt déploie une gigantesque toiture en forme de nuage d'acier et de verre soutenue par un cône inversé, abritant espaces d'exposition, zones de livraison de véhicules et salles de conférences dans une atmosphère lumineuse et ouverte.\n\nJuste à côté, le musée et sa tour cylindrique emblématique retracent l'évolution technique, esthétique et sportive de BMW depuis ses origines dans l'aviation et la moto jusqu'aux automobiles contemporaines et aux prototypes d'avenir, illustrant le lien étroit entre ingénierie bavaroise et design moderne.",
+    visiter: "Découvrir sur le site de l'Olympiapark à Munich le BMW Welt pour observer sa toiture sculpturale d'acier et de verre, puis parcourir le Musée BMW pour suivre l'histoire technique et esthétique de la marque.",
+    link: ""
+  },
+  {
+    id: "munich_palaeontologisches_museum",
+    name: "Munich (München) - Le Musée de Paléontologie et de Géologie (Paläontologisches Museum - Maxvorstadt)",
+    country: "Allemagne",
+    continent: "Europe",
+    flag: "🇩🇪",
+    region_admin: "Bavière",
+    department: "Haute-Bavière",
+    subdiv: "Munich",
+    altitude: 520,
+    transport: "a_pied",
+    era_group: "contemporain",
+    era_label: "Collections Fossiles d'Allemagne du Sud (Solnhofen), Squelettes Préhistoriques & Histoire de la Terre au Cœur de Maxvorstadt",
+    century: "XXe siècle",
+    category: "musee",
+    counts: { musee: 1 },
+    lat: 48.14750,
+    lng: 11.56360,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczPPx98ym7j_TfD9BCgs6PD87KvXJc8H1j1GhD3kYCJ95L6v1OqkyCq9oEC_owyPhMk-HsISkSs4bTmDxv5qRJq7dCUrtUY1Q7BoA9383iMzLh_hRi8ZiFzPFBwy1nPPeYBbOoYOUIBt1Exy4ncKoCHbHA=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczNPEDzi-uxV0KSKCEITVaJ8MfQbRob2vFdQJERTochh-A9LTMdF_K9xSJuMr8Oy9Mhc9e0EnOeE82A632Xm4c5ltopnZgqYiWfDzPG2CmflHfs8fOul_RriWs__Iv6cho0FvmULircAMv1twoUjgAPjEQ=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPjnqxZTFwWBinFbOqhS3arXXqsBREioLk8qaenzptcyAhXXjZnzzmlEfieVogtcIVWPlI84UZo7ZC4EGxzsZ6gwuiVuJ_PfYa52uxCtGjo48PyoxBr0lgEi_FIrCHwU6mfENDtdZ5J-tAHtANSo2UCMQ=w613-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczO026xaZVu2F7Gbw2jhE9EMbt039m_l46lYhm5XWL3ZrOAm-QcBZYjkLcWMvxziYHe1ikbbPVTo2f317lD5aHNKQz3apDFNbNm4UD-eeOcZg3uWHl_kwmJLoq53LYnEsYCJ9SpMsnEe-zzHF9BZQscp3g=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "Au cœur du quartier universitaire et muséal de la Maxvorstadt à Munich en Haute-Bavière, le Musée de Paléontologie et de Géologie (Paläontologisches Museum) réunit d'exceptionnelles collections de fossiles et de vertébrés anciens issues notamment des célèbres calcaires lithographiques de Solnhofen en Bavière. Les salles présentent des squelettes montés impressionnants — reptiles marins du Jurassique tels qu'ichthyosaures et plésiosaures, dinosaures, grands mammifères du Quaternaire et spécimens illustrant l'histoire du vivant — dans un cadre scientifique sobre et didactique.\n\nCet établissement précieux offre un voyage captivant à travers les ères géologiques et l'évolution des faunes anciennes, complétant idéalement les grandes institutions culturelles et scientifiques de Munich.",
+    visiter: "Visiter le Musée de Paléontologie dans le quartier de la Maxvorstadt à Munich pour observer les squelettes fossiles de reptiles marins et de vertébrés anciens ainsi que les riches collections issues des gisements bavarois.",
+    link: ""
+  },
+  {
+    id: "munich_alte_pinakothek",
+    name: "Munich (München) - L'Ancienne Pinacothèque (Alte Pinakothek - Chefs-d'Œuvre de la Peinture Européenne)",
+    country: "Allemagne",
+    continent: "Europe",
+    flag: "🇩🇪",
+    region_admin: "Bavière",
+    department: "Haute-Bavière",
+    subdiv: "Munich",
+    altitude: 520,
+    transport: "a_pied",
+    era_group: "contemporain",
+    era_label: "Palais Muséal Néo-Classique de Leo von Klenze (1826-1836) dans le Kunstareal, Dürer, Raphaël, Rubens, Rembrandt & Impressionnistes",
+    century: "XIXe siècle",
+    category: "musee",
+    counts: { musee: 1 },
+    lat: 48.14844,
+    lng: 11.56981,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczNbxulInOSSyJK3DnDgosGQoi3I1AMHq8guERR9KdsDVgNoh6aDYC0snycTltdblQnU0SfwEmYeEiTlL-_0fdSF60Sdp4_tvX3N3Rq_g_bLE7kmLjx0g9PaJJsybaLKQh8Lj8vtJqHzXf8WO7XL4WYZdw=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczN1BN9ScmuFMmGaJkvvWXmVwlmGL-Ao6Xq5MNehXjARx9-WqfxMDAUH_bqnizlklNpsRdhKhUci2xDDiVJ3EIoSWfdQhKPO3CcshLnucWaZURn8rqY6dDb-q8CA4Hg0BMZ2drNM2xeBCg47q3HYY13O-Q=w693-h919-s-no-gm?authuser=0",
+        caption: "Albrecht Dürer - Autoportrait (1500)"
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczNa7_gqHWsUmMW86uQLKuuey1PF02SNCLKGukCssdFydusCJgqnaLmjm8wP1TXBCaB_jL2ocFtOv-vTFNbZBws0aMWbBM227AcAohi5O113F-rqy1uTmGpDrQ6q8cqYXaT_bskW3WY_7DWykbbjgBFxgg=w1219-h919-s-no-gm?authuser=0",
+        caption: "Paul Gauguin - Nativité (1896)"
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczP_FqvZpQor45SAbQwLK2su1jKgXPDbaS_Nzew3_qWH9ggLw1GVx2crF5QhrXXrRdGLGfSmiufMnCMLgdK0r2dYM23KC3xye5iHfgGA4ecngS532r7XjSmvZjz97RW6rMxMkEAlZMquuSa-Dk06l7LDFg=w1236-h919-s-no-gm?authuser=0",
+        caption: "Édouard Manet - Le Déjeuner dans l'atelier (1868)"
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOzgK2CWqyUIOinhsHP-JscvB5YB64xMe08IjYb_E45z-yk5enYfhnm_vCiSsI6RpHRJIHzfXKqEUk1HzebjzB5hllDET6PGmi4GIkMujtGWrEjUn2e-nwJqt6arcLxo6u9NnvsuSNBiSx4MzGwK0eR0w=w689-h919-s-no-gm?authuser=0",
+        caption: "Vincent van Gogh - Tournesols (1888)"
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczNfv-WJl_NE8KAv2P-bY_iiDz0vu9cwwOUWT5hp5kWfq40qtg0Cy8eyAY1JtJ0GRZoWxPeBQXrL5wiUdMDsp1S9N-jnLLocecik_-GGzvpV5HPoiseazRoM5Q5-Rm_ZaPNRnbK7k8cyoc7LJxjWYl4WSA=w662-h919-s-no-gm?authuser=0",
+        caption: "Raphaël - Sainte Famille Canigiani (1506)"
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMrx_D4VNxEKdcRYsiV0utuYZrgQOVNSeu_G5wncTFCEBgWMY5R4ZUCGC5uAm8O7d1yqIA9o6yNJRYtxe4JVe61Tqq-TWKy7y5ccWWmb6_2zRWcfkzZEaaRlQWcq_Am3R7tan0dChuaSjgMAZCmiq2dsg=w654-h919-s-no-gm?authuser=0",
+        caption: "Léonard de Vinci - Madone à l'œillet (Madone de la Carnation, vers 1475)"
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczM6Tkmx77WxMewwqMnUHBf-obW7bG89miZu1FdjJ5ErJ-evbEDvBuxgDPI6Q80TTiMiRcmFvkwQ_Mnr8PUWnG_NRqUYupPyGMPOj66eDtjG8cw-hJNEANhe8GHNA6HhSHuzLgUDAhmE95bXN_c0r4ZuwA=w820-h919-s-no-gm?authuser=0",
+        caption: "Rembrandt - Autoportrait (1629)"
+      }
+    ],
+    description: "Au cœur du quartier muséal de la Maxvorstadt à Munich en Haute-Bavière, l'Ancienne Pinacothèque (Alte Pinakothek) s'impose comme l'une des plus prestigieuses pinacothèques du monde et comme le modèle fondateur de l'architecture muséale européenne au XIXe siècle. Édifié entre 1826 et 1836 par Leo von Klenze sur commande du roi Louis Ier de Bavière pour abriter les riches collections picturales des Wittelsbach, cet imposant édifice en brique d'inspiration Renaissance italienne et palatiale ordonne ses galeries lumineuses et ses cabinets latéraux selon une logique chronologique et géographique exemplaire.\n\nSes salles réunissent des chefs-d'œuvre absolus de la peinture occidentale : l'Autoportrait de 1500 d'Albrecht Dürer, la Madone à l'œillet de Léonard de Vinci, la Sainte Famille Canigiani de Raphaël, les grands cycles et compositions de Rubens, l'Autoportrait de 1629 de Rembrandt, Le Déjeuner dans l'atelier d'Édouard Manet, les Tournesols de Vincent van Gogh et la Nativité de Paul Gauguin.",
+    visiter: "Parcourir les galeries de l'Ancienne Pinacothèque dans le quartier de la Maxvorstadt à Munich pour contempler les chefs-d'œuvre majeurs de Dürer, Léonard de Vinci, Raphaël, Rubens, Rembrandt, Manet, Van Gogh et Gauguin.",
+    link: ""
+  },
+   {
     id: "munich_residenz_palais_royal",
     name: "Munich (München) - La Résidence de Munich (Münchner Residenz - Palais des Wittelsbach)",
     country: "Allemagne",
