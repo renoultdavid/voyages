@@ -159,7 +159,7 @@ function openIslandSummaryCard(islandCluster) {
 
   title.innerText = `Île de ${islandCluster.islandName}`;
   location.querySelector('span').innerText = `${islandCluster.lat.toFixed(4)}°N, ${islandCluster.lng.toFixed(4)}°E (Moyenne)`;
-  
+
   desc.innerHTML = `
     Cette terre insulaire abrite <strong>${islandCluster.count} site${islandCluster.count > 1 ? 's majeurs' : ' majeur'}</strong> de vos voyages :
     <ul class="list-disc pl-4 mt-1.5 space-y-1">
@@ -438,8 +438,8 @@ function getHaversineDistanceKm(lat1, lon1, lat2, lon2) {
   const dLat = (lat2 - lat1) * Math.PI / 180;
   const dLon = (lon2 - lon1) * Math.PI / 180;
   const a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
-            Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
-            Math.sin(dLon / 2) * Math.sin(dLon / 2);
+    Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
+    Math.sin(dLon / 2) * Math.sin(dLon / 2);
   const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
   return Math.round(R * c);
 }
@@ -500,7 +500,7 @@ function initAdvancedFilterOptions() {
   if (!selectCountry || !selectCategory || !selectCentury || !selectIsland) return;
   if (selectCentury.children.length > 1) return;
 
-  const countries = Array.from(new Set(travelSpots.map(s => s.country))).sort((a,b) => a.localeCompare(b,'fr'));
+  const countries = Array.from(new Set(travelSpots.map(s => s.country))).sort((a, b) => a.localeCompare(b, 'fr'));
   countries.forEach(c => {
     const opt = document.createElement('option');
     opt.value = c;
@@ -522,7 +522,7 @@ function initAdvancedFilterOptions() {
     selectCentury.appendChild(opt);
   });
 
-  const uniqueIslands = Array.from(new Set(travelSpots.filter(s => s.is_island).map(s => s.island_name))).sort((a,b) => a.localeCompare(b,'fr'));
+  const uniqueIslands = Array.from(new Set(travelSpots.filter(s => s.is_island).map(s => s.island_name))).sort((a, b) => a.localeCompare(b, 'fr'));
   uniqueIslands.forEach(isl => {
     const opt = document.createElement('option');
     opt.value = isl;
@@ -1097,7 +1097,7 @@ function computeAllStatistics() {
     Object.keys(subdivData).sort().forEach(countryName => {
       const data = subdivData[countryName];
       const ref = COUNTRY_SUBDIV_TOTALS[countryName] || { type: "Régions", total: Math.max(data.regions.size, 10) };
-      
+
       const mainCount = data.regions.size;
       const mainPct = Math.min(100, Math.round((mainCount / ref.total) * 100));
 
@@ -1267,10 +1267,10 @@ function handleQuickSearch(query) {
 
   const matches = travelSpots.filter(s => {
     return s.name.toLowerCase().includes(q) ||
-           (s.region_admin && s.region_admin.toLowerCase().includes(q)) ||
-           (s.region && s.region.toLowerCase().includes(q)) ||
-           s.country.toLowerCase().includes(q) ||
-           (s.description && s.description.toLowerCase().includes(q));
+      (s.region_admin && s.region_admin.toLowerCase().includes(q)) ||
+      (s.region && s.region.toLowerCase().includes(q)) ||
+      s.country.toLowerCase().includes(q) ||
+      (s.description && s.description.toLowerCase().includes(q));
   }).slice(0, 7);
 
   resultsContainer.innerHTML = '';
@@ -1559,7 +1559,7 @@ function initGlobe() {
     console.warn("Ajustement du pixel ratio ignoré :", e);
   }
 
- const controls = myGlobe.controls();
+  const controls = myGlobe.controls();
   controls.autoRotate = false;
   controls.autoRotateSpeed = 0.5;
   controls.enableDamping = true;
@@ -1631,7 +1631,7 @@ function initLeafletMap(initialCenter = [27.2579, 33.8116], initialZoom = 10) {
       animate: true,
       animateAddingMarkers: false,
       chunkedLoading: true,
-      iconCreateFunction: function(cluster) {
+      iconCreateFunction: function (cluster) {
         const count = cluster.getChildCount();
         const heat = getClusterHeatStyle(count);
 
@@ -1748,7 +1748,7 @@ function updateLeafletDisplay() {
 
     const activeCatKey = getFirstActiveCategoryForSpot(spot);
     const cat = CATEGORIES[activeCatKey] || CATEGORIES[spot.category] || { color: '#06b6d4', icon: 'fa-location-dot' };
-    
+
     const customIcon = L.divIcon({
       className: 'custom-pin',
       html: `<div style="background-color: ${cat.color}; box-shadow: 0 0 8px ${cat.color};" class="w-6 h-6 rounded-full flex items-center justify-center text-white border-2 border-white shadow-lg cursor-pointer transform hover:scale-125 transition"><i class="fa-solid ${cat.icon} text-[10px]"></i></div>`,
@@ -1767,7 +1767,7 @@ function updateLeafletDisplay() {
     markersToAdd.push(marker);
   });
 
- if (typeof leafletMarkersGroup.addLayers === 'function') {
+  if (typeof leafletMarkersGroup.addLayers === 'function') {
     leafletMarkersGroup.addLayers(markersToAdd);
   } else {
     markersToAdd.forEach(m => leafletMarkersGroup.addLayer(m));
@@ -1789,7 +1789,7 @@ function setViewingMode(mode, targetCoords = null, targetZoom = null) {
   const btnRotate = document.getElementById('btn-toggle-rotate');
 
   if (mode === 'map') {
-    const fallbackMap = currentSelectedSpot 
+    const fallbackMap = currentSelectedSpot
       ? { lat: currentSelectedSpot.lat, lng: currentSelectedSpot.lng }
       : (activeCursorCoords || (typeof HOME_BASE !== 'undefined' ? { lat: HOME_BASE.lat, lng: HOME_BASE.lng } : { lat: 46.603354, lng: 1.888334 }));
     let lat = targetCoords ? targetCoords.lat : fallbackMap.lat;
@@ -1821,7 +1821,7 @@ function setViewingMode(mode, targetCoords = null, targetZoom = null) {
       }, 60);
     }
   } else {
-    const fallbackGlobe = currentSelectedSpot 
+    const fallbackGlobe = currentSelectedSpot
       ? { lat: currentSelectedSpot.lat, lng: currentSelectedSpot.lng }
       : (typeof HOME_BASE !== 'undefined' ? { lat: HOME_BASE.lat, lng: HOME_BASE.lng } : { lat: 46.603354, lng: 1.888334 });
     let lat = targetCoords ? targetCoords.lat : fallbackGlobe.lat;
@@ -1959,7 +1959,7 @@ function toggleCurrentSpotViewMode() {
       triggerManualMapSwitch();
     }
   } else {
-    const fallbackGlobe = currentSelectedSpot 
+    const fallbackGlobe = currentSelectedSpot
       ? { lat: currentSelectedSpot.lat, lng: currentSelectedSpot.lng, altitude: 0.65 }
       : (typeof HOME_BASE !== 'undefined' ? { lat: HOME_BASE.lat, lng: HOME_BASE.lng, altitude: 2.1 } : { lat: 46.603354, lng: 1.888334, altitude: 2.1 });
     closeSpotCard();
@@ -2080,8 +2080,8 @@ function updateGlobeDisplay() {
     const dLat = (spot.lat - (pov.lat || 0)) * Math.PI / 180;
     const dLng = (spot.lng - (pov.lng || 0)) * Math.PI / 180;
     const a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
-              Math.cos((pov.lat || 0) * Math.PI / 180) * Math.cos(spot.lat * Math.PI / 180) *
-              Math.sin(dLng / 2) * Math.sin(dLng / 2);
+      Math.cos((pov.lat || 0) * Math.PI / 180) * Math.cos(spot.lat * Math.PI / 180) *
+      Math.sin(dLng / 2) * Math.sin(dLng / 2);
     const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
     return c < (Math.PI / 2 + 0.1);
   });
@@ -2625,7 +2625,7 @@ function renderModalSpot(spot) {
   const modal = document.getElementById('poi-modal-viewer');
   if (!modal || !spot) return;
 
- const container = document.getElementById('poi-modal-container');
+  const container = document.getElementById('poi-modal-container');
   if (container) {
     container.className = "relative w-[98vw] max-w-[1700px] h-[96vh] bg-slate-900/95 border border-cyan-500/30 rounded-2xl shadow-[0_0_50px_rgba(6,182,212,0.25)] flex flex-col overflow-hidden text-slate-100";
   }
@@ -3262,7 +3262,7 @@ function updateLiveRadarPanel() {
         const leadSpot = c.spots[0] || {};
         const card = document.createElement('div');
         card.className = 'group relative rounded-xl overflow-hidden bg-slate-900/80 border border-slate-800/80 hover:border-cyan-400/80 transition-all duration-200 cursor-pointer p-2 shadow';
-        
+
         card.innerHTML = `
           <div class="flex items-center justify-between mb-1">
             <span class="text-xs font-bold text-white flex items-center gap-1.5 group-hover:text-cyan-300 transition-colors">
@@ -3281,8 +3281,8 @@ function updateLiveRadarPanel() {
   }
 
   // Un seul pays dans le champ (Régions ou Départements)
-  const isCloseZoom = (currentMode === 'map' && myLeafletMap && myLeafletMap.getZoom() >= 9) || 
-                      (currentMode === 'globe' && myGlobe && (myGlobe.pointOfView()?.altitude || 2) < 0.35);
+  const isCloseZoom = (currentMode === 'map' && myLeafletMap && myLeafletMap.getZoom() >= 9) ||
+    (currentMode === 'globe' && myGlobe && (myGlobe.pointOfView()?.altitude || 2) < 0.35);
 
   const groupKey = isCloseZoom ? 'subdiv' : 'department';
   const groupLabelFallback = isCloseZoom ? 'Commune' : 'Département / Région';
@@ -3303,7 +3303,7 @@ function updateLiveRadarPanel() {
 
       const item = document.createElement('div');
       item.className = 'group relative rounded-xl overflow-hidden bg-slate-900/80 border border-slate-800/80 hover:border-cyan-400/80 transition-all duration-200 cursor-pointer p-2 shadow';
-      
+
       item.innerHTML = `
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-1.5 min-w-0 pr-1">

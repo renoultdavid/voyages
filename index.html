@@ -1,19 +1,20 @@
 <!DOCTYPE html>
 <html lang="fr" class="h-full bg-slate-950 text-slate-100">
+
 <head>
   <!-- Pré-connexion et optimisation réseau pour Google Photos CDN -->
   <link rel="preconnect" href="https://lh3.googleusercontent.com" crossorigin>
   <link rel="dns-prefetch" href="https://lh3.googleusercontent.com">
 
   <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-MFL9VN8KZ2"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MFL9VN8KZ2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
 
-  gtag('config', 'G-MFL9VN8KZ2');
-</script>
+    gtag('config', 'G-MFL9VN8KZ2');
+  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Cockpit Voyage - Globe 3D & Carte Rando HD</title>
@@ -27,7 +28,8 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <!-- Leaflet MarkerCluster -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.Default.css" />
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.Default.css" />
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.js"></script>
   <!-- Globe.GL 3D Visualization -->
   <script src="https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js"></script>
@@ -44,6 +46,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
+
 <body class="relative w-full h-full bg-[#050608] font-sans antialiased text-slate-100 overflow-hidden">
 
   <!-- =========================================================================
@@ -53,13 +56,20 @@
     <div class="museum-insignia">
       <!-- Accueil général du site (Portail) -->
       <a href="../accueil/index.html" class="btn-header-nav" title="Accueil général du site">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+          <polyline points="9 22 9 12 15 12 15 22" />
+        </svg>
         <span>Portail</span>
       </a>
 
       <!-- Accueil interne (menu des 2 volets) -->
-      <button id="btn-back-hub" class="btn-header-nav" onclick="switchVoyagesView('view-hub')" title="Retour au menu des deux volets" hidden>
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="7" height="18" rx="1"/><rect x="14" y="3" width="7" height="18" rx="1"/></svg>
+      <button id="btn-back-hub" class="btn-header-nav" onclick="switchVoyagesView('view-hub')"
+        title="Retour au menu des deux volets" hidden>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <rect x="3" y="3" width="7" height="18" rx="1" />
+          <rect x="14" y="3" width="7" height="18" rx="1" />
+        </svg>
         <span>Hub</span>
       </button>
 
@@ -74,9 +84,10 @@
         <span id="label-opposite-view">Globe 3D</span>
       </button>
 
-      <button id="btn-fullscreen-toggle" class="btn-header-fullscreen" onclick="toggleFullScreen()" title="Basculer en plein écran">
+      <button id="btn-fullscreen-toggle" class="btn-header-fullscreen" onclick="toggleFullScreen()"
+        title="Basculer en plein écran">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/>
+          <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3" />
         </svg>
         <span>Plein Écran</span>
       </button>
@@ -93,10 +104,13 @@
       <div class="portal-panel-content">
         <span class="portal-badge">MODULE 01</span>
         <h2 class="portal-title">Exploration Visuelle par Territoires</h2>
-        <p class="portal-desc">Navigation photographique en cascade : parcourez les continents, pays, régions, gouvernorats, préfectures et communes jusqu'aux carnets détaillés de chaque site.</p>
+        <p class="portal-desc">Navigation photographique en cascade : parcourez les continents, pays, régions,
+          gouvernorats, préfectures et communes jusqu'aux carnets détaillés de chaque site.</p>
         <button class="portal-cta-btn" type="button">
           <span>Explorer les territoires</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
         </button>
       </div>
     </div>
@@ -107,10 +121,13 @@
       <div class="portal-panel-content">
         <span class="portal-badge">MODULE 02</span>
         <h2 class="portal-title">Globe 3D &amp; Cartographie HD</h2>
-        <p class="portal-desc">Cockpit planétaire interactif : exploration sur le globe 3D, cartes satellite et topographiques haute précision, radar de champ de vision et statistiques mondiales.</p>
+        <p class="portal-desc">Cockpit planétaire interactif : exploration sur le globe 3D, cartes satellite et
+          topographiques haute précision, radar de champ de vision et statistiques mondiales.</p>
         <button class="portal-cta-btn" type="button">
           <span>Accéder au globe interactif</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
         </button>
       </div>
     </div>
@@ -132,7 +149,8 @@
 
       <div class="explorer-nav-right">
         <span id="explorer-level-pill" class="explorer-level-pill">3 Continents</span>
-        <button class="btn-explorer-shuffle" onclick="shuffleExplorerPhotos()" title="Tirer de nouvelles photos aléatoires pour ces vignettes">
+        <button class="btn-explorer-shuffle" onclick="shuffleExplorerPhotos()"
+          title="Tirer de nouvelles photos aléatoires pour ces vignettes">
           <i class="fa-solid fa-dice"></i>
           <span>Nouvelles photos</span>
         </button>
@@ -143,7 +161,8 @@
     <div id="explorer-stage" class="explorer-stage custom-scrollbar">
       <div class="explorer-stage-header">
         <h2 id="explorer-stage-title" class="explorer-stage-title">Continents Explorés</h2>
-        <span id="explorer-stage-subtitle" class="explorer-stage-subtitle">Cliquez sur un territoire pour déployer ses subdivisions</span>
+        <span id="explorer-stage-subtitle" class="explorer-stage-subtitle">Cliquez sur un territoire pour déployer ses
+          subdivisions</span>
       </div>
       <div id="explorer-grid" class="explorer-grid grid-continents"></div>
     </div>
@@ -154,689 +173,856 @@
        ========================================================================= -->
   <section id="view-cockpit" class="spa-view" hidden>
 
-  <!-- Vue Globe 3D -->
-  <div id="globe-view" class="absolute inset-0 w-full h-full z-0 transition-opacity duration-500 opacity-100 pointer-events-auto">
-    <div id="globe-container" class="w-full h-full"></div>
-    <div class="absolute inset-0 pointer-events-none flex items-center justify-center">
-      <div id="aim-reticle" class="relative w-10 h-10 rounded-full border border-amber-400/25 flex items-center justify-center opacity-30">
-        <div class="w-1.5 h-1.5 rounded-full bg-amber-400 shadow-[0_0_8px_#d4af37]"></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Vue Carte 2D Leaflet -->
-  <div id="map-view" class="absolute inset-0 w-full h-full z-0 transition-opacity duration-500 opacity-0 pointer-events-none bg-slate-950">
-    <div id="leaflet-container" class="w-full h-full"></div>
-  </div>
-
-  <!-- Barre supérieure du cockpit (z-50 pour que la recherche passe au premier plan) -->
-  <header class="absolute top-3 left-3 right-3 z-50 flex items-center justify-between pointer-events-none gap-2">
-    <!-- Côté gauche : Marque & Bascule 3D/2D -->
-    <div class="flex items-center gap-2 pointer-events-auto shrink-0">
-      <div class="glass-panel px-3 py-2 rounded-2xl flex items-center gap-2.5">
-        <div class="w-7 h-7 rounded-xl bg-gradient-to-tr from-amber-600 to-yellow-500 flex items-center justify-center shadow-lg shadow-amber-500/25 text-slate-950">
-          <i id="header-mode-icon" class="fa-solid fa-earth-africa text-xs"></i>
-        </div>
-        <div>
-          <h1 class="text-sm font-bold tracking-tight text-white flex items-center gap-1.5" style="font-family: 'Cinzel', serif;">
-            Cockpit Voyage <span class="text-cyan-400 font-mono text-[10px] px-1.5 py-0.5 rounded bg-cyan-950/80 border border-cyan-500/30">HD</span>
-          </h1>
-          <p id="header-subtitle" class="text-[10px] text-slate-400">Vue planétaire 3D</p>
-        </div>
-      </div>
-
-      <!-- Bascule Globe 3D / Carte HD -->
-      <div class="glass-panel p-1 rounded-2xl flex items-center shadow-lg">
-        <button id="btn-mode-globe" onclick="setViewingMode('globe')" class="px-3 py-1 rounded-xl text-xs font-semibold transition-all duration-200 bg-cyan-500 text-white shadow">
-          <i class="fa-solid fa-globe mr-1"></i> 3D
-        </button>
-        <button id="btn-mode-map" onclick="triggerManualMapSwitch()" class="px-3 py-1 rounded-xl text-xs font-semibold transition-all duration-200 text-slate-300 hover:text-white">
-          <i class="fa-solid fa-map mr-1"></i> Carte HD
-        </button>
-      </div>
-    </div>
-
-    <!-- Centre : Compteurs hauts -->
-    <div class="relative flex items-center gap-2 pointer-events-auto">
-      <!-- Sites visités -->
-      <div class="glass-panel px-3 py-1.5 rounded-2xl flex items-center gap-2 border border-cyan-500/30">
-        <div class="w-6 h-6 rounded-lg bg-cyan-500/20 text-cyan-400 flex items-center justify-center text-xs">
-          <i class="fa-solid fa-map-pin"></i>
-        </div>
-        <div>
-          <div class="text-[9px] uppercase tracking-wider text-slate-400 font-bold">Sites visités</div>
-          <div id="header-stat-sites" class="text-xs font-black text-cyan-300 font-mono">0</div>
-        </div>
-      </div>
-
-      <!-- Pays visités -->
-      <button id="btn-dropdown-countries" onclick="toggleCountriesMenu(event)" class="glass-panel px-3 py-1.5 rounded-2xl flex items-center gap-2 border border-indigo-500/50 hover:border-indigo-400 hover:bg-slate-900/90 transition shadow-lg group cursor-pointer" title="Afficher la liste des pays visités">
-        <div class="w-6 h-6 rounded-lg bg-indigo-500/25 text-indigo-300 flex items-center justify-center text-xs group-hover:scale-110 transition-transform">
-          <i class="fa-solid fa-earth-americas"></i>
-        </div>
-        <div class="text-left">
-          <div class="text-[9px] uppercase tracking-wider text-indigo-300/90 font-bold flex items-center gap-1">
-            Pays visités <i id="icon-countries-chevron" class="fa-solid fa-chevron-down text-[8px] transition-transform duration-200"></i>
-          </div>
-          <div id="header-stat-countries" class="text-xs font-black text-indigo-200 font-mono">0</div>
-        </div>
-      </button>
-
-      <!-- Menu déroulant des pays -->
-      <div id="countries-dropdown" class="glass-panel-indigo absolute top-full left-1/2 -translate-x-1/2 mt-2 w-64 rounded-2xl p-2.5 shadow-2xl hidden z-50 transition-all duration-200 border border-indigo-500/40">
-        <div class="flex items-center justify-between pb-1.5 mb-1.5 border-b border-indigo-500/30 px-1">
-          <div class="flex items-center gap-1.5 text-indigo-200 text-[11px] font-bold uppercase tracking-wider">
-            <i class="fa-solid fa-flag text-xs text-indigo-400"></i>
-            <span>Pays explorés</span>
-          </div>
-          <span id="dropdown-country-badge" class="font-mono text-[10px] text-indigo-300 font-bold px-1.5 py-0.5 rounded bg-indigo-950/80 border border-indigo-500/40"></span>
-        </div>
-        <div id="countries-list-container" class="space-y-1 max-h-56 overflow-y-auto custom-scrollbar-indigo pr-1"></div>
-      </div>
-    </div>
-
-    <!-- Côté droit : Recherche instantanée, Popups & Contrôles -->
-    <div class="flex items-center gap-1.5 pointer-events-auto">
-      <div class="relative">
-        <div class="glass-panel flex items-center rounded-2xl px-2.5 py-1.5 focus-within:border-cyan-400/70 transition w-32 sm:w-40 lg:w-44">
-          <i class="fa-solid fa-magnifying-glass text-cyan-400 text-xs mr-2 shrink-0"></i>
-          <input id="quick-search-input" type="text" placeholder="Chercher..." oninput="handleQuickSearch(this.value)" onfocus="handleQuickSearch(this.value)" class="bg-transparent text-xs text-slate-100 placeholder-slate-400 focus:outline-none w-full">
-          <button id="quick-search-clear" onclick="clearQuickSearch()" class="hidden text-slate-400 hover:text-white text-xs ml-1">
-            <i class="fa-solid fa-xmark"></i>
-          </button>
-        </div>
-        <div id="quick-search-results" class="glass-panel absolute top-full right-0 mt-2 w-64 sm:w-72 rounded-2xl p-1.5 shadow-2xl hidden z-50 max-h-64 overflow-y-auto custom-scrollbar border border-cyan-500/40"></div>
-      </div>
-
-      <!-- Bouton Moteur de recherche & Galerie -->
-      <div class="relative">
-        <button id="btn-popup-advanced" onclick="togglePopup('modal-advanced', event)" class="glass-panel w-8 h-8 sm:w-9 sm:h-9 rounded-2xl flex items-center justify-center text-cyan-300 hover:text-white hover:border-cyan-400/70 transition shadow" title="Moteur de Recherche & Galerie Visuelle">
-          <i class="fa-solid fa-sliders text-xs"></i>
-        </button>
-      </div>
-
-      <!-- Nouveau Bouton Tableau de Bord Statistiques Pleine Page -->
-      <div class="relative">
-        <button onclick="toggleStatisticsDashboard()" class="glass-panel w-8 h-8 sm:w-9 sm:h-9 rounded-2xl flex items-center justify-center text-cyan-400 hover:text-white hover:border-cyan-400/70 transition shadow" title="Tableau de Bord des Statistiques">
-          <i class="fa-solid fa-chart-pie text-xs"></i>
-        </button>
-      </div>
-
-      <button onclick="toggleFullScreen()" class="glass-panel w-8 h-8 sm:w-9 sm:h-9 rounded-2xl flex items-center justify-center text-slate-300 hover:text-cyan-300 transition shadow" title="Mode plein écran">
-        <i id="fullscreen-icon" class="fa-solid fa-expand text-xs"></i>
-      </button>
-    </div>
-  </header>
-
-
-  <!-- MODAL 3 : FILTRE POUSSÉ MULTI-CRITÈRES PANORAMIQUE & MOSAÏQUE -->
-  <div id="modal-advanced" class="glass-panel-indigo absolute top-16 left-3 sm:left-56 right-3 sm:right-6 z-50 rounded-2xl p-4 shadow-2xl hidden border border-cyan-500/50 max-h-[calc(100vh-5rem)] flex flex-col">
-    <!-- En-tête de la modale -->
-    <div class="flex items-center justify-between pb-2 mb-3 border-b border-cyan-500/30 shrink-0">
-      <div class="flex items-center gap-2 text-cyan-200 text-xs sm:text-sm font-bold uppercase tracking-wider">
-        <i class="fa-solid fa-sliders text-cyan-400"></i>
-        <span>Moteur de Recherche & Galerie Visuelle</span>
-      </div>
-      <button onclick="closeAllPopups()" class="text-slate-400 hover:text-white text-sm p-1">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-    </div>
-
-    <!-- 1. Bloc des filtres (compact et horizontalisé) -->
-    <div class="space-y-2 text-xs shrink-0 mb-3 bg-slate-950/40 p-2.5 rounded-xl border border-slate-800/80">
-      <!-- Ligne 1 : Cascade géographique -->
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
-        <div>
-          <label class="block text-[9px] font-bold uppercase text-slate-400 mb-1">🌍 Pays</label>
-          <select id="adv-filter-country" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-[11px] text-white focus:outline-none focus:border-cyan-400">
-            <option value="all">Tous les pays</option>
-          </select>
-        </div>
-        <div>
-          <label class="block text-[9px] font-bold uppercase text-slate-400 mb-1">🏛️ Région</label>
-          <select id="adv-filter-region" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-[11px] text-white focus:outline-none focus:border-cyan-400" disabled>
-            <option value="all">Toutes les régions</option>
-          </select>
-        </div>
-        <div>
-          <label class="block text-[9px] font-bold uppercase text-slate-400 mb-1">📍 Département / Zone</label>
-          <select id="adv-filter-dept" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-[11px] text-white focus:outline-none focus:border-cyan-400" disabled>
-            <option value="all">Tous départements</option>
-          </select>
-        </div>
-        <div>
-          <label class="block text-[9px] font-bold uppercase text-slate-400 mb-1">🏘️ Commune / Ville</label>
-          <select id="adv-filter-city" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-[11px] text-white focus:outline-none focus:border-cyan-400" disabled>
-            <option value="all">Toutes communes</option>
-          </select>
-        </div>
-      </div>
-
-      <!-- Ligne 2 : Filtres thématiques & options -->
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-2 pt-1 border-t border-slate-800/60 items-end">
-        <div>
-          <label class="block text-[9px] font-bold uppercase text-slate-400 mb-1">🏷️ Catégorie</label>
-          <select id="adv-filter-category" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-[11px] text-white focus:outline-none focus:border-cyan-400">
-            <option value="all">Toutes catégories</option>
-          </select>
-        </div>
-        <div>
-          <label class="block text-[9px] font-bold uppercase text-slate-400 mb-1">⏳ Siècle / Époque</label>
-          <select id="adv-filter-century" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-[11px] text-white focus:outline-none focus:border-cyan-400">
-            <option value="all">Tous les siècles</option>
-          </select>
-        </div>
-        <div>
-          <label class="block text-[9px] font-bold uppercase text-slate-400 mb-1">🏝️ Île spécifique</label>
-          <select id="adv-filter-island" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-[11px] text-white focus:outline-none focus:border-cyan-400">
-            <option value="all">Toutes les îles</option>
-          </select>
-        </div>
-        <div class="flex items-center justify-between pb-1 px-1">
-          <label class="flex items-center gap-1.5 cursor-pointer select-none">
-            <input type="checkbox" id="adv-filter-unesco" class="w-3.5 h-3.5 rounded text-cyan-500 bg-slate-900 border-slate-700 focus:ring-0 cursor-pointer">
-            <span class="text-[10px] font-bold text-amber-300">🏛️ UNESCO</span>
-          </label>
-          <button onclick="resetAdvancedFilters()" class="text-slate-400 hover:text-cyan-300 underline font-semibold text-[10px]">
-            Réinitialiser
-          </button>
+    <!-- Vue Globe 3D -->
+    <div id="globe-view"
+      class="absolute inset-0 w-full h-full z-0 transition-opacity duration-500 opacity-100 pointer-events-auto">
+      <div id="globe-container" class="w-full h-full"></div>
+      <div class="absolute inset-0 pointer-events-none flex items-center justify-center">
+        <div id="aim-reticle"
+          class="relative w-10 h-10 rounded-full border border-amber-400/25 flex items-center justify-center opacity-30">
+          <div class="w-1.5 h-1.5 rounded-full bg-amber-400 shadow-[0_0_8px_#d4af37]"></div>
         </div>
       </div>
     </div>
 
-    <!-- Barre d'état des résultats & Bascule Vue Liste / Mosaïque -->
-    <div class="flex items-center justify-between pb-2 border-b border-slate-800 text-xs shrink-0">
-      <div class="text-slate-300 font-medium">
-        Résultats trouvés : <span id="adv-results-count" class="font-bold text-cyan-300 font-mono text-sm">0</span> site(s)
-      </div>
-      <div class="flex items-center gap-1 bg-slate-900/90 p-1 rounded-xl border border-slate-800">
-        <button id="adv-view-grid-btn" onclick="setAdvancedViewMode('grid')" class="px-2.5 py-1 rounded-lg text-xs font-bold transition bg-cyan-500 text-white shadow" title="Vue Mosaïque d'images (par défaut)">
-          <i class="fa-solid fa-grip mr-1"></i> Mosaïque
-        </button>
-        <button id="adv-view-list-btn" onclick="setAdvancedViewMode('list')" class="px-2.5 py-1 rounded-lg text-xs font-bold transition text-slate-400 hover:text-white" title="Vue Liste compacte">
-          <i class="fa-solid fa-list mr-1"></i> Liste
-        </button>
-      </div>
+    <!-- Vue Carte 2D Leaflet -->
+    <div id="map-view"
+      class="absolute inset-0 w-full h-full z-0 transition-opacity duration-500 opacity-0 pointer-events-none bg-slate-950">
+      <div id="leaflet-container" class="w-full h-full"></div>
     </div>
 
-    <!-- 2. Zone d'affichage des résultats (avec ascenseur vertical fluide) -->
-    <div id="adv-results-container" class="flex-1 overflow-y-auto custom-scrollbar-indigo pt-3 pr-1">
-      <div id="adv-results-list"></div>
-    </div>
-  </div>
-
-  <!-- TABLEAU DE BORD STATISTIQUES RESTRUCTURÉ (VIGNETTES ÉLÉGANTES & VUE DÉTAILLÉE PLEIN FORMAT) -->
-  <div id="statistics-dashboard-modal" class="fixed inset-0 z-[9999] bg-slate-950/95 backdrop-blur-xl hidden flex flex-col p-3 sm:p-5 md:p-6 overflow-hidden">
-    <div class="max-w-6xl w-full mx-auto flex flex-col h-full min-h-0">
-      
-      <!-- EN-TÊTE SUPÉRIEUR -->
-      <div class="flex items-center justify-between pb-3 border-b border-slate-800/80 shrink-0">
-        <div class="flex items-center gap-3">
-          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 shadow-[0_0_20px_rgba(34,211,238,0.25)] shrink-0">
-            <i class="fa-solid fa-chart-pie text-lg sm:text-xl"></i>
+    <!-- Barre supérieure du cockpit (z-50 pour que la recherche passe au premier plan) -->
+    <header class="absolute top-3 left-3 right-3 z-50 flex items-center justify-between pointer-events-none gap-2">
+      <!-- Côté gauche : Marque & Bascule 3D/2D -->
+      <div class="flex items-center gap-2 pointer-events-auto shrink-0">
+        <div class="glass-panel px-3 py-2 rounded-2xl flex items-center gap-2.5">
+          <div
+            class="w-7 h-7 rounded-xl bg-gradient-to-tr from-amber-600 to-yellow-500 flex items-center justify-center shadow-lg shadow-amber-500/25 text-slate-950">
+            <i id="header-mode-icon" class="fa-solid fa-earth-africa text-xs"></i>
           </div>
           <div>
-            <div class="flex items-center gap-2 flex-wrap">
-              <h2 class="text-base sm:text-lg font-black text-white tracking-wide uppercase font-mono">Tableau de Bord des Voyages</h2>
-              <span class="text-[10px] font-sans font-bold px-2 py-0.5 rounded-full bg-cyan-950/80 border border-cyan-500/40 text-cyan-300">Atlas Analytique</span>
-            </div>
-            <p class="text-xs text-slate-400">Statistiques globales, géographie, patrimoine, reliefs et chronologie</p>
+            <h1 class="text-sm font-bold tracking-tight text-white flex items-center gap-1.5"
+              style="font-family: 'Cinzel', serif;">
+              Cockpit Voyage <span
+                class="text-cyan-400 font-mono text-[10px] px-1.5 py-0.5 rounded bg-cyan-950/80 border border-cyan-500/30">HD</span>
+            </h1>
+            <p id="header-subtitle" class="text-[10px] text-slate-400">Vue planétaire 3D</p>
           </div>
         </div>
-        <button onclick="toggleStatisticsDashboard()" class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-slate-900 border border-slate-700 hover:border-rose-500 text-slate-400 hover:text-rose-400 flex items-center justify-center transition cursor-pointer shadow-lg" title="Fermer (Échap)">
-          <i class="fa-solid fa-xmark text-sm sm:text-base"></i>
-        </button>
+
+        <!-- Bascule Globe 3D / Carte HD -->
+        <div class="glass-panel p-1 rounded-2xl flex items-center shadow-lg">
+          <button id="btn-mode-globe" onclick="setViewingMode('globe')"
+            class="px-3 py-1 rounded-xl text-xs font-semibold transition-all duration-200 bg-cyan-500 text-white shadow">
+            <i class="fa-solid fa-globe mr-1"></i> 3D
+          </button>
+          <button id="btn-mode-map" onclick="triggerManualMapSwitch()"
+            class="px-3 py-1 rounded-xl text-xs font-semibold transition-all duration-200 text-slate-300 hover:text-white">
+            <i class="fa-solid fa-map mr-1"></i> Carte HD
+          </button>
+        </div>
       </div>
 
-      <!-- BANDEAU DES 5 CHIFFRES CLÉS (HERO KPIS) -->
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2 sm:gap-2.5 my-3 shrink-0">
-        <div class="p-2 sm:p-2.5 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center gap-2.5">
-          <div class="w-8 h-8 rounded-lg bg-amber-500/10 border border-amber-500/30 text-amber-400 flex items-center justify-center text-sm shrink-0">
-            <i class="fa-solid fa-map-location-dot"></i>
+      <!-- Centre : Compteurs hauts -->
+      <div class="relative flex items-center gap-2 pointer-events-auto">
+        <!-- Sites visités -->
+        <div class="glass-panel px-3 py-1.5 rounded-2xl flex items-center gap-2 border border-cyan-500/30">
+          <div class="w-6 h-6 rounded-lg bg-cyan-500/20 text-cyan-400 flex items-center justify-center text-xs">
+            <i class="fa-solid fa-map-pin"></i>
           </div>
-          <div class="min-w-0">
-            <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Total POI</div>
-            <div id="stat-hero-total-spots" class="text-xs sm:text-sm font-black font-mono text-amber-300 truncate">-- sites</div>
+          <div>
+            <div class="text-[9px] uppercase tracking-wider text-slate-400 font-bold">Sites visités</div>
+            <div id="header-stat-sites" class="text-xs font-black text-cyan-300 font-mono">0</div>
           </div>
         </div>
-        <div class="p-2 sm:p-2.5 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center gap-2.5">
-          <div class="w-8 h-8 rounded-lg bg-blue-500/10 border border-blue-500/30 text-blue-400 flex items-center justify-center text-sm shrink-0">
+
+        <!-- Pays visités -->
+        <button id="btn-dropdown-countries" onclick="toggleCountriesMenu(event)"
+          class="glass-panel px-3 py-1.5 rounded-2xl flex items-center gap-2 border border-indigo-500/50 hover:border-indigo-400 hover:bg-slate-900/90 transition shadow-lg group cursor-pointer"
+          title="Afficher la liste des pays visités">
+          <div
+            class="w-6 h-6 rounded-lg bg-indigo-500/25 text-indigo-300 flex items-center justify-center text-xs group-hover:scale-110 transition-transform">
             <i class="fa-solid fa-earth-americas"></i>
           </div>
-          <div class="min-w-0">
-            <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Monde ONU</div>
-            <div id="stat-hero-onu" class="text-xs sm:text-sm font-black font-mono text-blue-300 truncate">-- pays</div>
+          <div class="text-left">
+            <div class="text-[9px] uppercase tracking-wider text-indigo-300/90 font-bold flex items-center gap-1">
+              Pays visités <i id="icon-countries-chevron"
+                class="fa-solid fa-chevron-down text-[8px] transition-transform duration-200"></i>
+            </div>
+            <div id="header-stat-countries" class="text-xs font-black text-indigo-200 font-mono">0</div>
           </div>
-        </div>
-        <div class="p-2 sm:p-2.5 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center gap-2.5">
-          <div class="w-8 h-8 rounded-lg bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 flex items-center justify-center text-sm shrink-0">
-            <i class="fa-solid fa-paper-plane"></i>
+        </button>
+
+        <!-- Menu déroulant des pays -->
+        <div id="countries-dropdown"
+          class="glass-panel-indigo absolute top-full left-1/2 -translate-x-1/2 mt-2 w-64 rounded-2xl p-2.5 shadow-2xl hidden z-50 transition-all duration-200 border border-indigo-500/40">
+          <div class="flex items-center justify-between pb-1.5 mb-1.5 border-b border-indigo-500/30 px-1">
+            <div class="flex items-center gap-1.5 text-indigo-200 text-[11px] font-bold uppercase tracking-wider">
+              <i class="fa-solid fa-flag text-xs text-indigo-400"></i>
+              <span>Pays explorés</span>
+            </div>
+            <span id="dropdown-country-badge"
+              class="font-mono text-[10px] text-indigo-300 font-bold px-1.5 py-0.5 rounded bg-indigo-950/80 border border-indigo-500/40"></span>
           </div>
-          <div class="min-w-0">
-            <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Éloignement Max</div>
-            <div id="stat-hero-dist" class="text-xs sm:text-sm font-black font-mono text-indigo-300 truncate">-- km</div>
-          </div>
-        </div>
-        <div class="p-2 sm:p-2.5 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center gap-2.5">
-          <div class="w-8 h-8 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 flex items-center justify-center text-sm shrink-0">
-            <i class="fa-solid fa-mountain-sun"></i>
-          </div>
-          <div class="min-w-0">
-            <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Dénivelé Absolu</div>
-            <div id="stat-hero-alt" class="text-xs sm:text-sm font-black font-mono text-emerald-300 truncate">-- m</div>
-          </div>
-        </div>
-        <div class="p-2 sm:p-2.5 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center gap-2.5 col-span-2 sm:col-span-1">
-          <div class="w-8 h-8 rounded-lg bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 flex items-center justify-center text-sm shrink-0">
-            <i class="fa-solid fa-anchor"></i>
-          </div>
-          <div class="min-w-0">
-            <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Part Insulaire</div>
-            <div id="stat-hero-islands" class="text-xs sm:text-sm font-black font-mono text-cyan-300 truncate">-- %</div>
+          <div id="countries-list-container" class="space-y-1 max-h-56 overflow-y-auto custom-scrollbar-indigo pr-1">
           </div>
         </div>
       </div>
 
-      <!-- SÉLECTEUR DE VIGNETTES ÉLÉGANTES (THÉMATIQUES) -->
-      <div class="flex items-center justify-between gap-2 mb-2 shrink-0">
-        <span class="text-xs font-bold uppercase tracking-wider text-slate-300 flex items-center gap-1.5">
-          <i class="fa-solid fa-layer-group text-cyan-400"></i> Choisir une thématique :
-        </span>
-        <button id="stat-tab-btn-all" onclick="switchStatsTab('all')" class="stat-tab-btn px-2.5 py-1 rounded-lg text-xs font-semibold text-slate-400 hover:text-white bg-slate-900 border border-slate-800 hover:border-slate-700 transition flex items-center gap-1.5 cursor-pointer">
-          <i class="fa-solid fa-table-cells-large text-[11px]"></i> <span>Vue d'ensemble</span>
-        </button>
-      </div>
-
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 mb-3 shrink-0">
-        <!-- VIGNETTE 1 : BOUSSOLE & RADAR -->
-        <button id="stat-tab-btn-radar" onclick="switchStatsTab('radar')" class="stat-tab-btn text-left p-2.5 rounded-xl border border-slate-800 bg-slate-900/80 hover:bg-slate-800/90 transition shadow cursor-pointer flex flex-col justify-between">
-          <div class="flex items-center justify-between w-full mb-1.5">
-            <div class="w-7 h-7 rounded-lg bg-amber-500/10 text-amber-400 flex items-center justify-center text-xs">
-              <i class="fa-solid fa-compass"></i>
-            </div>
-            <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 font-bold">RADAR</span>
+      <!-- Côté droit : Recherche instantanée, Popups & Contrôles -->
+      <div class="flex items-center gap-1.5 pointer-events-auto">
+        <div class="relative">
+          <div
+            class="glass-panel flex items-center rounded-2xl px-2.5 py-1.5 focus-within:border-cyan-400/70 transition w-32 sm:w-40 lg:w-44">
+            <i class="fa-solid fa-magnifying-glass text-cyan-400 text-xs mr-2 shrink-0"></i>
+            <input id="quick-search-input" type="text" placeholder="Chercher..." oninput="handleQuickSearch(this.value)"
+              onfocus="handleQuickSearch(this.value)"
+              class="bg-transparent text-xs text-slate-100 placeholder-slate-400 focus:outline-none w-full">
+            <button id="quick-search-clear" onclick="clearQuickSearch()"
+              class="hidden text-slate-400 hover:text-white text-xs ml-1">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
           </div>
-          <div>
-            <div class="text-xs font-bold text-white truncate">Boussole & Caps</div>
-            <div id="stat-tab-badge-radar" class="text-[10px] font-mono text-slate-400 mt-0.5 truncate">Caps extrêmes</div>
-          </div>
-        </button>
-
-        <!-- VIGNETTE 2 : MONDE ONU -->
-        <button id="stat-tab-btn-world" onclick="switchStatsTab('world')" class="stat-tab-btn text-left p-2.5 rounded-xl border border-slate-800 bg-slate-900/80 hover:bg-slate-800/90 transition shadow cursor-pointer flex flex-col justify-between">
-          <div class="flex items-center justify-between w-full mb-1.5">
-            <div class="w-7 h-7 rounded-lg bg-blue-500/10 text-blue-400 flex items-center justify-center text-xs">
-              <i class="fa-solid fa-earth-americas"></i>
-            </div>
-            <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-blue-500/20 text-blue-300 font-bold">MONDE</span>
-          </div>
-          <div>
-            <div class="text-xs font-bold text-white truncate">Monde & Pays</div>
-            <div id="stat-tab-badge-world" class="text-[10px] font-mono text-slate-400 mt-0.5 truncate">Territoires ONU</div>
-          </div>
-        </button>
-
-        <!-- VIGNETTE 3 : RELIEF & ALTIMÈTRE -->
-        <button id="stat-tab-btn-relief" onclick="switchStatsTab('relief')" class="stat-tab-btn text-left p-2.5 rounded-xl border border-slate-800 bg-slate-900/80 hover:bg-slate-800/90 transition shadow cursor-pointer flex flex-col justify-between">
-          <div class="flex items-center justify-between w-full mb-1.5">
-            <div class="w-7 h-7 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xs">
-              <i class="fa-solid fa-mountain-sun"></i>
-            </div>
-            <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-bold">RELIEF</span>
-          </div>
-          <div>
-            <div class="text-xs font-bold text-white truncate">Altimétrie & Relief</div>
-            <div id="stat-tab-badge-relief" class="text-[10px] font-mono text-slate-400 mt-0.5 truncate">Zénith & Nadir</div>
-          </div>
-        </button>
-
-        <!-- VIGNETTE 4 : TERRES INSULAIRES -->
-        <button id="stat-tab-btn-islands" onclick="switchStatsTab('islands')" class="stat-tab-btn text-left p-2.5 rounded-xl border border-slate-800 bg-slate-900/80 hover:bg-slate-800/90 transition shadow cursor-pointer flex flex-col justify-between">
-          <div class="flex items-center justify-between w-full mb-1.5">
-            <div class="w-7 h-7 rounded-lg bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-xs">
-              <i class="fa-solid fa-anchor"></i>
-            </div>
-            <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-cyan-500/20 text-cyan-300 font-bold">ÎLES</span>
-          </div>
-          <div>
-            <div class="text-xs font-bold text-white truncate">Terres Insulaires</div>
-            <div id="stat-tab-badge-islands" class="text-[10px] font-mono text-slate-400 mt-0.5 truncate">Îles vs Continent</div>
-          </div>
-        </button>
-
-        <!-- VIGNETTE 5 : RECORDS & PALMARÈS -->
-        <button id="stat-tab-btn-records" onclick="switchStatsTab('records')" class="stat-tab-btn text-left p-2.5 rounded-xl border border-slate-800 bg-slate-900/80 hover:bg-slate-800/90 transition shadow cursor-pointer flex flex-col justify-between">
-          <div class="flex items-center justify-between w-full mb-1.5">
-            <div class="w-7 h-7 rounded-lg bg-yellow-500/10 text-yellow-400 flex items-center justify-center text-xs">
-              <i class="fa-solid fa-trophy"></i>
-            </div>
-            <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-yellow-500/20 text-yellow-300 font-bold">PALMARÈS</span>
-          </div>
-          <div>
-            <div class="text-xs font-bold text-white truncate">Records & Palmarès</div>
-            <div id="stat-tab-badge-records" class="text-[10px] font-mono text-slate-400 mt-0.5 truncate">Distinctions</div>
-          </div>
-        </button>
-
-        <!-- VIGNETTE 6 : CHRONOLOGIE -->
-        <button id="stat-tab-btn-chrono" onclick="switchStatsTab('chrono')" class="stat-tab-btn text-left p-2.5 rounded-xl border border-slate-800 bg-slate-900/80 hover:bg-slate-800/90 transition shadow cursor-pointer flex flex-col justify-between">
-          <div class="flex items-center justify-between w-full mb-1.5">
-            <div class="w-7 h-7 rounded-lg bg-purple-500/10 text-purple-400 flex items-center justify-center text-xs">
-              <i class="fa-solid fa-hourglass-half"></i>
-            </div>
-            <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-purple-500/20 text-purple-300 font-bold">ÉPOQUES</span>
-          </div>
-          <div>
-            <div class="text-xs font-bold text-white truncate">Chrono-Scope</div>
-            <div id="stat-tab-badge-chrono" class="text-[10px] font-mono text-slate-400 mt-0.5 truncate">Civilisations</div>
-          </div>
-        </button>
-      </div>
-
-      <!-- CONTENEUR DES GRANDS PANNEAUX THÉMATIQUES (SPACIEUX ET LISIBLES) -->
-      <div id="stat-panels-container" class="flex flex-col gap-4 pb-6 overflow-y-auto custom-scrollbar flex-1 min-h-0">
-        
-        <!-- PANNEAU 1 : BOUSSOLE & RADAR -->
-        <div id="stat-panel-radar" class="space-y-4">
-          <!-- Carte Éloignement -->
-          <div class="bg-gradient-to-r from-amber-950/40 via-slate-900 to-slate-950 p-4 sm:p-5 rounded-2xl border border-amber-500/30 shadow-xl">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-              <span class="text-xs uppercase font-bold text-amber-300 flex items-center gap-2">
-                <i class="fa-solid fa-paper-plane text-amber-400 text-sm"></i> Plus grand éloignement depuis votre base (Castellare-di-Casinca)
-              </span>
-              <span id="stat-home-farthest-dist" class="font-mono text-amber-300 font-black text-2xl sm:text-3xl drop-shadow-[0_0_12px_rgba(245,158,11,0.5)]">0 km</span>
-            </div>
-            <div id="stat-home-farthest-name" class="text-sm sm:text-base font-bold text-white mt-2 leading-snug"></div>
-          </div>
-
-          <!-- Carte 4 Points Cardinaux -->
-          <div class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 space-y-3">
-            <div class="text-xs uppercase font-black text-indigo-300 tracking-wider flex items-center gap-2">
-              <i class="fa-solid fa-crosshairs text-indigo-400 text-sm"></i> Points Cardinaux Extrêmes Atteints
-            </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-              <div class="bg-slate-950/80 p-3.5 rounded-xl border border-slate-800 hover:border-cyan-500/40 transition">
-                <div class="text-xs uppercase font-black text-cyan-400 flex items-center gap-1.5"><i class="fa-solid fa-arrow-up"></i> Cap Nord</div>
-                <div id="stat-cardinal-north" class="text-sm font-bold text-slate-100 mt-1 leading-snug"></div>
-              </div>
-              <div class="bg-slate-950/80 p-3.5 rounded-xl border border-slate-800 hover:border-rose-500/40 transition">
-                <div class="text-xs uppercase font-black text-rose-400 flex items-center gap-1.5"><i class="fa-solid fa-arrow-down"></i> Cap Sud</div>
-                <div id="stat-cardinal-south" class="text-sm font-bold text-slate-100 mt-1 leading-snug"></div>
-              </div>
-              <div class="bg-slate-950/80 p-3.5 rounded-xl border border-slate-800 hover:border-emerald-500/40 transition">
-                <div class="text-xs uppercase font-black text-emerald-400 flex items-center gap-1.5"><i class="fa-solid fa-arrow-left"></i> Cap Ouest</div>
-                <div id="stat-cardinal-west" class="text-sm font-bold text-slate-100 mt-1 leading-snug"></div>
-              </div>
-              <div class="bg-slate-950/80 p-3.5 rounded-xl border border-slate-800 hover:border-amber-500/40 transition">
-                <div class="text-xs uppercase font-black text-amber-400 flex items-center gap-1.5"><i class="fa-solid fa-arrow-right"></i> Cap Est</div>
-                <div id="stat-cardinal-east" class="text-sm font-bold text-slate-100 mt-1 leading-snug"></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Carte Envergure -->
-          <div class="bg-indigo-950/30 p-4 rounded-2xl border border-indigo-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-            <div>
-              <div class="text-xs uppercase font-bold text-indigo-300">Envergure Maximale Inter-Sites</div>
-              <div id="stat-max-pair" class="text-xs sm:text-sm text-slate-300 mt-0.5"></div>
-            </div>
-            <span id="stat-max-dist" class="font-mono text-cyan-300 font-black text-lg sm:text-xl">0 km</span>
+          <div id="quick-search-results"
+            class="glass-panel absolute top-full right-0 mt-2 w-64 sm:w-72 rounded-2xl p-1.5 shadow-2xl hidden z-50 max-h-64 overflow-y-auto custom-scrollbar border border-cyan-500/40">
           </div>
         </div>
 
-        <!-- PANNEAU 2 : MONDE ONU -->
-        <div id="stat-panel-world" class="space-y-4 hidden">
-          <!-- Taux de couverture -->
-          <div class="bg-gradient-to-r from-blue-950/40 via-cyan-950/30 to-slate-900 p-4 sm:p-5 rounded-2xl border border-blue-500/30 shadow-xl space-y-3">
-            <div class="flex items-center justify-between flex-wrap gap-2">
-              <span class="text-xs uppercase font-bold text-blue-300 flex items-center gap-2">
-                <i class="fa-solid fa-earth-americas text-blue-400 text-sm"></i> Couverture Planétaire (États Membres de l'ONU)
-              </span>
-              <div class="flex items-center gap-2.5">
-                <span id="stat-onu-fraction" class="text-xs sm:text-sm font-mono font-black text-blue-300 bg-blue-950/80 border border-blue-500/30 px-3 py-1 rounded-lg">0 / 195 pays</span>
-                <span id="stat-onu-pct" class="font-mono text-cyan-300 font-extrabold text-sm sm:text-base">0%</span>
-              </div>
-            </div>
-            <div class="w-full bg-slate-950 rounded-full h-3 p-0.5 border border-slate-800">
-              <div id="stat-onu-bar" class="bg-gradient-to-r from-blue-500 via-cyan-400 to-emerald-400 h-full rounded-full shadow-[0_0_12px_#22d3ee] transition-all duration-500" style="width: 2%;"></div>
-            </div>
-          </div>
-
-          <!-- Répartition par Continents -->
-          <div class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 space-y-3">
-            <div class="text-xs font-black uppercase tracking-wider text-slate-300 flex items-center gap-2">
-              <i class="fa-solid fa-globe text-cyan-400"></i> Répartition par Continents
-            </div>
-            <div id="stat-continents-container" class="space-y-3 pt-1"></div>
-          </div>
-
-          <!-- Maillages territoriaux explorés -->
-          <div class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 space-y-3">
-            <div class="text-xs font-black uppercase tracking-wider text-slate-300 flex items-center gap-2">
-              <i class="fa-solid fa-network-wired text-cyan-400"></i> Maillages Territoriaux & Régions Explorées
-            </div>
-            <div id="stat-subdivisions-list" class="space-y-3 pt-1"></div>
-          </div>
-        </div>
-
-        <!-- PANNEAU 3 : RELIEF & ALTIMÈTRE -->
-        <div id="stat-panel-relief" class="space-y-4 hidden">
-          <!-- Zénith & Nadir -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-            <div class="bg-gradient-to-br from-slate-900 to-emerald-950/40 p-4 sm:p-5 rounded-2xl border border-emerald-500/30 shadow-xl">
-              <div class="text-xs uppercase font-black text-emerald-400 flex items-center gap-2">
-                <i class="fa-solid fa-arrow-up-right-dots text-emerald-400 text-sm"></i> Zénith (Sommet le plus élevé)
-              </div>
-              <div id="stat-alt-max-val" class="text-2xl sm:text-3xl font-black text-emerald-300 font-mono mt-2 drop-shadow-[0_0_12px_rgba(52,211,153,0.4)]">0 m</div>
-              <div id="stat-alt-max-name" class="text-xs sm:text-sm font-semibold text-slate-200 mt-1"></div>
-            </div>
-            <div class="bg-gradient-to-br from-slate-900 to-cyan-950/40 p-4 sm:p-5 rounded-2xl border border-cyan-500/30 shadow-xl">
-              <div class="text-xs uppercase font-black text-cyan-400 flex items-center gap-2">
-                <i class="fa-solid fa-water text-cyan-400 text-sm"></i> Nadir (Plancher le plus bas)
-              </div>
-              <div id="stat-alt-min-val" class="text-2xl sm:text-3xl font-black text-cyan-300 font-mono mt-2 drop-shadow-[0_0_12px_rgba(34,211,238,0.4)]">0 m</div>
-              <div id="stat-alt-min-name" class="text-xs sm:text-sm font-semibold text-slate-200 mt-1"></div>
-            </div>
-          </div>
-
-          <!-- Amplitude -->
-          <div class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 flex items-center justify-between">
-            <div>
-              <div class="text-xs uppercase font-bold text-slate-300">Amplitude Verticale Totale</div>
-              <div class="text-xs text-slate-400">Grand écart absolu conquis au cours des expéditions</div>
-            </div>
-            <span id="stat-alt-amplitude" class="font-mono text-emerald-300 font-black text-base sm:text-xl">0 m</span>
-          </div>
-
-          <!-- Profil des 4 étages -->
-          <div class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 space-y-3">
-            <div class="text-xs uppercase font-bold text-slate-300 flex items-center gap-2">
-              <i class="fa-solid fa-layer-group text-emerald-400"></i> Profil des Étages Géographiques Explorés
-            </div>
-            <div id="stat-alt-bars" class="space-y-3 pt-1"></div>
-          </div>
-        </div>
-
-        <!-- PANNEAU 4 : TERRES INSULAIRES -->
-        <div id="stat-panel-islands" class="space-y-4 hidden">
-          <!-- Baromètre îles vs continent -->
-          <div class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 space-y-3">
-            <div class="flex justify-between items-center text-sm sm:text-base font-bold">
-              <span class="text-cyan-300 flex items-center gap-2"><i class="fa-solid fa-anchor"></i> Terres Insulaires : <strong id="stat-islands-pct" class="font-mono text-lg">0%</strong></span>
-              <span class="text-amber-400 flex items-center gap-2">Masse Continentale : <strong id="stat-mainland-pct" class="font-mono text-lg">0%</strong> <i class="fa-solid fa-earth-europe"></i></span>
-            </div>
-            <div class="w-full bg-slate-950 rounded-full h-4 overflow-hidden flex border border-slate-800 p-0.5 shadow-inner">
-              <div id="stat-bar-islands" class="bg-gradient-to-r from-cyan-500 to-blue-500 h-full rounded-l-full transition-all duration-500 shadow-[0_0_12px_#22d3ee]" style="width: 50%;"></div>
-              <div id="stat-bar-mainland" class="bg-gradient-to-r from-amber-600 to-orange-500 h-full rounded-r-full transition-all duration-500" style="width: 50%;"></div>
-            </div>
-            <div id="stat-islands-note" class="text-xs sm:text-sm text-cyan-200/90 italic text-center pt-1 font-medium"></div>
-          </div>
-
-          <!-- Liste des îles -->
-          <div class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 space-y-3">
-            <div class="text-xs font-black uppercase tracking-wider text-slate-300 flex items-center gap-2">
-              <i class="fa-solid fa-water text-cyan-400"></i> Îles Explorées & Densité de POI
-            </div>
-            <div id="stat-islands-breakdown" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1"></div>
-          </div>
-        </div>
-
-        <!-- PANNEAU 5 : RECORDS & PALMARÈS -->
-        <div id="stat-panel-records" class="space-y-4 hidden">
-          <div id="stat-records-container" class="space-y-3"></div>
-        </div>
-
-        <!-- PANNEAU 6 : CHRONOLOGIE -->
-        <div id="stat-panel-chrono" class="space-y-4 hidden">
-          <div class="bg-gradient-to-r from-purple-950/40 via-slate-900 to-slate-950 p-4 sm:p-5 rounded-2xl border border-purple-500/30 shadow-xl space-y-2">
-            <div class="flex items-center justify-between">
-              <div class="text-xs uppercase font-bold text-purple-300 flex items-center gap-2">
-                <i class="fa-solid fa-hourglass-half text-purple-400 text-sm"></i> Chrono-Scope des Civilisations & du Patrimoine
-              </div>
-              <span class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-purple-500/20 text-purple-300 border border-purple-500/30 font-bold">+4 500 ANS</span>
-            </div>
-            <p class="text-xs text-slate-400">De l'Ancien Empire égyptien et des temps géologiques jusqu'aux avant-gardes contemporaines.</p>
-          </div>
-          <div class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 space-y-3">
-            <div id="stat-chrono-breakdown" class="space-y-3 pt-1"></div>
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-  </div>
-
-  <!-- Volet gauche des filtres -->
-  <aside id="left-dock" class="absolute top-16 left-3 z-30 flex items-start pointer-events-auto">
-    <div class="flex items-start">
-      <div id="filters-panel" class="glass-panel rounded-2xl p-2.5 shadow-2xl w-48 sm:w-52 overflow-y-auto custom-scrollbar panel-transition relative max-h-[calc(100vh-6rem)]">
-        <div class="flex items-center justify-between pb-1.5 mb-1.5 border-b border-slate-700/60">
-          <div class="flex items-center gap-1">
-            <i class="fa-solid fa-filter text-cyan-400 text-[10px]"></i>
-            <h2 class="text-[11px] font-bold tracking-wide uppercase text-slate-200">Filtres</h2>
-          </div>
-          <div class="flex items-center gap-1">
-            <button onclick="setAllFilters(true)" class="text-[9px] text-cyan-400 hover:text-cyan-300 font-semibold underline">Tout</button>
-            <span class="text-slate-600 text-[9px]">·</span>
-            <button onclick="setAllFilters(false)" class="text-[9px] text-slate-400 hover:text-rose-400 font-semibold underline">Aucun</button>
-            <button onclick="toggleFiltersPanel()" class="ml-0.5 text-slate-400 hover:text-white text-[10px]" title="Replier les filtres"><i class="fa-solid fa-chevron-left"></i></button>
-          </div>
-        </div>
-        <div id="unified-category-list" class="space-y-1 text-xs"></div>
-      </div>
-      <button id="btn-open-filters" onclick="toggleFiltersPanel()" class="glass-panel hidden px-2 py-3 rounded-xl text-cyan-400 hover:text-white text-xs shadow-2xl flex items-center justify-center ml-1" title="Ouvrir les filtres">
-        <i class="fa-solid fa-chevron-right"></i>
-      </button>
-    </div>
-  </aside>
-<!-- Volet radar dynamique droit (Sites dans le champ de vision) -->
-  <!-- Volet radar dynamique droit (Sites dans le champ de vision) -->
-  <aside id="right-radar-dock" class="absolute top-16 right-3 z-30 flex items-start pointer-events-auto">
-    <div id="radar-panel" class="glass-panel rounded-2xl p-2.5 shadow-2xl w-48 sm:w-52 flex flex-col transition-all duration-300 relative max-h-[calc(100vh-5.5rem)]">
-      <div class="flex items-center justify-between pb-1.5 mb-1.5 border-b border-slate-700/60 shrink-0">
-        <div class="flex items-center gap-1.5">
-          <i class="fa-solid fa-satellite-dish text-cyan-400 text-xs animate-pulse"></i>
-          <h2 class="text-[11px] font-bold tracking-wide uppercase text-slate-200">Dans le champ</h2>
-        </div>
-        <span id="radar-total-count" class="font-mono text-[10px] font-black px-1.5 py-0.5 rounded-full bg-cyan-950 border border-cyan-500/40 text-cyan-300">0</span>
-      </div>
-      <div id="radar-entities-list" class="space-y-1.5 text-xs overflow-y-auto custom-scrollbar pr-1 flex-1 min-h-0"></div>
-    </div>
-  </aside>
-  <!-- Volet d'information du site sélectionné -->
-  <section id="destination-card" class="absolute top-16 right-3 z-40 glass-panel rounded-2xl p-3 md:p-4 xl:p-5 shadow-2xl border border-cyan-500/40 hidden pointer-events-auto transition-all duration-300 w-[275px] sm:w-[290px] md:w-[360px] xl:w-[500px] 2xl:w-[560px] flex flex-col justify-between max-h-[calc(100vh-5rem)] overflow-y-auto custom-scrollbar">
-    <div class="relative flex flex-col gap-2.5 xl:gap-3.5">
-      <div class="flex items-center justify-between">
-        <div class="flex items-center gap-1 xl:gap-1.5">
-          <button onclick="navigateSpot(-1)" class="w-6 h-6 xl:w-7 xl:h-7 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-cyan-300 flex items-center justify-center text-[10px] xl:text-xs border border-slate-700 transition" title="Lieu précédent">
-            <i class="fa-solid fa-chevron-left"></i>
-          </button>
-          <span id="card-spot-index" class="text-[9px] xl:text-[11px] font-mono text-slate-400 px-1">1 / 16</span>
-          <button onclick="navigateSpot(1)" class="w-6 h-6 xl:w-7 xl:h-7 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-cyan-300 flex items-center justify-center text-[10px] xl:text-xs border border-slate-700 transition" title="Lieu suivant">
-            <i class="fa-solid fa-chevron-right"></i>
+        <!-- Bouton Moteur de recherche & Galerie -->
+        <div class="relative">
+          <button id="btn-popup-advanced" onclick="togglePopup('modal-advanced', event)"
+            class="glass-panel w-8 h-8 sm:w-9 sm:h-9 rounded-2xl flex items-center justify-center text-cyan-300 hover:text-white hover:border-cyan-400/70 transition shadow"
+            title="Moteur de Recherche & Galerie Visuelle">
+            <i class="fa-solid fa-sliders text-xs"></i>
           </button>
         </div>
-        <button onclick="closeSpotCard()" class="w-6 h-6 xl:w-7 xl:h-7 rounded-lg bg-slate-900/90 hover:bg-slate-800 text-slate-300 hover:text-white flex items-center justify-center text-[10px] xl:text-xs transition border border-slate-700">
+
+        <!-- Nouveau Bouton Tableau de Bord Statistiques Pleine Page -->
+        <div class="relative">
+          <button onclick="toggleStatisticsDashboard()"
+            class="glass-panel w-8 h-8 sm:w-9 sm:h-9 rounded-2xl flex items-center justify-center text-cyan-400 hover:text-white hover:border-cyan-400/70 transition shadow"
+            title="Tableau de Bord des Statistiques">
+            <i class="fa-solid fa-chart-pie text-xs"></i>
+          </button>
+        </div>
+
+        <button onclick="toggleFullScreen()"
+          class="glass-panel w-8 h-8 sm:w-9 sm:h-9 rounded-2xl flex items-center justify-center text-slate-300 hover:text-cyan-300 transition shadow"
+          title="Mode plein écran">
+          <i id="fullscreen-icon" class="fa-solid fa-expand text-xs"></i>
+        </button>
+      </div>
+    </header>
+
+
+    <!-- MODAL 3 : FILTRE POUSSÉ MULTI-CRITÈRES PANORAMIQUE & MOSAÏQUE -->
+    <div id="modal-advanced"
+      class="glass-panel-indigo absolute top-16 left-3 sm:left-56 right-3 sm:right-6 z-50 rounded-2xl p-4 shadow-2xl hidden border border-cyan-500/50 max-h-[calc(100vh-5rem)] flex flex-col">
+      <!-- En-tête de la modale -->
+      <div class="flex items-center justify-between pb-2 mb-3 border-b border-cyan-500/30 shrink-0">
+        <div class="flex items-center gap-2 text-cyan-200 text-xs sm:text-sm font-bold uppercase tracking-wider">
+          <i class="fa-solid fa-sliders text-cyan-400"></i>
+          <span>Moteur de Recherche & Galerie Visuelle</span>
+        </div>
+        <button onclick="closeAllPopups()" class="text-slate-400 hover:text-white text-sm p-1">
           <i class="fa-solid fa-xmark"></i>
         </button>
       </div>
 
-      <div id="card-geo-header" class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-slate-900/80 border border-slate-800/80 text-[11px] xl:text-xs font-medium text-slate-300">
-        <span id="card-flag" class="text-sm xl:text-base"></span>
-        <span id="card-country-region" class="truncate font-semibold text-white"></span>
-      </div>
+      <!-- 1. Bloc des filtres (compact et horizontalisé) -->
+      <div class="space-y-2 text-xs shrink-0 mb-3 bg-slate-950/40 p-2.5 rounded-xl border border-slate-800/80">
+        <!-- Ligne 1 : Cascade géographique -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+          <div>
+            <label class="block text-[9px] font-bold uppercase text-slate-400 mb-1">🌍 Pays</label>
+            <select id="adv-filter-country"
+              class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-[11px] text-white focus:outline-none focus:border-cyan-400">
+              <option value="all">Tous les pays</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[9px] font-bold uppercase text-slate-400 mb-1">🏛️ Région</label>
+            <select id="adv-filter-region"
+              class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-[11px] text-white focus:outline-none focus:border-cyan-400"
+              disabled>
+              <option value="all">Toutes les régions</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[9px] font-bold uppercase text-slate-400 mb-1">📍 Département / Zone</label>
+            <select id="adv-filter-dept"
+              class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-[11px] text-white focus:outline-none focus:border-cyan-400"
+              disabled>
+              <option value="all">Tous départements</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[9px] font-bold uppercase text-slate-400 mb-1">🏘️ Commune / Ville</label>
+            <select id="adv-filter-city"
+              class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-[11px] text-white focus:outline-none focus:border-cyan-400"
+              disabled>
+              <option value="all">Toutes communes</option>
+            </select>
+          </div>
+        </div>
 
-      <!-- IMAGE AVEC LE BADGE PULSANT ET SURVOL ZOOM -->
-      <div class="w-full h-32 md:h-40 xl:h-56 2xl:h-64 rounded-xl overflow-hidden bg-slate-950 shrink-0 relative border border-slate-700/50 shadow-inner cursor-pointer group" onclick="if(currentSelectedSpot) openPoiModalViewer(currentSelectedSpot)">
-        <img id="card-img" src="" alt="Aperçu destination" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.src='https://placehold.co/800x450/0f172a/38bdf8?text=Voyage'">
-        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent pointer-events-none"></div>
-
-        <!-- Mini badge élégant invitant à ouvrir la fiche complète -->
-        <div class="absolute bottom-2 right-2 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-950/80 backdrop-blur-md border border-cyan-400/40 text-cyan-200 text-[10px] xl:text-[11px] font-semibold shadow-lg group-hover:border-cyan-300 group-hover:text-white transition">
-          <span class="relative flex h-2 w-2">
-            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
-            <span class="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
-          </span>
-          <span>Fiche détaillée</span>
-          <i class="fa-solid fa-expand text-[9px] ml-0.5"></i>
+        <!-- Ligne 2 : Filtres thématiques & options -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-2 pt-1 border-t border-slate-800/60 items-end">
+          <div>
+            <label class="block text-[9px] font-bold uppercase text-slate-400 mb-1">🏷️ Catégorie</label>
+            <select id="adv-filter-category"
+              class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-[11px] text-white focus:outline-none focus:border-cyan-400">
+              <option value="all">Toutes catégories</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[9px] font-bold uppercase text-slate-400 mb-1">⏳ Siècle / Époque</label>
+            <select id="adv-filter-century"
+              class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-[11px] text-white focus:outline-none focus:border-cyan-400">
+              <option value="all">Tous les siècles</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[9px] font-bold uppercase text-slate-400 mb-1">🏝️ Île spécifique</label>
+            <select id="adv-filter-island"
+              class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2 py-1.5 text-[11px] text-white focus:outline-none focus:border-cyan-400">
+              <option value="all">Toutes les îles</option>
+            </select>
+          </div>
+          <div class="flex items-center justify-between pb-1 px-1">
+            <label class="flex items-center gap-1.5 cursor-pointer select-none">
+              <input type="checkbox" id="adv-filter-unesco"
+                class="w-3.5 h-3.5 rounded text-cyan-500 bg-slate-900 border-slate-700 focus:ring-0 cursor-pointer">
+              <span class="text-[10px] font-bold text-amber-300">🏛️ UNESCO</span>
+            </label>
+            <button onclick="resetAdvancedFilters()"
+              class="text-slate-400 hover:text-cyan-300 underline font-semibold text-[10px]">
+              Réinitialiser
+            </button>
+          </div>
         </div>
       </div>
 
-      <div id="card-photo-tags" class="flex flex-wrap items-center gap-1.5 min-h-[22px]"></div>
-
-      <div class="flex flex-col gap-0.5 xl:gap-1">
-        <h3 id="card-title" class="text-xs md:text-sm xl:text-base 2xl:text-lg font-bold text-white pr-1 leading-snug tracking-tight"></h3>
-        <div class="flex items-center justify-between">
-          <p id="card-location" class="text-[9px] xl:text-[11px] text-cyan-400 font-medium flex items-center gap-1">
-            <i class="fa-solid fa-location-dot"></i> <span></span>
-          </p>
-          <button onclick="copyCurrentGPS()" class="text-[9px] xl:text-[11px] text-slate-400 hover:text-cyan-300 transition flex items-center gap-1 px-1.5 py-0.5 rounded bg-slate-900/60 border border-slate-800 hover:border-cyan-500/40" title="Copier les coordonnées GPS">
-            <i class="fa-regular fa-copy"></i> <span id="copy-gps-feedback">GPS</span>
+      <!-- Barre d'état des résultats & Bascule Vue Liste / Mosaïque -->
+      <div class="flex items-center justify-between pb-2 border-b border-slate-800 text-xs shrink-0">
+        <div class="text-slate-300 font-medium">
+          Résultats trouvés : <span id="adv-results-count" class="font-bold text-cyan-300 font-mono text-sm">0</span>
+          site(s)
+        </div>
+        <div class="flex items-center gap-1 bg-slate-900/90 p-1 rounded-xl border border-slate-800">
+          <button id="adv-view-grid-btn" onclick="setAdvancedViewMode('grid')"
+            class="px-2.5 py-1 rounded-lg text-xs font-bold transition bg-cyan-500 text-white shadow"
+            title="Vue Mosaïque d'images (par défaut)">
+            <i class="fa-solid fa-grip mr-1"></i> Mosaïque
+          </button>
+          <button id="adv-view-list-btn" onclick="setAdvancedViewMode('list')"
+            class="px-2.5 py-1 rounded-lg text-xs font-bold transition text-slate-400 hover:text-white"
+            title="Vue Liste compacte">
+            <i class="fa-solid fa-list mr-1"></i> Liste
           </button>
         </div>
       </div>
 
-      <div class="flex flex-col gap-1 xl:gap-1.5 bg-slate-900/60 p-3 xl:p-3.5 rounded-xl border border-slate-800/80">
-        <div class="text-[11px] xl:text-xs font-bold uppercase tracking-wider text-cyan-400 flex items-center gap-1.5">
-          <i class="fa-solid fa-book-open"></i> Introduction
-        </div>
-        <p id="card-description" class="text-[13px] md:text-[14px] xl:text-[15px] text-slate-200 leading-normal pr-1"></p>
-      </div>
-
-      <div class="flex flex-col gap-1 xl:gap-1.5 bg-slate-900/60 p-3 xl:p-3.5 rounded-xl border border-slate-800/80">
-        <div class="text-[11px] xl:text-xs font-bold uppercase tracking-wider text-indigo-300 flex items-center gap-1.5">
-          <i class="fa-solid fa-compass"></i> À visiter & Incontournables
-        </div>
-        <p id="card-visiter" class="text-[13px] md:text-[14px] xl:text-[15px] text-slate-200 leading-normal pr-1"></p>
+      <!-- 2. Zone d'affichage des résultats (avec ascenseur vertical fluide) -->
+      <div id="adv-results-container" class="flex-1 overflow-y-auto custom-scrollbar-indigo pt-3 pr-1">
+        <div id="adv-results-list"></div>
       </div>
     </div>
-  </section>
 
-  <!-- Boutons de commande en bas à gauche -->
-  <div class="absolute bottom-4 left-3 z-30 flex flex-col gap-1.5 pointer-events-auto">
-    <button id="btn-toggle-tiles" onclick="toggleMapTileLayer()" class="glass-panel w-9 h-9 rounded-xl flex items-center justify-center text-cyan-300 hover:text-white transition shadow-lg hidden" title="Basculer Satellite / Topo">
-      <i class="fa-solid fa-layer-group text-xs"></i>
-    </button>
-    <button id="btn-toggle-rotate" onclick="toggleGlobeAutoRotate()" class="glass-panel w-9 h-9 rounded-xl flex items-center justify-center text-cyan-300 hover:text-white transition shadow-lg" title="Activer / Arrêter la rotation">
-      <i id="icon-auto-rotate" class="fa-solid fa-play text-xs"></i>
-    </button>
-    <button onclick="zoomMapIn()" class="glass-panel w-9 h-9 rounded-xl flex items-center justify-center text-slate-200 hover:text-white transition shadow-lg" title="Zoom avant">
-      <i class="fa-solid fa-plus text-xs"></i>
-    </button>
-    <button onclick="zoomMapOut()" class="glass-panel w-9 h-9 rounded-xl flex items-center justify-center text-slate-200 hover:text-white transition shadow-lg" title="Zoom arrière">
-      <i class="fa-solid fa-minus text-xs"></i>
-    </button>
-  </div>
+    <!-- TABLEAU DE BORD STATISTIQUES RESTRUCTURÉ (VIGNETTES ÉLÉGANTES & VUE DÉTAILLÉE PLEIN FORMAT) -->
+    <div id="statistics-dashboard-modal"
+      class="fixed inset-0 z-[9999] bg-slate-950/95 backdrop-blur-xl hidden flex flex-col p-3 sm:p-5 md:p-6 overflow-hidden">
+      <div class="max-w-6xl w-full mx-auto flex flex-col h-full min-h-0">
+
+        <!-- EN-TÊTE SUPÉRIEUR -->
+        <div class="flex items-center justify-between pb-3 border-b border-slate-800/80 shrink-0">
+          <div class="flex items-center gap-3">
+            <div
+              class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 shadow-[0_0_20px_rgba(34,211,238,0.25)] shrink-0">
+              <i class="fa-solid fa-chart-pie text-lg sm:text-xl"></i>
+            </div>
+            <div>
+              <div class="flex items-center gap-2 flex-wrap">
+                <h2 class="text-base sm:text-lg font-black text-white tracking-wide uppercase font-mono">Tableau de Bord
+                  des Voyages</h2>
+                <span
+                  class="text-[10px] font-sans font-bold px-2 py-0.5 rounded-full bg-cyan-950/80 border border-cyan-500/40 text-cyan-300">Atlas
+                  Analytique</span>
+              </div>
+              <p class="text-xs text-slate-400">Statistiques globales, géographie, patrimoine, reliefs et chronologie
+              </p>
+            </div>
+          </div>
+          <button onclick="toggleStatisticsDashboard()"
+            class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-slate-900 border border-slate-700 hover:border-rose-500 text-slate-400 hover:text-rose-400 flex items-center justify-center transition cursor-pointer shadow-lg"
+            title="Fermer (Échap)">
+            <i class="fa-solid fa-xmark text-sm sm:text-base"></i>
+          </button>
+        </div>
+
+        <!-- BANDEAU DES 5 CHIFFRES CLÉS (HERO KPIS) -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2 sm:gap-2.5 my-3 shrink-0">
+          <div class="p-2 sm:p-2.5 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center gap-2.5">
+            <div
+              class="w-8 h-8 rounded-lg bg-amber-500/10 border border-amber-500/30 text-amber-400 flex items-center justify-center text-sm shrink-0">
+              <i class="fa-solid fa-map-location-dot"></i>
+            </div>
+            <div class="min-w-0">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Total POI</div>
+              <div id="stat-hero-total-spots" class="text-xs sm:text-sm font-black font-mono text-amber-300 truncate">--
+                sites</div>
+            </div>
+          </div>
+          <div class="p-2 sm:p-2.5 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center gap-2.5">
+            <div
+              class="w-8 h-8 rounded-lg bg-blue-500/10 border border-blue-500/30 text-blue-400 flex items-center justify-center text-sm shrink-0">
+              <i class="fa-solid fa-earth-americas"></i>
+            </div>
+            <div class="min-w-0">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Monde ONU</div>
+              <div id="stat-hero-onu" class="text-xs sm:text-sm font-black font-mono text-blue-300 truncate">-- pays
+              </div>
+            </div>
+          </div>
+          <div class="p-2 sm:p-2.5 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center gap-2.5">
+            <div
+              class="w-8 h-8 rounded-lg bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 flex items-center justify-center text-sm shrink-0">
+              <i class="fa-solid fa-paper-plane"></i>
+            </div>
+            <div class="min-w-0">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Éloignement Max</div>
+              <div id="stat-hero-dist" class="text-xs sm:text-sm font-black font-mono text-indigo-300 truncate">-- km
+              </div>
+            </div>
+          </div>
+          <div class="p-2 sm:p-2.5 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center gap-2.5">
+            <div
+              class="w-8 h-8 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 flex items-center justify-center text-sm shrink-0">
+              <i class="fa-solid fa-mountain-sun"></i>
+            </div>
+            <div class="min-w-0">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Dénivelé Absolu</div>
+              <div id="stat-hero-alt" class="text-xs sm:text-sm font-black font-mono text-emerald-300 truncate">-- m
+              </div>
+            </div>
+          </div>
+          <div
+            class="p-2 sm:p-2.5 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center gap-2.5 col-span-2 sm:col-span-1">
+            <div
+              class="w-8 h-8 rounded-lg bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 flex items-center justify-center text-sm shrink-0">
+              <i class="fa-solid fa-anchor"></i>
+            </div>
+            <div class="min-w-0">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Part Insulaire</div>
+              <div id="stat-hero-islands" class="text-xs sm:text-sm font-black font-mono text-cyan-300 truncate">-- %
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SÉLECTEUR DE VIGNETTES ÉLÉGANTES (THÉMATIQUES) -->
+        <div class="flex items-center justify-between gap-2 mb-2 shrink-0">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-300 flex items-center gap-1.5">
+            <i class="fa-solid fa-layer-group text-cyan-400"></i> Choisir une thématique :
+          </span>
+          <button id="stat-tab-btn-all" onclick="switchStatsTab('all')"
+            class="stat-tab-btn px-2.5 py-1 rounded-lg text-xs font-semibold text-slate-400 hover:text-white bg-slate-900 border border-slate-800 hover:border-slate-700 transition flex items-center gap-1.5 cursor-pointer">
+            <i class="fa-solid fa-table-cells-large text-[11px]"></i> <span>Vue d'ensemble</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 mb-3 shrink-0">
+          <!-- VIGNETTE 1 : BOUSSOLE & RADAR -->
+          <button id="stat-tab-btn-radar" onclick="switchStatsTab('radar')"
+            class="stat-tab-btn text-left p-2.5 rounded-xl border border-slate-800 bg-slate-900/80 hover:bg-slate-800/90 transition shadow cursor-pointer flex flex-col justify-between">
+            <div class="flex items-center justify-between w-full mb-1.5">
+              <div class="w-7 h-7 rounded-lg bg-amber-500/10 text-amber-400 flex items-center justify-center text-xs">
+                <i class="fa-solid fa-compass"></i>
+              </div>
+              <span
+                class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 font-bold">RADAR</span>
+            </div>
+            <div>
+              <div class="text-xs font-bold text-white truncate">Boussole & Caps</div>
+              <div id="stat-tab-badge-radar" class="text-[10px] font-mono text-slate-400 mt-0.5 truncate">Caps extrêmes
+              </div>
+            </div>
+          </button>
+
+          <!-- VIGNETTE 2 : MONDE ONU -->
+          <button id="stat-tab-btn-world" onclick="switchStatsTab('world')"
+            class="stat-tab-btn text-left p-2.5 rounded-xl border border-slate-800 bg-slate-900/80 hover:bg-slate-800/90 transition shadow cursor-pointer flex flex-col justify-between">
+            <div class="flex items-center justify-between w-full mb-1.5">
+              <div class="w-7 h-7 rounded-lg bg-blue-500/10 text-blue-400 flex items-center justify-center text-xs">
+                <i class="fa-solid fa-earth-americas"></i>
+              </div>
+              <span
+                class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-blue-500/20 text-blue-300 font-bold">MONDE</span>
+            </div>
+            <div>
+              <div class="text-xs font-bold text-white truncate">Monde & Pays</div>
+              <div id="stat-tab-badge-world" class="text-[10px] font-mono text-slate-400 mt-0.5 truncate">Territoires
+                ONU</div>
+            </div>
+          </button>
+
+          <!-- VIGNETTE 3 : RELIEF & ALTIMÈTRE -->
+          <button id="stat-tab-btn-relief" onclick="switchStatsTab('relief')"
+            class="stat-tab-btn text-left p-2.5 rounded-xl border border-slate-800 bg-slate-900/80 hover:bg-slate-800/90 transition shadow cursor-pointer flex flex-col justify-between">
+            <div class="flex items-center justify-between w-full mb-1.5">
+              <div
+                class="w-7 h-7 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xs">
+                <i class="fa-solid fa-mountain-sun"></i>
+              </div>
+              <span
+                class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-bold">RELIEF</span>
+            </div>
+            <div>
+              <div class="text-xs font-bold text-white truncate">Altimétrie & Relief</div>
+              <div id="stat-tab-badge-relief" class="text-[10px] font-mono text-slate-400 mt-0.5 truncate">Zénith &
+                Nadir</div>
+            </div>
+          </button>
+
+          <!-- VIGNETTE 4 : TERRES INSULAIRES -->
+          <button id="stat-tab-btn-islands" onclick="switchStatsTab('islands')"
+            class="stat-tab-btn text-left p-2.5 rounded-xl border border-slate-800 bg-slate-900/80 hover:bg-slate-800/90 transition shadow cursor-pointer flex flex-col justify-between">
+            <div class="flex items-center justify-between w-full mb-1.5">
+              <div class="w-7 h-7 rounded-lg bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-xs">
+                <i class="fa-solid fa-anchor"></i>
+              </div>
+              <span
+                class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-cyan-500/20 text-cyan-300 font-bold">ÎLES</span>
+            </div>
+            <div>
+              <div class="text-xs font-bold text-white truncate">Terres Insulaires</div>
+              <div id="stat-tab-badge-islands" class="text-[10px] font-mono text-slate-400 mt-0.5 truncate">Îles vs
+                Continent</div>
+            </div>
+          </button>
+
+          <!-- VIGNETTE 5 : RECORDS & PALMARÈS -->
+          <button id="stat-tab-btn-records" onclick="switchStatsTab('records')"
+            class="stat-tab-btn text-left p-2.5 rounded-xl border border-slate-800 bg-slate-900/80 hover:bg-slate-800/90 transition shadow cursor-pointer flex flex-col justify-between">
+            <div class="flex items-center justify-between w-full mb-1.5">
+              <div class="w-7 h-7 rounded-lg bg-yellow-500/10 text-yellow-400 flex items-center justify-center text-xs">
+                <i class="fa-solid fa-trophy"></i>
+              </div>
+              <span
+                class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-yellow-500/20 text-yellow-300 font-bold">PALMARÈS</span>
+            </div>
+            <div>
+              <div class="text-xs font-bold text-white truncate">Records & Palmarès</div>
+              <div id="stat-tab-badge-records" class="text-[10px] font-mono text-slate-400 mt-0.5 truncate">Distinctions
+              </div>
+            </div>
+          </button>
+
+          <!-- VIGNETTE 6 : CHRONOLOGIE -->
+          <button id="stat-tab-btn-chrono" onclick="switchStatsTab('chrono')"
+            class="stat-tab-btn text-left p-2.5 rounded-xl border border-slate-800 bg-slate-900/80 hover:bg-slate-800/90 transition shadow cursor-pointer flex flex-col justify-between">
+            <div class="flex items-center justify-between w-full mb-1.5">
+              <div class="w-7 h-7 rounded-lg bg-purple-500/10 text-purple-400 flex items-center justify-center text-xs">
+                <i class="fa-solid fa-hourglass-half"></i>
+              </div>
+              <span
+                class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-purple-500/20 text-purple-300 font-bold">ÉPOQUES</span>
+            </div>
+            <div>
+              <div class="text-xs font-bold text-white truncate">Chrono-Scope</div>
+              <div id="stat-tab-badge-chrono" class="text-[10px] font-mono text-slate-400 mt-0.5 truncate">Civilisations
+              </div>
+            </div>
+          </button>
+        </div>
+
+        <!-- CONTENEUR DES GRANDS PANNEAUX THÉMATIQUES (SPACIEUX ET LISIBLES) -->
+        <div id="stat-panels-container"
+          class="flex flex-col gap-4 pb-6 overflow-y-auto custom-scrollbar flex-1 min-h-0">
+
+          <!-- PANNEAU 1 : BOUSSOLE & RADAR -->
+          <div id="stat-panel-radar" class="space-y-4">
+            <!-- Carte Éloignement -->
+            <div
+              class="bg-gradient-to-r from-amber-950/40 via-slate-900 to-slate-950 p-4 sm:p-5 rounded-2xl border border-amber-500/30 shadow-xl">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <span class="text-xs uppercase font-bold text-amber-300 flex items-center gap-2">
+                  <i class="fa-solid fa-paper-plane text-amber-400 text-sm"></i> Plus grand éloignement depuis votre
+                  base (Castellare-di-Casinca)
+                </span>
+                <span id="stat-home-farthest-dist"
+                  class="font-mono text-amber-300 font-black text-2xl sm:text-3xl drop-shadow-[0_0_12px_rgba(245,158,11,0.5)]">0
+                  km</span>
+              </div>
+              <div id="stat-home-farthest-name" class="text-sm sm:text-base font-bold text-white mt-2 leading-snug">
+              </div>
+            </div>
+
+            <!-- Carte 4 Points Cardinaux -->
+            <div class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 space-y-3">
+              <div class="text-xs uppercase font-black text-indigo-300 tracking-wider flex items-center gap-2">
+                <i class="fa-solid fa-crosshairs text-indigo-400 text-sm"></i> Points Cardinaux Extrêmes Atteints
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                <div
+                  class="bg-slate-950/80 p-3.5 rounded-xl border border-slate-800 hover:border-cyan-500/40 transition">
+                  <div class="text-xs uppercase font-black text-cyan-400 flex items-center gap-1.5"><i
+                      class="fa-solid fa-arrow-up"></i> Cap Nord</div>
+                  <div id="stat-cardinal-north" class="text-sm font-bold text-slate-100 mt-1 leading-snug"></div>
+                </div>
+                <div
+                  class="bg-slate-950/80 p-3.5 rounded-xl border border-slate-800 hover:border-rose-500/40 transition">
+                  <div class="text-xs uppercase font-black text-rose-400 flex items-center gap-1.5"><i
+                      class="fa-solid fa-arrow-down"></i> Cap Sud</div>
+                  <div id="stat-cardinal-south" class="text-sm font-bold text-slate-100 mt-1 leading-snug"></div>
+                </div>
+                <div
+                  class="bg-slate-950/80 p-3.5 rounded-xl border border-slate-800 hover:border-emerald-500/40 transition">
+                  <div class="text-xs uppercase font-black text-emerald-400 flex items-center gap-1.5"><i
+                      class="fa-solid fa-arrow-left"></i> Cap Ouest</div>
+                  <div id="stat-cardinal-west" class="text-sm font-bold text-slate-100 mt-1 leading-snug"></div>
+                </div>
+                <div
+                  class="bg-slate-950/80 p-3.5 rounded-xl border border-slate-800 hover:border-amber-500/40 transition">
+                  <div class="text-xs uppercase font-black text-amber-400 flex items-center gap-1.5"><i
+                      class="fa-solid fa-arrow-right"></i> Cap Est</div>
+                  <div id="stat-cardinal-east" class="text-sm font-bold text-slate-100 mt-1 leading-snug"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Carte Envergure -->
+            <div
+              class="bg-indigo-950/30 p-4 rounded-2xl border border-indigo-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div>
+                <div class="text-xs uppercase font-bold text-indigo-300">Envergure Maximale Inter-Sites</div>
+                <div id="stat-max-pair" class="text-xs sm:text-sm text-slate-300 mt-0.5"></div>
+              </div>
+              <span id="stat-max-dist" class="font-mono text-cyan-300 font-black text-lg sm:text-xl">0 km</span>
+            </div>
+          </div>
+
+          <!-- PANNEAU 2 : MONDE ONU -->
+          <div id="stat-panel-world" class="space-y-4 hidden">
+            <!-- Taux de couverture -->
+            <div
+              class="bg-gradient-to-r from-blue-950/40 via-cyan-950/30 to-slate-900 p-4 sm:p-5 rounded-2xl border border-blue-500/30 shadow-xl space-y-3">
+              <div class="flex items-center justify-between flex-wrap gap-2">
+                <span class="text-xs uppercase font-bold text-blue-300 flex items-center gap-2">
+                  <i class="fa-solid fa-earth-americas text-blue-400 text-sm"></i> Couverture Planétaire (États Membres
+                  de l'ONU)
+                </span>
+                <div class="flex items-center gap-2.5">
+                  <span id="stat-onu-fraction"
+                    class="text-xs sm:text-sm font-mono font-black text-blue-300 bg-blue-950/80 border border-blue-500/30 px-3 py-1 rounded-lg">0
+                    / 195 pays</span>
+                  <span id="stat-onu-pct" class="font-mono text-cyan-300 font-extrabold text-sm sm:text-base">0%</span>
+                </div>
+              </div>
+              <div class="w-full bg-slate-950 rounded-full h-3 p-0.5 border border-slate-800">
+                <div id="stat-onu-bar"
+                  class="bg-gradient-to-r from-blue-500 via-cyan-400 to-emerald-400 h-full rounded-full shadow-[0_0_12px_#22d3ee] transition-all duration-500"
+                  style="width: 2%;"></div>
+              </div>
+            </div>
+
+            <!-- Répartition par Continents -->
+            <div class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 space-y-3">
+              <div class="text-xs font-black uppercase tracking-wider text-slate-300 flex items-center gap-2">
+                <i class="fa-solid fa-globe text-cyan-400"></i> Répartition par Continents
+              </div>
+              <div id="stat-continents-container" class="space-y-3 pt-1"></div>
+            </div>
+
+            <!-- Maillages territoriaux explorés -->
+            <div class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 space-y-3">
+              <div class="text-xs font-black uppercase tracking-wider text-slate-300 flex items-center gap-2">
+                <i class="fa-solid fa-network-wired text-cyan-400"></i> Maillages Territoriaux & Régions Explorées
+              </div>
+              <div id="stat-subdivisions-list" class="space-y-3 pt-1"></div>
+            </div>
+          </div>
+
+          <!-- PANNEAU 3 : RELIEF & ALTIMÈTRE -->
+          <div id="stat-panel-relief" class="space-y-4 hidden">
+            <!-- Zénith & Nadir -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div
+                class="bg-gradient-to-br from-slate-900 to-emerald-950/40 p-4 sm:p-5 rounded-2xl border border-emerald-500/30 shadow-xl">
+                <div class="text-xs uppercase font-black text-emerald-400 flex items-center gap-2">
+                  <i class="fa-solid fa-arrow-up-right-dots text-emerald-400 text-sm"></i> Zénith (Sommet le plus élevé)
+                </div>
+                <div id="stat-alt-max-val"
+                  class="text-2xl sm:text-3xl font-black text-emerald-300 font-mono mt-2 drop-shadow-[0_0_12px_rgba(52,211,153,0.4)]">
+                  0 m</div>
+                <div id="stat-alt-max-name" class="text-xs sm:text-sm font-semibold text-slate-200 mt-1"></div>
+              </div>
+              <div
+                class="bg-gradient-to-br from-slate-900 to-cyan-950/40 p-4 sm:p-5 rounded-2xl border border-cyan-500/30 shadow-xl">
+                <div class="text-xs uppercase font-black text-cyan-400 flex items-center gap-2">
+                  <i class="fa-solid fa-water text-cyan-400 text-sm"></i> Nadir (Plancher le plus bas)
+                </div>
+                <div id="stat-alt-min-val"
+                  class="text-2xl sm:text-3xl font-black text-cyan-300 font-mono mt-2 drop-shadow-[0_0_12px_rgba(34,211,238,0.4)]">
+                  0 m</div>
+                <div id="stat-alt-min-name" class="text-xs sm:text-sm font-semibold text-slate-200 mt-1"></div>
+              </div>
+            </div>
+
+            <!-- Amplitude -->
+            <div
+              class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 flex items-center justify-between">
+              <div>
+                <div class="text-xs uppercase font-bold text-slate-300">Amplitude Verticale Totale</div>
+                <div class="text-xs text-slate-400">Grand écart absolu conquis au cours des expéditions</div>
+              </div>
+              <span id="stat-alt-amplitude" class="font-mono text-emerald-300 font-black text-base sm:text-xl">0
+                m</span>
+            </div>
+
+            <!-- Profil des 4 étages -->
+            <div class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 space-y-3">
+              <div class="text-xs uppercase font-bold text-slate-300 flex items-center gap-2">
+                <i class="fa-solid fa-layer-group text-emerald-400"></i> Profil des Étages Géographiques Explorés
+              </div>
+              <div id="stat-alt-bars" class="space-y-3 pt-1"></div>
+            </div>
+          </div>
+
+          <!-- PANNEAU 4 : TERRES INSULAIRES -->
+          <div id="stat-panel-islands" class="space-y-4 hidden">
+            <!-- Baromètre îles vs continent -->
+            <div class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 space-y-3">
+              <div class="flex justify-between items-center text-sm sm:text-base font-bold">
+                <span class="text-cyan-300 flex items-center gap-2"><i class="fa-solid fa-anchor"></i> Terres Insulaires
+                  : <strong id="stat-islands-pct" class="font-mono text-lg">0%</strong></span>
+                <span class="text-amber-400 flex items-center gap-2">Masse Continentale : <strong id="stat-mainland-pct"
+                    class="font-mono text-lg">0%</strong> <i class="fa-solid fa-earth-europe"></i></span>
+              </div>
+              <div
+                class="w-full bg-slate-950 rounded-full h-4 overflow-hidden flex border border-slate-800 p-0.5 shadow-inner">
+                <div id="stat-bar-islands"
+                  class="bg-gradient-to-r from-cyan-500 to-blue-500 h-full rounded-l-full transition-all duration-500 shadow-[0_0_12px_#22d3ee]"
+                  style="width: 50%;"></div>
+                <div id="stat-bar-mainland"
+                  class="bg-gradient-to-r from-amber-600 to-orange-500 h-full rounded-r-full transition-all duration-500"
+                  style="width: 50%;"></div>
+              </div>
+              <div id="stat-islands-note"
+                class="text-xs sm:text-sm text-cyan-200/90 italic text-center pt-1 font-medium"></div>
+            </div>
+
+            <!-- Liste des îles -->
+            <div class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 space-y-3">
+              <div class="text-xs font-black uppercase tracking-wider text-slate-300 flex items-center gap-2">
+                <i class="fa-solid fa-water text-cyan-400"></i> Îles Explorées & Densité de POI
+              </div>
+              <div id="stat-islands-breakdown" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1"></div>
+            </div>
+          </div>
+
+          <!-- PANNEAU 5 : RECORDS & PALMARÈS -->
+          <div id="stat-panel-records" class="space-y-4 hidden">
+            <div id="stat-records-container" class="space-y-3"></div>
+          </div>
+
+          <!-- PANNEAU 6 : CHRONOLOGIE -->
+          <div id="stat-panel-chrono" class="space-y-4 hidden">
+            <div
+              class="bg-gradient-to-r from-purple-950/40 via-slate-900 to-slate-950 p-4 sm:p-5 rounded-2xl border border-purple-500/30 shadow-xl space-y-2">
+              <div class="flex items-center justify-between">
+                <div class="text-xs uppercase font-bold text-purple-300 flex items-center gap-2">
+                  <i class="fa-solid fa-hourglass-half text-purple-400 text-sm"></i> Chrono-Scope des Civilisations & du
+                  Patrimoine
+                </div>
+                <span
+                  class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-purple-500/20 text-purple-300 border border-purple-500/30 font-bold">+4
+                  500 ANS</span>
+              </div>
+              <p class="text-xs text-slate-400">De l'Ancien Empire égyptien et des temps géologiques jusqu'aux
+                avant-gardes contemporaines.</p>
+            </div>
+            <div class="bg-slate-900/90 p-4 sm:p-5 rounded-2xl border border-slate-800 space-y-3">
+              <div id="stat-chrono-breakdown" class="space-y-3 pt-1"></div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Volet gauche des filtres -->
+    <aside id="left-dock" class="absolute top-16 left-3 z-30 flex items-start pointer-events-auto">
+      <div class="flex items-start">
+        <div id="filters-panel"
+          class="glass-panel rounded-2xl p-2.5 shadow-2xl w-48 sm:w-52 overflow-y-auto custom-scrollbar panel-transition relative max-h-[calc(100vh-6rem)]">
+          <div class="flex items-center justify-between pb-1.5 mb-1.5 border-b border-slate-700/60">
+            <div class="flex items-center gap-1">
+              <i class="fa-solid fa-filter text-cyan-400 text-[10px]"></i>
+              <h2 class="text-[11px] font-bold tracking-wide uppercase text-slate-200">Filtres</h2>
+            </div>
+            <div class="flex items-center gap-1">
+              <button onclick="setAllFilters(true)"
+                class="text-[9px] text-cyan-400 hover:text-cyan-300 font-semibold underline">Tout</button>
+              <span class="text-slate-600 text-[9px]">·</span>
+              <button onclick="setAllFilters(false)"
+                class="text-[9px] text-slate-400 hover:text-rose-400 font-semibold underline">Aucun</button>
+              <button onclick="toggleFiltersPanel()" class="ml-0.5 text-slate-400 hover:text-white text-[10px]"
+                title="Replier les filtres"><i class="fa-solid fa-chevron-left"></i></button>
+            </div>
+          </div>
+          <div id="unified-category-list" class="space-y-1 text-xs"></div>
+        </div>
+        <button id="btn-open-filters" onclick="toggleFiltersPanel()"
+          class="glass-panel hidden px-2 py-3 rounded-xl text-cyan-400 hover:text-white text-xs shadow-2xl flex items-center justify-center ml-1"
+          title="Ouvrir les filtres">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+    </aside>
+    <!-- Volet radar dynamique droit (Sites dans le champ de vision) -->
+    <!-- Volet radar dynamique droit (Sites dans le champ de vision) -->
+    <aside id="right-radar-dock" class="absolute top-16 right-3 z-30 flex items-start pointer-events-auto">
+      <div id="radar-panel"
+        class="glass-panel rounded-2xl p-2.5 shadow-2xl w-48 sm:w-52 flex flex-col transition-all duration-300 relative max-h-[calc(100vh-5.5rem)]">
+        <div class="flex items-center justify-between pb-1.5 mb-1.5 border-b border-slate-700/60 shrink-0">
+          <div class="flex items-center gap-1.5">
+            <i class="fa-solid fa-satellite-dish text-cyan-400 text-xs animate-pulse"></i>
+            <h2 class="text-[11px] font-bold tracking-wide uppercase text-slate-200">Dans le champ</h2>
+          </div>
+          <span id="radar-total-count"
+            class="font-mono text-[10px] font-black px-1.5 py-0.5 rounded-full bg-cyan-950 border border-cyan-500/40 text-cyan-300">0</span>
+        </div>
+        <div id="radar-entities-list" class="space-y-1.5 text-xs overflow-y-auto custom-scrollbar pr-1 flex-1 min-h-0">
+        </div>
+      </div>
+    </aside>
+    <!-- Volet d'information du site sélectionné -->
+    <section id="destination-card"
+      class="absolute top-16 right-3 z-40 glass-panel rounded-2xl p-3 md:p-4 xl:p-5 shadow-2xl border border-cyan-500/40 hidden pointer-events-auto transition-all duration-300 w-[275px] sm:w-[290px] md:w-[360px] xl:w-[500px] 2xl:w-[560px] flex flex-col justify-between max-h-[calc(100vh-5rem)] overflow-y-auto custom-scrollbar">
+      <div class="relative flex flex-col gap-2.5 xl:gap-3.5">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-1 xl:gap-1.5">
+            <button onclick="navigateSpot(-1)"
+              class="w-6 h-6 xl:w-7 xl:h-7 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-cyan-300 flex items-center justify-center text-[10px] xl:text-xs border border-slate-700 transition"
+              title="Lieu précédent">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <span id="card-spot-index" class="text-[9px] xl:text-[11px] font-mono text-slate-400 px-1">1 / 16</span>
+            <button onclick="navigateSpot(1)"
+              class="w-6 h-6 xl:w-7 xl:h-7 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-cyan-300 flex items-center justify-center text-[10px] xl:text-xs border border-slate-700 transition"
+              title="Lieu suivant">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+          <button onclick="closeSpotCard()"
+            class="w-6 h-6 xl:w-7 xl:h-7 rounded-lg bg-slate-900/90 hover:bg-slate-800 text-slate-300 hover:text-white flex items-center justify-center text-[10px] xl:text-xs transition border border-slate-700">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <div id="card-geo-header"
+          class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-slate-900/80 border border-slate-800/80 text-[11px] xl:text-xs font-medium text-slate-300">
+          <span id="card-flag" class="text-sm xl:text-base"></span>
+          <span id="card-country-region" class="truncate font-semibold text-white"></span>
+        </div>
+
+        <!-- IMAGE AVEC LE BADGE PULSANT ET SURVOL ZOOM -->
+        <div
+          class="w-full h-32 md:h-40 xl:h-56 2xl:h-64 rounded-xl overflow-hidden bg-slate-950 shrink-0 relative border border-slate-700/50 shadow-inner cursor-pointer group"
+          onclick="if(currentSelectedSpot) openPoiModalViewer(currentSelectedSpot)">
+          <img id="card-img" src="" alt="Aperçu destination"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            onerror="this.src='https://placehold.co/800x450/0f172a/38bdf8?text=Voyage'">
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent pointer-events-none">
+          </div>
+
+          <!-- Mini badge élégant invitant à ouvrir la fiche complète -->
+          <div
+            class="absolute bottom-2 right-2 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-950/80 backdrop-blur-md border border-cyan-400/40 text-cyan-200 text-[10px] xl:text-[11px] font-semibold shadow-lg group-hover:border-cyan-300 group-hover:text-white transition">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
+            </span>
+            <span>Fiche détaillée</span>
+            <i class="fa-solid fa-expand text-[9px] ml-0.5"></i>
+          </div>
+        </div>
+
+        <div id="card-photo-tags" class="flex flex-wrap items-center gap-1.5 min-h-[22px]"></div>
+
+        <div class="flex flex-col gap-0.5 xl:gap-1">
+          <h3 id="card-title"
+            class="text-xs md:text-sm xl:text-base 2xl:text-lg font-bold text-white pr-1 leading-snug tracking-tight">
+          </h3>
+          <div class="flex items-center justify-between">
+            <p id="card-location" class="text-[9px] xl:text-[11px] text-cyan-400 font-medium flex items-center gap-1">
+              <i class="fa-solid fa-location-dot"></i> <span></span>
+            </p>
+            <button onclick="copyCurrentGPS()"
+              class="text-[9px] xl:text-[11px] text-slate-400 hover:text-cyan-300 transition flex items-center gap-1 px-1.5 py-0.5 rounded bg-slate-900/60 border border-slate-800 hover:border-cyan-500/40"
+              title="Copier les coordonnées GPS">
+              <i class="fa-regular fa-copy"></i> <span id="copy-gps-feedback">GPS</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-1 xl:gap-1.5 bg-slate-900/60 p-3 xl:p-3.5 rounded-xl border border-slate-800/80">
+          <div
+            class="text-[11px] xl:text-xs font-bold uppercase tracking-wider text-cyan-400 flex items-center gap-1.5">
+            <i class="fa-solid fa-book-open"></i> Introduction
+          </div>
+          <p id="card-description" class="text-[13px] md:text-[14px] xl:text-[15px] text-slate-200 leading-normal pr-1">
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-1 xl:gap-1.5 bg-slate-900/60 p-3 xl:p-3.5 rounded-xl border border-slate-800/80">
+          <div
+            class="text-[11px] xl:text-xs font-bold uppercase tracking-wider text-indigo-300 flex items-center gap-1.5">
+            <i class="fa-solid fa-compass"></i> À visiter & Incontournables
+          </div>
+          <p id="card-visiter" class="text-[13px] md:text-[14px] xl:text-[15px] text-slate-200 leading-normal pr-1"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Boutons de commande en bas à gauche -->
+    <div class="absolute bottom-4 left-3 z-30 flex flex-col gap-1.5 pointer-events-auto">
+      <button id="btn-toggle-tiles" onclick="toggleMapTileLayer()"
+        class="glass-panel w-9 h-9 rounded-xl flex items-center justify-center text-cyan-300 hover:text-white transition shadow-lg hidden"
+        title="Basculer Satellite / Topo">
+        <i class="fa-solid fa-layer-group text-xs"></i>
+      </button>
+      <button id="btn-toggle-rotate" onclick="toggleGlobeAutoRotate()"
+        class="glass-panel w-9 h-9 rounded-xl flex items-center justify-center text-cyan-300 hover:text-white transition shadow-lg"
+        title="Activer / Arrêter la rotation">
+        <i id="icon-auto-rotate" class="fa-solid fa-play text-xs"></i>
+      </button>
+      <button onclick="zoomMapIn()"
+        class="glass-panel w-9 h-9 rounded-xl flex items-center justify-center text-slate-200 hover:text-white transition shadow-lg"
+        title="Zoom avant">
+        <i class="fa-solid fa-plus text-xs"></i>
+      </button>
+      <button onclick="zoomMapOut()"
+        class="glass-panel w-9 h-9 rounded-xl flex items-center justify-center text-slate-200 hover:text-white transition shadow-lg"
+        title="Zoom arrière">
+        <i class="fa-solid fa-minus text-xs"></i>
+      </button>
+    </div>
 
   </section>
 
   <!-- MODALE VISIONNEUSE GRAND ÉCRAN (IMMERSIVE VIEWER) -->
-  <div id="poi-modal-viewer" class="fixed inset-0 z-[9999] hidden items-center justify-center p-3 sm:p-6 bg-slate-950/85 backdrop-blur-md transition-opacity duration-300">
-    <div id="poi-modal-container" class="relative w-full max-w-6xl h-[92vh] bg-slate-900/95 border border-cyan-500/30 rounded-2xl shadow-[0_0_50px_rgba(212,175,55,0.2)] flex flex-col overflow-hidden text-slate-100">
-      
+  <div id="poi-modal-viewer"
+    class="fixed inset-0 z-[9999] hidden items-center justify-center p-3 sm:p-6 bg-slate-950/85 backdrop-blur-md transition-opacity duration-300">
+    <div id="poi-modal-container"
+      class="relative w-full max-w-6xl h-[92vh] bg-slate-900/95 border border-cyan-500/30 rounded-2xl shadow-[0_0_50px_rgba(212,175,55,0.2)] flex flex-col overflow-hidden text-slate-100">
+
       <!-- BARRE SUPÉRIEURE (NAVIGATION & CONTRÔLES) -->
-      <div class="flex items-center justify-between px-4 py-2.5 bg-slate-950/80 border-b border-cyan-500/20 z-10 shrink-0">
+      <div
+        class="flex items-center justify-between px-4 py-2.5 bg-slate-950/80 border-b border-cyan-500/20 z-10 shrink-0">
         <!-- Fil d'Ariane & Drapeau pulsant -->
         <div class="flex items-center gap-2 overflow-hidden text-xs">
           <span id="modal-flag" class="text-base animate-pulse">🇫🇷</span>
@@ -845,18 +1031,23 @@
 
         <!-- Commandes de navigation & Fermeture -->
         <div class="flex items-center gap-2 shrink-0">
-          <button id="modal-btn-locate" onclick="locateCurrentModalSpotOnMap()" class="px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-amber-500/20 text-amber-200 border border-amber-500/40 transition text-xs font-bold flex items-center gap-1.5 cursor-pointer" title="Localiser ce site sur le Globe / Carte">
+          <button id="modal-btn-locate" onclick="locateCurrentModalSpotOnMap()"
+            class="px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-amber-500/20 text-amber-200 border border-amber-500/40 transition text-xs font-bold flex items-center gap-1.5 cursor-pointer"
+            title="Localiser ce site sur le Globe / Carte">
             <i class="fa-solid fa-earth-europe text-[11px]"></i> <span class="hidden md:inline">Voir sur la Carte</span>
           </button>
-          <button id="modal-btn-prev" class="px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-cyan-500/30 text-cyan-300 border border-cyan-500/30 transition text-xs font-bold flex items-center gap-1 cursor-pointer">
+          <button id="modal-btn-prev"
+            class="px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-cyan-500/30 text-cyan-300 border border-cyan-500/30 transition text-xs font-bold flex items-center gap-1 cursor-pointer">
             <i class="fa-solid fa-chevron-left text-[10px]"></i> <span class="hidden sm:inline">Précédent</span>
           </button>
           <span id="modal-counter" class="text-[11px] font-mono font-bold text-slate-400 px-1">1 / 1</span>
-          <button id="modal-btn-next" class="px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-cyan-500/30 text-cyan-300 border border-cyan-500/30 transition text-xs font-bold flex items-center gap-1 cursor-pointer">
+          <button id="modal-btn-next"
+            class="px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-cyan-500/30 text-cyan-300 border border-cyan-500/30 transition text-xs font-bold flex items-center gap-1 cursor-pointer">
             <span class="hidden sm:inline">Suivant</span> <i class="fa-solid fa-chevron-right text-[10px]"></i>
           </button>
           <div class="h-4 w-px bg-slate-700 mx-1"></div>
-          <button id="modal-btn-close" class="px-2.5 py-1 rounded-lg bg-red-950/60 hover:bg-red-500/40 text-red-300 border border-red-500/40 transition text-xs font-bold flex items-center gap-1.5 cursor-pointer">
+          <button id="modal-btn-close"
+            class="px-2.5 py-1 rounded-lg bg-red-950/60 hover:bg-red-500/40 text-red-300 border border-red-500/40 transition text-xs font-bold flex items-center gap-1.5 cursor-pointer">
             <i class="fa-solid fa-xmark"></i> <span id="modal-btn-close-label">Fermer</span>
           </button>
         </div>
@@ -865,55 +1056,66 @@
       <!-- CORPS DE LA VISIONNEUSE -->
       <div id="modal-body-layout" class="flex-1 flex overflow-hidden">
         <!-- ZONE IMAGE AVEC SUPPORT GALERIE -->
-        <div id="modal-image-wrapper" class="relative bg-black flex items-center justify-center overflow-hidden shrink-0">
-          <img id="modal-image" src="" alt="Photo POI" class="max-w-full max-h-full object-contain select-none transition-opacity duration-200" />
-          
+        <div id="modal-image-wrapper"
+          class="relative bg-black flex items-center justify-center overflow-hidden shrink-0">
+          <img id="modal-image" src="" alt="Photo POI"
+            class="max-w-full max-h-full object-contain select-none transition-opacity duration-200" />
+
           <!-- Flèches interne carrousel -->
-          <button id="modal-arrow-left" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-slate-950/70 hover:bg-cyan-500/80 border border-cyan-400/40 text-white flex items-center justify-center transition backdrop-blur-sm cursor-pointer shadow-lg z-20">
+          <button id="modal-arrow-left"
+            class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-slate-950/70 hover:bg-cyan-500/80 border border-cyan-400/40 text-white flex items-center justify-center transition backdrop-blur-sm cursor-pointer shadow-lg z-20">
             <i class="fa-solid fa-chevron-left"></i>
           </button>
-          <button id="modal-arrow-right" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-slate-950/70 hover:bg-cyan-500/80 border border-cyan-400/40 text-white flex items-center justify-center transition backdrop-blur-sm cursor-pointer shadow-lg z-20">
+          <button id="modal-arrow-right"
+            class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-slate-950/70 hover:bg-cyan-500/80 border border-cyan-400/40 text-white flex items-center justify-center transition backdrop-blur-sm cursor-pointer shadow-lg z-20">
             <i class="fa-solid fa-chevron-right"></i>
           </button>
 
           <!-- Compteur de photo (ex: 2 / 4) masqué si 1 seule photo -->
-          <div id="modal-gallery-counter" class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-slate-950/80 border border-cyan-400/40 text-cyan-300 font-mono text-[11px] font-bold shadow-lg backdrop-blur-sm z-20 hidden">
+          <div id="modal-gallery-counter"
+            class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-slate-950/80 border border-cyan-400/40 text-cyan-300 font-mono text-[11px] font-bold shadow-lg backdrop-blur-sm z-20 hidden">
             1 / 1
           </div>
 
           <!-- Bouton flottant pour réafficher la légende lorsqu'elle est masquée -->
-          <button id="modal-caption-toggle" onclick="toggleCaptionVisibility(event)" class="absolute bottom-3 left-3 z-30 px-3 py-1.5 rounded-xl bg-slate-950/90 hover:bg-cyan-950 border border-cyan-500/40 text-cyan-300 text-xs font-semibold backdrop-blur-md shadow-xl flex items-center gap-1.5 transition cursor-pointer hidden">
+          <button id="modal-caption-toggle" onclick="toggleCaptionVisibility(event)"
+            class="absolute bottom-3 left-3 z-30 px-3 py-1.5 rounded-xl bg-slate-950/90 hover:bg-cyan-950 border border-cyan-500/40 text-cyan-300 text-xs font-semibold backdrop-blur-md shadow-xl flex items-center gap-1.5 transition cursor-pointer hidden">
             <i id="modal-caption-icon" class="fa-solid fa-align-left text-cyan-400"></i>
             <span id="modal-caption-toggle-text">Afficher la légende</span>
           </button>
 
           <!-- Cartouche sombre avec ascenseur pour la lecture -->
-          <div id="modal-gallery-caption" class="absolute bottom-0 left-0 right-0 p-3 sm:p-4 bg-gradient-to-t from-slate-950 via-slate-950/95 to-transparent backdrop-blur-md z-20 transition-all duration-300 ease-in-out transform translate-y-0 opacity-100 hidden">
+          <div id="modal-gallery-caption"
+            class="absolute bottom-0 left-0 right-0 p-3 sm:p-4 bg-gradient-to-t from-slate-950 via-slate-950/95 to-transparent backdrop-blur-md z-20 transition-all duration-300 ease-in-out transform translate-y-0 opacity-100 hidden">
             <div class="max-w-4xl mx-auto">
               <div class="flex items-center justify-between gap-3 mb-2 pb-1.5 border-b border-cyan-500/20">
                 <div class="flex items-center gap-1.5 text-cyan-400 text-xs font-bold uppercase tracking-wider">
                   <i class="fa-solid fa-circle-info text-[11px]"></i>
                   <span>Légende</span>
                 </div>
-                <button type="button" onclick="toggleCaptionVisibility(event)" class="px-2.5 py-1 rounded-lg bg-slate-900/90 hover:bg-cyan-950 border border-cyan-500/30 text-cyan-300 hover:text-white text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer shadow">
+                <button type="button" onclick="toggleCaptionVisibility(event)"
+                  class="px-2.5 py-1 rounded-lg bg-slate-900/90 hover:bg-cyan-950 border border-cyan-500/30 text-cyan-300 hover:text-white text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer shadow">
                   <i class="fa-solid fa-eye-slash text-[11px]"></i>
                   <span>Masquer la légende</span>
                 </button>
               </div>
               <div class="max-h-36 sm:max-h-44 overflow-y-auto custom-scrollbar pr-2">
-                <p id="modal-gallery-caption-text" class="text-xs sm:text-sm text-slate-100 font-normal leading-relaxed text-justify drop-shadow"></p>
+                <p id="modal-gallery-caption-text"
+                  class="text-xs sm:text-sm text-slate-100 font-normal leading-relaxed text-justify drop-shadow"></p>
               </div>
             </div>
           </div>
 
-        
+
         </div>
         <!-- ZONE TEXTE DÉFILANT -->
         <div id="modal-text-wrapper" class="flex-1 overflow-y-auto p-4 sm:p-6 space-y-4 custom-scrollbar">
           <div>
             <div class="flex flex-wrap items-center gap-2 mb-2">
-              <span id="modal-badge-cat" class="px-2.5 py-0.5 rounded-full text-[11px] font-black tracking-wide uppercase shadow"></span>
-              <span id="modal-badge-era" class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-800 text-slate-300 border border-slate-700"></span>
+              <span id="modal-badge-cat"
+                class="px-2.5 py-0.5 rounded-full text-[11px] font-black tracking-wide uppercase shadow"></span>
+              <span id="modal-badge-era"
+                class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-800 text-slate-300 border border-slate-700"></span>
               <span id="modal-altitude" class="text-xs font-mono text-cyan-300 flex items-center gap-1"></span>
             </div>
             <h2 id="modal-title" class="text-xl sm:text-2xl font-black text-cyan-100 tracking-tight"></h2>
@@ -948,4 +1150,5 @@
   <!-- 2. Moteur cartographique et interface -->
   <script src="script.js"></script>
 </body>
+
 </html>

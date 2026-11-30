@@ -36,3 +36,4 @@ const SPOTS_4 = [
     link: ""
   }
 ];
+

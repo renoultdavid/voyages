@@ -111,7 +111,7 @@ const SPOTS_3 = [
     visiter: "Contempler sur l'Odeonsplatz à Munich la façade jaune rococo et les tours à volutes de l'église des Théatins, puis entrer admirer l'éclat blanc de sa nef baroque, ses stucs sculptés et sa grande coupole.",
     link: ""
   },
-   {
+  {
     id: "munich_sitzender_keiler",
     name: "Munich (München) - Le Sanglier Assis en Bronze (Sitzender Keiler - Neuhauser Straße)",
     country: "Allemagne",
@@ -461,7 +461,7 @@ const SPOTS_3 = [
     visiter: "Pénétrer dans l'Asamkirche sur la Sendlinger Straße à Munich pour contempler l'extraordinaire profusion de stucs dorés, de colonnes torses, de jeux de lumière et de fresques conçus par les frères Asam.",
     link: ""
   },
-   {
+  {
     id: "dachau_memorial_camp_de_concentration",
     name: "Dachau - Le Mémorial du Camp de Concentration de Dachau (KZ-Gedenkstätte Dachau)",
     country: "Allemagne",
@@ -593,7 +593,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "munich_karlsplatz_stachus",
     name: "Munich (München) - La Karlsplatz (Stachus) & La Fontaine Monumentale",
     country: "Allemagne",
@@ -719,7 +719,7 @@ const SPOTS_3 = [
     visiter: "Admirer sur la Neuhauser Straße à Munich la façade Renaissance sculptée de l'église Saint-Michel et son bronze de l'archange terrasseur de dragon, puis découvrir l'immense voûte en berceau de sa nef et la crypte des Wittelsbach.",
     link: ""
   },
-   {
+  {
     id: "augsbourg_cathedrale_visitation_sainte_marie",
     name: "Augsbourg (Augsburg) - Cathédrale de la Visitation de Sainte-Marie (Hoher Dom Mariä Heimsuchung)",
     country: "Allemagne",
@@ -907,7 +907,7 @@ const SPOTS_3 = [
     visiter: "Remonter à pied la Maximilianstraße d'Augsbourg entre l'Hôtel de Ville et la basilique Saint-Ulrich-et-Sainte-Affre pour admirer les palais patriciens Renaissance et rococo des familles Fugger et Schaezler ainsi que les fontaines historiques.",
     link: ""
   },
-   {
+  {
     id: "nuremberg_handwerkerhof",
     name: "Nuremberg - La Cour des Artisans (Handwerkerhof - Königstor)",
     country: "Allemagne",
@@ -1259,7 +1259,7 @@ const SPOTS_3 = [
     visiter: "Rejoindre la rue Unter den Schwibbögen au nord-est de la cathédrale de Ratisbonne pour observer de près les blocs monumentaux et l'arc romain de 179 apr. J.-C. de la Porta Praetoria, ancienne porte nord du camp de Castra Regina.",
     link: ""
   },
-   {
+  {
     id: "nuremberg_pont_du_musee_museumsbruecke",
     name: "Nuremberg - Le Pont du Musée sur la Pegnitz (Museumsbrücke - Cœur de la Vieille Ville)",
     country: "Allemagne",
@@ -1395,7 +1395,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "nuremberg_tiergaertnertorplatz",
     name: "Nuremberg - La Place de la Porte du Parc aux Animaux (Tiergärtnertorplatz - Quartier Saint-Sébald)",
     country: "Allemagne",
@@ -1696,7 +1696,7 @@ const SPOTS_3 = [
     visiter: "S'arrêter sur la Hauptmarkt à Nuremberg pour admirer la flèche gothique sculptée de dix-neuf mètres du Schöner Brunnen, ses quarante figures polychromes et sa grille en fer forgé du XVIe siècle.",
     link: ""
   },
-   {
+  {
     id: "nuremberg_chateau_imperial_kaiserburg",
     name: "Nuremberg - Le Château Impérial (Kaiserburg - Palas, Tour Sinwell & Double Chapelle)",
     country: "Allemagne",
@@ -1793,7 +1793,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "bamberg_old_court_alte_hofhaltung",
     name: "Bamberg - L'Ancienne Cour Épiscopale (Alte Hofhaltung - Domplatz)",
     country: "Allemagne",
@@ -2080,7 +2080,7 @@ const SPOTS_3 = [
     visiter: "Visiter le Mémorial des Procès de Nuremberg au Palais de Justice pour découvrir la célèbre Salle 600 et parcourir l'exposition retraçant le déroulement du Tribunal militaire international de 1945-1946 et la naissance du droit pénal international.",
     link: ""
   },
-   {
+  {
     id: "bamberg_schleuse_100_ludwig_donau_main_kanal",
     name: "Bamberg - L'Écluse 100 du Canal Ludwig-Danube-Main (Schleuse 100)",
     country: "Allemagne",
@@ -2214,7 +2214,7 @@ const SPOTS_3 = [
     visiter: "Contempler les quatre tours et les portails sculptés de la cathédrale impériale de Bamberg sur la Domplatz, puis parcourir sa nef à double chœur pour admirer le Cavalier de Bamberg, le tombeau impérial sculpté par Tilman Riemenschneider et les chœurs roman et gothique.",
     link: ""
   },
-   {
+  {
     id: "rothenburg_ob_der_tauber_stadtmauer_nord",
     name: "Rothenburg ob der Tauber - Les Remparts Nord & Le Chemin de Ronde (Stadtmauer Nord)",
     country: "Allemagne",
@@ -2345,7 +2345,7 @@ const SPOTS_3 = [
     visiter: "Rejoindre l'extrémité nord-ouest des remparts près du Klingentor à Rothenburg ob der Tauber pour découvrir la singulière église fortifiée Saint-Wolfgang, observer son intégration dans l'enceinte médiévale et admirer ses retables gothiques.",
     link: ""
   },
-   {
+  {
     id: "wuerzburg_collegiale_de_neumuenster",
     name: "Wurtzbourg (Würzburg) - Collégiale de Neumünster (Stift Neumünster - Baroque Franconien)",
     country: "Allemagne",
@@ -2460,7 +2460,7 @@ const SPOTS_3 = [
     visiter: "Parcourir à pied l'Alte Mainbrücke sur le fleuve à Wurtzbourg pour admirer les statues baroques des saints et souverains jalonnant le tablier et contempler la vue sur la forteresse du Marienberg, les vignobles et les clochers de la ville.",
     link: ""
   },
-   {
+  {
     id: "wuerzburg_cathedrale_saint_kilian",
     name: "Wurtzbourg (Würzburg) - Cathédrale Saint-Kilian (Dom St. Kilian - Basilique Romane & Cloître Gothique)",
     country: "Allemagne",
@@ -2525,7 +2525,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "wuerzburg_residence_de_wuerzburg",
     name: "Wurtzbourg (Würzburg) - Résidence de Würzburg (Würzburger Residenz - Patrimoine Mondial de l'UNESCO)",
     country: "Allemagne",
@@ -2659,7 +2659,7 @@ const SPOTS_3 = [
     visiter: "Pénétrer dans la Hofkirche à l'angle sud-ouest de la Résidence de Würzburg pour admirer la géométrie courbe des voûtes de Balthasar Neumann, les stucs dorés d'Antonio Bossi, les colonnes en marbre rouge et les retables peints par Tiepolo.",
     link: ""
   },
-   {
+  {
     id: "francfort_eglise_saint_nicolas",
     name: "Francfort-sur-le-Main - L'Ancienne Église Saint-Nicolas (Alte Nikolaikirche - Römerberg)",
     country: "Allemagne",
@@ -2786,7 +2786,7 @@ const SPOTS_3 = [
     visiter: "Entrer dans le Kaiserdom Saint-Barthélemy au cœur de Francfort-sur-le-Main pour admirer sa nef gothique impériale en grès rouge et gravir les marches de sa tour occidentale jusqu'à la plateforme panoramique dominant la ville et les gratte-ciel.",
     link: ""
   },
-   {
+  {
     id: "mayence_cathedrale_saint_martin",
     name: "Mayence (Mainz) - Cathédrale Impériale Saint-Martin (Mainzer Dom)",
     country: "Allemagne",
@@ -2970,7 +2970,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "mayence_place_du_marche_et_fontaine",
     name: "Mayence (Mainz) - La Place du Marché (Markt) & La Fontaine du Marché (Marktbrunnen)",
     country: "Allemagne",
@@ -3061,7 +3061,7 @@ const SPOTS_3 = [
     visiter: "Contempler la façade rococo sculptée de l'Augustinerkirche dans l'Augustinerstraße à Mayence, puis pénétrer dans sa nef lumineuse miraculeusement préservée pour admirer les fresques de voûte de Johann Baptist Enderle, les stucs dorés et l'orgue historique Stumm.",
     link: ""
   },
-   {
+  {
     id: "heidelberg_vieux_pont_et_porte",
     name: "Heidelberg - Le Vieux Pont (Alte Brücke / Karl-Theodor-Brücke) & La Porte du Pont (Brückentor)",
     country: "Allemagne",
@@ -3274,7 +3274,7 @@ const SPOTS_3 = [
     visiter: "Monter jusqu'au château de Heidelberg à 188 mètres d'altitude pour parcourir ses cours et terrasses, admirer les façades Renaissance en grès rouge de l'Ottheinrichsbau et du Friedrichsbau et contempler le panorama sur la vallée du Neckar.",
     link: ""
   },
-   {
+  {
     id: "spire_musee_des_techniques_speyer",
     name: "Spire (Speyer) - Musée des Techniques de Speyer (Technik Museum Speyer)",
     country: "Allemagne",
@@ -3380,7 +3380,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "spire_cathedrale_imperiale_kaiserdom",
     name: "Spire (Speyer) - Cathédrale Impériale Notre-Dame-de-l'Assomption-et-Saint-Étienne (Kaiserdom zu Speyer - UNESCO)",
     country: "Allemagne",
@@ -3550,7 +3550,7 @@ const SPOTS_3 = [
     visiter: "Franchir à pied le passage voûté de l'Altpörtel à l'extrémité ouest de la Maximilianstraße à Spire pour admirer ses cinquante-cinq mètres d'élévation mêlant soubassement roman-gothique du XIIIe siècle, galerie de 1514 et toiture baroque d'ardoise.",
     link: ""
   },
-   {
+  {
     id: "maulbronn_monastere_cistercien_kloster_maulbronn",
     name: "Maulbronn - Monastère Cistercien de Maulbronn (Kloster Maulbronn - Patrimoine Mondial de l'UNESCO)",
     country: "Allemagne",
@@ -3663,7 +3663,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "fribourg_en_brisgau_haus_zum_walfisch",
     name: "Fribourg-en-Brisgau - La Maison à la Baleine (Haus zum Walfisch - Résidence d'Érasme)",
     country: "Allemagne",
@@ -4158,7 +4158,7 @@ const SPOTS_3 = [
     visiter: "Se promener à pied dans la cour du Klosterhof et autour de la Stadthalle à Maulbronn pour admirer l'harmonie des maisons à colombages, des façades en grès et des anciens bâtiments conventuels et municipaux.",
     link: ""
   },
-   {
+  {
     id: "fribourg_en_brisgau_schwabentor",
     name: "Fribourg-en-Brisgau - La Porte de Souabe (Schwabentor - Forêt-Noire)",
     country: "Allemagne",
@@ -4303,7 +4303,7 @@ const SPOTS_3 = [
     visiter: "S'arrêter sur la Münsterplatz à Fribourg-en-Brisgau autour de la fontaine Saint-Georges pour admirer sa vasque octogonale Renaissance, la statue du saint chevalier et l'animation de la place face à la cathédrale.",
     link: ""
   },
-   {
+  {
     id: "meersburg_vieille_ville",
     name: "Meersburg - La Vieille Ville Haute & Basse (Oberstadt & Unterstadt - Lac de Constance)",
     country: "Allemagne",
@@ -4672,7 +4672,7 @@ const SPOTS_3 = [
     visiter: "Observer la grande horloge à coucou près du lac de Titisee à Titisee-Neustadt pour apprécier la sculpture sur bois et ce clin d'œil à l'artisanat traditionnel de la Forêt-Noire.",
     link: ""
   },
-   {
+  {
     id: "schwangau_chateau_de_neuschwanstein_marienbruecke",
     name: "Schwangau - Château de Neuschwanstein depuis le Pont Marienbrücke (Alpes d'Allgäu)",
     country: "Allemagne",
@@ -4996,7 +4996,7 @@ const SPOTS_3 = [
     visiter: "Contempler depuis les rives et promenades du lac de Constance l'immensité lumineuse de ses eaux limpides traversées par le Rhin, les silhouettes des embarcations et le panorama lointain sur les cimes alpines de Suisse et d'Autriche.",
     link: ""
   },
-   {
+  {
     id: "grainau_pfarramt_st_johannes_der_taeufer",
     name: "Grainau - Église Paroissiale Saint-Jean-Baptiste (Kath. Pfarrkirche St. Johannes der Täufer)",
     country: "Allemagne",
@@ -5249,7 +5249,7 @@ const SPOTS_3 = [
     visiter: "Rejoindre à pied la petite chapelle primitive (Ursprungskapelle) située à quelques dizaines de mètres au nord-ouest de la grande église de Wies pour découvrir le lieu originel du miracle de 1738 au milieu des pâturages.",
     link: ""
   },
-   {
+  {
     id: "grainau_rando_autour_lac_eibsee",
     name: "Grainau - Randonnée autour du Lac Eibsee (Eibsee Rundweg - Pied de la Zugspitze)",
     country: "Allemagne",
@@ -5353,7 +5353,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "oberammergau_vieille_ville",
     name: "Oberammergau - La Vieille Ville, Maisons Peintes à Fresques (Lüftlmalerei) & Tradition du Bois",
     country: "Allemagne",
@@ -5402,7 +5402,7 @@ const SPOTS_3 = [
     visiter: "Flâner à pied dans les rues historiques du centre d'Oberammergau pour admirer les façades peintes à fresques en trompe-l'œil (Lüftlmalerei) de la Pilatushaus et des demeures anciennes, découvrir les ateliers de sculpture sur bois et observer l'église Saint-Pierre-et-Saint-Paul dominée par le rocher du Kofel.",
     link: ""
   },
-   {
+  {
     id: "ettal_linderhof_maison_marocaine",
     name: "Ettal - La Maison Marocaine du Parc de Linderhof (Marokkanisches Haus)",
     country: "Allemagne",
@@ -5550,7 +5550,7 @@ const SPOTS_3 = [
     visiter: "Gravir les sentiers boisés du versant oriental du parc de Linderhof jusqu'à 990 mètres d'altitude pour découvrir le Kiosque Maure à coupoles dorées et admirer à travers ses baies le somptueux décor néo-mauresque et le célèbre Trône aux Paons.",
     link: ""
   },
-   {
+  {
     id: "ettal_abbaye_d_ettal",
     name: "Ettal - Abbaye Bénédictine d'Ettal (Kloster Ettal - Baroque & Rococo Bavarois)",
     country: "Allemagne",
@@ -5615,7 +5615,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "garmisch_partenkirchen_gorges_de_partnach",
     name: "Garmisch-Partenkirchen - Les Gorges de la Partnach (Partnachklamm - Massif du Wetterstein)",
     country: "Allemagne",
@@ -5706,7 +5706,7 @@ const SPOTS_3 = [
     visiter: "Rejoindre l'esplanade du stade olympique de Garmisch-Partenkirchen au pied du Gudiberg pour contempler l'élancement aérien en porte-à-faux du Grand Tremplin Olympique avant de poursuivre vers les gorges de la Partnach.",
     link: ""
   },
-   {
+  {
     id: "garmisch_partenkirchen_hameau_de_wamberg",
     name: "Garmisch-Partenkirchen - Le Hameau de Wamberg & Vallée de la Partnach (Alpes de Bavière)",
     country: "Allemagne",
@@ -5821,7 +5821,7 @@ const SPOTS_3 = [
     visiter: "Rejoindre le secteur de l'Eckbauer à 1 237 mètres d'altitude par les sentiers de randonnée depuis Wamberg ou Garmisch-Partenkirchen pour profiter de la terrasse panoramique face au massif du Wetterstein et poursuivre vers les crêtes et vallées voisines.",
     link: ""
   },
-   {
+  {
     id: "canazei_passo_sella",
     name: "Canazei / Selva di Val Gardena - Le Col Sella (Passo Sella / Sellajoch - 2 240 m)",
     country: "Italie",
@@ -6079,7 +6079,7 @@ const SPOTS_3 = [
     visiter: "Faire halte dans le vallon de Pian Schiavaneis sur la route du Passo Sella au-dessus de Canazei pour contempler les cascades dévalant les parois du massif du Sella et observer avec discrétion les marmottes des Alpes dans les pelouses rocheuses environnantes.",
     link: ""
   },
-   {
+  {
     id: "pietrosella_punta_di_i_setti_navi_isolella",
     name: "Pietrosella - Punta di i Setti Navi & Presqu'île de l'Isolella (Rive Sud du Golfe d'Ajaccio)",
     country: "France",
@@ -6136,7 +6136,7 @@ const SPOTS_3 = [
     visiter: "Emprunter le sentier littoral depuis le secteur de la Parata ou de Capo di Feno à l'ouest d'Ajaccio pour descendre jusqu'à la crique sauvage de Cala di Fica, profiter du calme de son anse rocheuse et contempler la transparence de ses eaux méditerranéennes.",
     link: ""
   },
-   {
+  {
     id: "torce_en_vallee_eglise_notre_dame",
     name: "Torcé-en-Vallée - Église Notre-Dame (Nef Gothique à Ogives & Vitrail Renaissance de la Crucifixion)",
     country: "France",
@@ -6221,7 +6221,7 @@ const SPOTS_3 = [
     visiter: "Parcourir les petites routes et chemins ruraux au sud de Torcé-en-Vallée dans la Sarthe pour découvrir le vallon de la Fosse aux Saneux, ses prairies bocagères, ses haies et l'atmosphère paisible de la campagne mancelle.",
     link: ""
   },
-   {
+  {
     id: "ponce_sur_loir_eglise_saint_julien",
     name: "Poncé-sur-Loir - Église Saint-Julien (Peintures Murales Romanes du XIIe Siècle)",
     country: "France",
@@ -6279,7 +6279,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "couture_sur_loir_manoir_de_la_possonniere",
     name: "Couture-sur-Loir - Manoir de la Possonnière (Maison Natale de Pierre de Ronsard)",
     country: "France",
@@ -6426,7 +6426,7 @@ const SPOTS_3 = [
     visiter: "Rejoindre les rives paisibles du Loir à Couture-sur-Loir en contrebas du manoir de la Possonnière pour admirer les bras de rivière verdoyants entourant L'Isle Verte, contempler les reflets des saules et des peupliers et évoquer les vers champêtres de Pierre de Ronsard.",
     link: ""
   },
-   {
+  {
     id: "montmirail_chateau_de_montmirail",
     name: "Montmirail - Château de Montmirail (Perche Sarthois)",
     country: "France",
@@ -6492,7 +6492,7 @@ const SPOTS_3 = [
     visiter: "Pénétrer dans l'église Saint-Michel à Chavaignes dans le sud de la Sarthe pour lever les yeux vers la voûte lambrissée peinte en carène de navire renversée, observer la statue de saint Michel terrassant le dragon et découvrir le retable classique et les décors peints du chœur.",
     link: ""
   },
-   {
+  {
     id: "arville_commanderie_templiere",
     name: "Arville - Commanderie Templière d'Arville (Porche fortifié, Église Notre-Dame, Pigeonnier & Communs)",
     country: "France",
@@ -6572,7 +6572,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "olio_di_calvi_rando_tour_du_mont_san_giovanni",
     name: "Oletta / Poggio-d'Oletta - Randonnée du Tour du Mont San Giovanni (Serra di Pigno / Nebbio)",
     country: "France",
@@ -6611,7 +6611,7 @@ const SPOTS_3 = [
     visiter: "S'élancer sur les sentiers balisés contournant le Mont San Giovanni depuis les hauteurs d'Oletta, de Poggio-d'Oletta ou de la Serra di Pigno pour parcourir la boucle panoramique à 700 mètres d'altitude et profiter de la double vue sur le golfe de Saint-Florent et l'étang de Biguglia.",
     link: ""
   },
-   {
+  {
     id: "mont_des_avaloirs_chapelle_sainte_anne",
     name: "Mont des Avaloirs - Chapelle Sainte-Anne (Saint-Céneri-le-Gérei / Pré-en-Pail-Saint-Samson)",
     country: "France",
@@ -6779,7 +6779,7 @@ const SPOTS_3 = [
     visiter: "Emprunter les sentiers pédestres de la forêt d'Écouves dans l'Orne pour rejoindre les Rochers du Vignage et observer les affleurements de grès armoricain au milieu des hêtraies, chênaies et fougères des sous-bois.",
     link: ""
   },
-   {
+  {
     id: "rannoch_moor_viewpoint",
     name: "Rannoch Moor - Belvédère sur le Plateau de Rannoch (Rannoch Moor Viewpoint)",
     country: "Royaume-Uni",
@@ -7026,7 +7026,7 @@ const SPOTS_3 = [
     visiter: "Emprunter la passerelle sur les quais de la Clyde à côté du Musée Riverside à Glasgow pour monter à bord du trois-mâts barque historique SV Glenlee de 1896, observer son gréement et visiter ses cabines, son pont et ses espaces d'équipage.",
     link: ""
   },
-   {
+  {
     id: "glen_coe_loch_achtriochtan",
     name: "Glen Coe - Le Loch Achtriochtan & Vallée Glaciaire (Glen Coe)",
     country: "Royaume-Uni",
@@ -7263,7 +7263,7 @@ const SPOTS_3 = [
     visiter: "Emprunter avec prudence l'étroite route à voie unique de Glen Etive depuis l'A82 pour rejoindre le belvédère de Skyfall et contempler la perspective solitaire de la vallée encadrée par les hautes montagnes d'Etive.",
     link: ""
   },
-   {
+  {
     id: "fort_william_loch_linnhe_picnic_area",
     name: "Fort William - Aire de Pique-Nique & Panorama sur le Loch Linnhe (Linnhe Picnic Area)",
     country: "Royaume-Uni",
@@ -7353,7 +7353,7 @@ const SPOTS_3 = [
     visiter: "Rejoindre le belvédère de Hagrid sur les hauteurs de Torren Lochan près de Clachaig et de l'entrée ouest de Glen Coe pour reconnaître l'emplacement précis où fut bâtie la cabane d'Hagrid lors du tournage d'Harry Potter et admirer le panorama grandiose sur les montagnes de Glen Coe.",
     link: ""
   },
-   {
+  {
     id: "fort_william_glen_nevis_estate",
     name: "Glen Nevis - Domaine de Glen Nevis & Vallée Glaciaire (Glen Nevis Estate)",
     country: "Royaume-Uni",
@@ -7448,7 +7448,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "kyle_of_lochalsh_loch_alsh_viewpoint",
     name: "Kyle of Lochalsh - Belvédère sur le Loch Alsh (Loch Alsh Viewpoint)",
     country: "Royaume-Uni",
@@ -7628,7 +7628,7 @@ const SPOTS_3 = [
     visiter: "Gravir les sentiers aménagés sur les coteaux entourant la vallée de Glenfinnan jusqu'aux belvédères panoramiques surplombant le viaduc pour admirer la courbe de ses 21 arches en béton massif face au Loch Shiel et guetter le passage du train à vapeur Jacobite.",
     link: ""
   },
-   {
+  {
     id: "trotternish_kilt_rock_waterfall",
     name: "Île de Skye - Falaise de Kilt Rock & Cascade de Mealt (Kilt Rock Waterfall - Trotternish)",
     country: "Royaume-Uni",
@@ -7824,7 +7824,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "trotternish_brides_veil_falls",
     name: "Île de Skye - Cascade du Voile de la Mariée (Bride's Veil Falls - Trotternish)",
     country: "Royaume-Uni",
@@ -7850,7 +7850,7 @@ const SPOTS_3 = [
     visiter: "Faire halte sur la petite aire de stationnement aménagée le long de la route A855 au bord du Loch Leathan au nord de Portree pour contempler la fine chute verticale de Bride's Veil Falls dévalant la paroi basaltique avec l'Old Man of Storr en arrière-plan.",
     link: ""
   },
-    {
+  {
     id: "trotternish_rando_old_man_of_storr",
     name: "Île de Skye - Randonnée de l'Old Man of Storr & Le Sanctuaire (Trotternish Ridge)",
     country: "Royaume-Uni",
@@ -7997,7 +7997,7 @@ const SPOTS_3 = [
     visiter: "S'arrêter sur l'aire de stationnement de Lealt Falls le long de la route A855 au sud de Staffin et suivre le sentier aménagé menant aux deux belvédères surplombant la gorge basaltique et les cascades ainsi qu'aux vestiges de l'ancienne usine de diatomite face à la mer.",
     link: ""
   },
-   {
+  {
     id: "broadford_vue_sommet_beinn_na_caillich",
     name: "Île de Skye - Panorama sur le Sommet Granitique de Beinn na Caillich (Red Cuillin)",
     country: "Royaume-Uni",
@@ -8180,7 +8180,7 @@ const SPOTS_3 = [
     visiter: "Faire halte sur les belvédères bordant la rive orientale du Loch Fada le long de la route A855 au nord de Portree pour contempler le reflet de la crête rocheuse du Storr et du monolithe de l'Old Man of Storr dans les eaux du lac.",
     link: ""
   },
-   {
+  {
     id: "dornie_eilean_donan_castle",
     name: "Dornie - Château d'Eilean Donan (Eilean Donan Castle - Confluence de Trois Lochs)",
     country: "Royaume-Uni",
@@ -8390,7 +8390,7 @@ const SPOTS_3 = [
     visiter: "Se promener à pied le long de Harbour Street au bord de la baie abritée de Plockton pour admirer les cottages blanchis à la chaux, les cordylines exotiques bordant le rivage et la vue sur les îlots boisés et les montagnes d'Applecross au-delà du Loch Carron.",
     link: ""
   },
-   {
+  {
     id: "loch_ness_wellington_bomber_viewpoint",
     name: "Loch Ness - Belvédère du Bombardier Wellington & Rive Septentrionale du Loch Ness",
     country: "Royaume-Uni",
@@ -8548,7 +8548,7 @@ const SPOTS_3 = [
     visiter: "S'arrêter sur l'aire panoramique de Lundie Viewpoint le long de la route A87 à l'entrée de Glen Shiel pour embrasser le panorama sur le Loch Lundie, les versants abrupts des montagnes de Kintail et le défilé glaciaire plongeant vers la côte ouest.",
     link: ""
   },
-   {
+  {
     id: "glenshee_parish_church",
     name: "Glenshee - Église Paroissiale de Glenshee (Glenshee Parish Church - Spittal of Glenshee)",
     country: "Royaume-Uni",
@@ -8891,7 +8891,7 @@ const SPOTS_3 = [
     visiter: "Parcourir les sentiers aménagés à travers la lande de Culloden Battlefield pour suivre le déploiement des lignes jacobites et gouvernementales jalonnées de drapeaux, se recueillir devant le grand cairn mémoriel et les stèles des clans, et découvrir l'ancien cottage au toit de chaume de Leanach.",
     link: ""
   },
-   {
+  {
     id: "edimbourg_royal_mile_high_street",
     name: "Édimbourg - Le Royal Mile (High Street & Colonne Vertébrale de la Old Town)",
     country: "Royaume-Uni",
@@ -9057,7 +9057,7 @@ const SPOTS_3 = [
     visiter: "Franchir les grilles monumentales en fer forgé au bas du Royal Mile pour contempler la façade symétrique à tourelles du palais de Holyrood dominée par les reliefs d'Arthur's Seat, puis visiter les Grands Appartements, la chambre de Marie Stuart et les ruines gothiques de l'abbaye.",
     link: ""
   },
-   {
+  {
     id: "edimbourg_scott_monument",
     name: "Édimbourg - Le Scott Monument (Princes Street Gardens)",
     country: "Royaume-Uni",
@@ -9246,7 +9246,7 @@ const SPOTS_3 = [
     visiter: "Descendre en flânant le trottoir inférieur de Victoria Street pour admirer l'alignement courbe des devantures colorées et des hautes façades de pierre, puis emprunter les escaliers conduisant à Victoria Terrace afin de surplomber toute la perspective de la rue en direction de West Bow et Grassmarket.",
     link: ""
   },
-   {
+  {
     id: "edimbourg_dean_village_water_of_leith",
     name: "Édimbourg - Dean Village & Sentier de la Water of Leith (Water of Leith Walkway)",
     country: "Royaume-Uni",
@@ -9366,7 +9366,7 @@ const SPOTS_3 = [
     visiter: "Gravir les degrés du portique ionique de la Scottish National Gallery sur The Mound au centre d'Édimbourg pour parcourir gratuitement ses salles lumineuses, des retables de la Renaissance italienne (Léonard de Vinci, Raphaël, Botticelli) jusqu'aux toiles impressionnistes et post-impressionnistes (Monet, Van Gogh, Gauguin) et aux galeries souterraines dédiées à l'art écossais.",
     link: ""
   },
-   {
+  {
     id: "solesmes_eglise_paroissiale_notre_dame",
     name: "Solesmes - Église Paroissiale Notre-Dame",
     country: "France",
@@ -9444,7 +9444,7 @@ const SPOTS_3 = [
     visiter: "Contempler depuis le pont et les berges de la Sarthe l'imposante silhouette fortifiée des bâtiments conventuels de l'abbaye Saint-Pierre surplombant la rivière, puis pénétrer dans l'église abbatiale pour admirer sa nef voûtée d'ogives étoilées et les deux ensembles sculptés monumentaux des Saints de Solesmes dans le transept.",
     link: ""
   },
-   {
+  {
     id: "asnieres_sur_vegre_le_vieux_pont",
     name: "Asnières-sur-Vègre - Le Vieux Pont Médiéval sur la Vègre",
     country: "France",
@@ -9576,7 +9576,7 @@ const SPOTS_3 = [
     visiter: "Rejoindre le cœur du village historique de Juigné-sur-Sarthe surplombant la rivière pour admirer l'extérieur de l'église Saint-Martin, puis pénétrer dans la nef afin de contempler sa charpente lambrissée en carène de navire, sa poutre de gloire et son monumental retable baroque en tuffeau et marbre du XVIIe siècle.",
     link: ""
   },
-   {
+  {
     id: "champagne_eglise_saint_desire",
     name: "Champagné - Église Paroissiale Saint-Désiré",
     country: "France",
@@ -9653,7 +9653,7 @@ const SPOTS_3 = [
     visiter: "Observer depuis les abords du pont Leduc-Ladevèze et les berges aménagées de l'Huisne à Champagné l'architecture traditionnelle du moulin à eau, son déversoir et les reflets de ses façades dans le cours d'eau.",
     link: ""
   },
-   {
+  {
     id: "palasca_rando_plage_de_l_acciolu",
     name: "Palasca - Randonnée & Crique Sauvage de l'Acciolu (Désert des Agriates)",
     country: "France",
@@ -9688,7 +9688,7 @@ const SPOTS_3 = [
     visiter: "Emprunter le sentier littoral des Agriates depuis la plage de l'Ostriconi ou descendre les pistes pédestres traversant le maquis depuis la Bocca di Vezzu et le secteur de Ghignu pour rejoindre la crique isolée de l'Acciolu, se baigner dans ses eaux turquoise limpides et contempler la vue sur le Cap Corse.",
     link: ""
   },
-   {
+  {
     id: "elven_forteresse_de_largoet_tours_d_elven",
     name: "Elven - Forteresse de Largoët (Les Tours d'Elven)",
     country: "France",
@@ -9737,7 +9737,7 @@ const SPOTS_3 = [
     visiter: "Franchir le châtelet d'entrée de la forteresse de Largoët au cœur des bois d'Elven pour accéder à la cour intérieure, contourner l'étang afin d'embrasser la silhouette verticale vertigineuse du grand donjon octogonal et gravir son escalier en vis jusqu'au sommet offrant un vaste panorama sur les landes de Lanvaux.",
     link: ""
   },
-   {
+  {
     id: "locmariaquer_pointe_de_kerpenhir",
     name: "Locmariaquer - La Pointe de Kerpenhir & Goulet du Golfe du Morbihan",
     country: "France",
@@ -10093,7 +10093,7 @@ const SPOTS_3 = [
     visiter: "Suivre le sentier côtier de la Côte Sauvage jusqu'au belvédère de Port-Blanc à Saint-Pierre-Quiberon pour contempler d'en haut l'arche naturelle de granite enjambant les flots, et descendre sur la crique à marée basse en respectant la sécurité des falaises.",
     link: ""
   },
-   {
+  {
     id: "locmariaquer_port_et_cale",
     name: "Locmariaquer - Le Port & Les Quais sur le Golfe du Morbihan",
     country: "France",
@@ -10236,7 +10236,7 @@ const SPOTS_3 = [
     visiter: "Gravir les pentes gazonnées du tumulus géant de Mané er Hroeck au sud de Locmariaquer pour embrasser la vue sur l'entrée du golfe du Morbihan, puis descendre par l'escalier aménagé au cœur du tertre afin d'observer la chambre funéraire fermée en pierre sèche et la célèbre stèle gravée de motifs symboliques.",
     link: ""
   },
-   {
+  {
     id: "la_roche_bernard_centre_historique_village",
     name: "La Roche-Bernard - Cité Historique, Place du Bouffay & Vieilles Ruelles",
     country: "France",
@@ -10327,7 +10327,7 @@ const SPOTS_3 = [
     visiter: "Accéder au tumulus du Mané Lud au nord du bourg de Locmariaquer et pénétrer sous le couloir mégalithique pour admirer l'imposante dalle de couverture monolithe ainsi que les nombreuses gravures néolithiques (écussons, crosses, haches et embarcations) sculptées sur les piliers de granite.",
     link: ""
   },
-   {
+  {
     id: "arradon_iles_logoden",
     name: "Arradon - Les Îles Logoden (Grande et Petite Logoden - Golfe du Morbihan)",
     country: "France",
@@ -10401,7 +10401,7 @@ const SPOTS_3 = [
     visiter: "Accéder au promontoire rocheux du Ruicard surplombant le port de La Roche-Bernard pour observer de près les canons historiques du vaisseau Le Juste posés sur le rocher et profiter de la vue plongeante sur les quais, les bateaux et la vallée boisée de la Vilaine.",
     link: ""
   },
-   {
+  {
     id: "castellammare_di_stabia_chiesa_santa_croce_via_salario",
     name: "Castellammare di Stabia - Église Santa Croce / Santissimo Crocifisso (Via Salario)",
     country: "Italie",
@@ -10430,7 +10430,7 @@ const SPOTS_3 = [
     visiter: "Gravir les ruelles anciennes de la Via Salario depuis le centre historique de Castellammare di Stabia jusqu'à l'église Santa Croce pour pénétrer dans sa nef unique lumineuse. Les visiteurs admirent l'harmonie chromatique des stucs blancs et des murs vert amande, la chaire en bois sculpté ainsi que le maître-autel campanien en marbres polychromes dominé par le retable doré du chœur.",
     link: ""
   },
-   {
+  {
     id: "pompei_villa_de_diomede",
     name: "Pompéi - Villa de Diomède (Villa di Diomede - Via dei Sepolcri)",
     country: "Italie",
@@ -10520,7 +10520,7 @@ const SPOTS_3 = [
     visiter: "Poursuivre la promenade au nord-ouest au-delà de la Via dei Sepolcri et de la Villa de Diomède pour atteindre la Villa des Mystères. Les visiteurs parcourent le grand péristyle, la cour agricole du pressoir à vin et les salons décorés d'architectures illusionnistes du Deuxième Style avant de contempler de près la célèbre frise grandeur nature de la salle des Mystères.",
     link: ""
   },
-   {
+  {
     id: "pompei_maison_de_l_ours_blesse",
     name: "Pompéi - Maison de l'Ours Blessé (Casa dell'Orso Ferito - Regio VII)",
     country: "Italie",
@@ -10605,7 +10605,7 @@ const SPOTS_3 = [
     visiter: "Rejoindre le secteur septentrional de Pompéi (Regio VI, Insula 15) pour franchir l'entrée de la Casa dei Vettii et admirer la fresque célèbre de Priape dans le vestibule. Les visiteurs contournent ensuite le grand péristyle orné de sculptures et de vasques pour contempler successivement les chefs-d'œuvre picturaux des grands salons du Quatrième Style — la Salle d'Ixion, la Salle de Penthée et la Salle des Amours — ainsi que l'atrium principal aux deux coffres-forts.",
     link: ""
   },
-   {
+  {
     id: "pompei_quadriportique_des_theatres",
     name: "Pompéi - Quadriportique des Théâtres & Caserne des Gladiateurs (Quadriportico dei Teatri - Regio VIII)",
     country: "Italie",
@@ -10667,7 +10667,7 @@ const SPOTS_3 = [
     visiter: "Accéder à la Maison de Siricus depuis le Vicolo del Lupanare dans la Regio VII pour observer la célèbre inscription en mosaïque « Salve Lucru » sur le seuil d'entrée, puis parcourir les deux atriums communicants et les salles de réception ornées de fresques mythologiques et de pavements en marbres marquetés.",
     link: ""
   },
-   {
+  {
     id: "pompei_maison_des_ceii",
     name: "Pompéi - Maison des Ceii (Casa dei Ceii - Regio I)",
     country: "Italie",
@@ -10704,7 +10704,7 @@ const SPOTS_3 = [
     visiter: "S'engager dans la ruelle secondaire au sud de la Via dell'Abbondanza (Regio I, Insula 6) pour admirer la façade en stuc à bossages de la Maison des Ceii avant de pénétrer dans son atrium tétrastyle. Les visiteurs rejoignent ensuite le jardin arrière pour contempler de près l'éclat retrouvé de la grande fresque cynégétique du paradeisos ainsi que les panneaux nilotiques et les décors de jardin ornant les piliers.",
     link: ""
   },
-   {
+  {
     id: "pompei_thermopolium_et_maison_de_vetutius_placidus",
     name: "Pompéi - Thermopolium & Maison de Lucius Vetutius Placidus (Regio I)",
     country: "Italie",
@@ -10749,7 +10749,7 @@ const SPOTS_3 = [
     visiter: "S'arrêter sur le trottoir de la Via dell'Abbondanza dans la Regio I pour observer le comptoir en L incrusté de marbres colorés et les grandes jarres (dolia) encastrées du thermopolium de Vetutius Placidus. Les visiteurs détaillent ensuite le célèbre lararium peint dédié aux dieux du foyer et du commerce, puis observent les salles intérieures décorées de panneaux du Quatrième Style pompéien à fond rouge.",
     link: ""
   },
-   {
+  {
     id: "pompei_casa_del_frutteto",
     name: "Pompéi - Maison du Verger (Casa del Frutteto / Casa dei Cubicoli Floreali)",
     country: "Italie",
@@ -10799,7 +10799,7 @@ const SPOTS_3 = [
     visiter: "Parcourir la Via dell'Abbondanza dans le secteur méridional de Pompéi (Regio I, Insula 9) pour pénétrer dans la Casa del Frutteto et admirer successivement les deux cubicula peints du Troisième Style. Les visiteurs observent de près le réalisme botanique des arbres fruitiers et des oiseaux du jardin sacré isiaque avant de contempler l'élégance feutrée des parois à fond noir laqué ornées d'architectures filiformes et de paysages miniatures.",
     link: ""
   },
-   {
+  {
     id: "naples_quartiers_espagnols_largo_maradona",
     name: "Naples - Quartiers Espagnols & Largo Maradona (Quartieri Spagnoli)",
     country: "Italie",
@@ -10844,7 +10844,7 @@ const SPOTS_3 = [
     visiter: "S'engager à pied depuis la Via Toledo dans le dédale rectiligne des ruelles montantes des Quartiers Espagnols pour observer la vie quotidienne des vicoli, les petits autels votifs de façade et les perspectives spectaculaires sur le Vésuve. Rejoindre ensuite le Largo Maradona sur la Via Emanuele de Deo pour admirer le célèbre portrait mural géant de Diego Maradona ainsi que les nombreuses œuvres de street-art et mémoriaux tapissant les murs de la placette.",
     link: ""
   },
-   {
+  {
     id: "naples_eglise_san_domenico_maggiore",
     name: "Naples - Basilique Saint-Dominique-Majeur (Basilica di San Domenico Maggiore)",
     country: "Italie",
@@ -10931,7 +10931,7 @@ const SPOTS_3 = [
     visiter: "Contourner la balustrade de la Guglia dell'Immacolata au centre de la Piazza del Gesù Nuovo pour admirer sous tous les angles le foisonnement sculptural des registres en marbre blanc et pierre grise, détailler les bas-reliefs mariaux de Matteo Bottiglieri et lever les yeux vers la statue dorée de la Vierge se découpant sur le ciel napolitain.",
     link: ""
   },
-   {
+  {
     id: "castellammare_di_stabia_cathedrale_santa_maria_assunta",
     name: "Castellammare di Stabia - Concathédrale Santa Maria Assunta e San Catello",
     country: "Italie",
@@ -10960,7 +10960,7 @@ const SPOTS_3 = [
     visiter: "Contempler depuis la Piazza Giovanni XXIII l'élévation symétrique de la façade néo-Renaissance avant de franchir le portail central pour embrasser la perspective lumineuse de la grande nef. Les visiteurs admirent le plafond doré à caissons, le pavage en marbres polychromes ainsi que les retables baroques de Giuseppe Bonito et Luca Giordano et le célèbre Presepe conservés dans les chapelles latérales.",
     link: ""
   },
-   {
+  {
     id: "ercolano_mont_vesuve_gran_cono",
     name: "Mont Vésuve (Parco Nazionale del Vesuvio)",
     country: "Italie",
@@ -11042,7 +11042,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "caserte_palais_royal_reggia",
     name: "Caserte - Palais Royal de Caserte (Reggia di Caserta)",
     country: "Italie",
@@ -11162,7 +11162,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "caserte_fontaine_de_diane_et_acteon",
     name: "Caserte - Fontaine Monumentale de Diane et Actéon (Fontana di Diana e Atteone)",
     country: "Italie",
@@ -11240,7 +11240,7 @@ const SPOTS_3 = [
     visiter: "Contempler depuis la promenade centrale du parc royal la façade courbe en hémicycle de la Fontaine d'Éole, observer les nombreuses statues des Vents logées dans les arcades rocheuses ainsi que les cascades d'eau alimentant le canal inférieur en direction du palais.",
     link: ""
   },
-   {
+  {
     id: "caserte_tempietto_del_lago_delle_ninfee",
     name: "Caserte - Petit Temple du Lac des Nymphéas (Tempietto del Lago delle Ninfee - Giardino Inglese)",
     country: "Italie",
@@ -11288,7 +11288,7 @@ const SPOTS_3 = [
     visiter: "Pénétrer sous les voûtes fraîches en pierre volcanique du Cryptoportique au sommet du Jardin Anglais pour parcourir la galerie semi-circulaire ornée de statues antiques en marbre, observer les jeux d'ombre et de lumière filtrant par les ouvertures de la voûte et déboucher sur le bassin pittoresque du Bagno di Venere.",
     link: ""
   },
-   {
+  {
     id: "yaiza_bordure_parc_national_timanfaya",
     name: "Yaiza - Bordure & Champs de Lave du Parc National de Timanfaya (Montañas del Fuego)",
     country: "Espagne",
@@ -11319,7 +11319,7 @@ const SPOTS_3 = [
     visiter: "Faire halte sur les aires panoramiques aménagées en bordure de la route LZ-67 à l'entrée du Parc national de Timanfaya pour contempler l'immensité silencieuse des champs de lave noire s'étendant jusqu'aux cônes rouges des Montañas del Fuego et observer le contraste graphique entre le ruban d'asphalte et le chaos basaltique.",
     link: ""
   },
-   {
+  {
     id: "haria_cueva_de_la_paloma",
     name: "Haría - Tube Volcanique de la Cueva de la Paloma (Malpaís de la Corona)",
     country: "Espagne",
@@ -11597,7 +11597,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "tinajo_caldera_colorada_bombe_volcanique",
     name: "Tinajo - Volcan Montaña Colorada & Bombe Volcanique Géante (Caldera Colorada)",
     country: "Espagne",
@@ -11706,7 +11706,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "haria_rando_volcan_la_corona",
     name: "Haría - Randonnée & Cratère du Volcan de la Corona (Volcán de la Corona)",
     country: "Espagne",
@@ -11894,7 +11894,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "teguise_ville_historique",
     name: "Teguise - Ancienne Capitale Historique & Ensemble Patrimonial (Villa de Teguise)",
     country: "Espagne",
@@ -12048,7 +12048,7 @@ const SPOTS_3 = [
     visiter: "S'arrêter en bordure de la route LZ-404 entre Teseguite et El Mojón pour parcourir à pied les sentiers sinueux serpentant au cœur de l'amphithéâtre minéral de Los Roferos. Les visiteurs explorent avec précaution ces couloirs de roche volcanique friable pour admirer la finesse des strates pyroclastiques, les arches naturelles et les jeux d'ombres dessinés par le soleil sur ces sculptures géologiques.",
     link: ""
   },
-   {
+  {
     id: "yaiza_eglise_nuestra_senora_de_los_remedios",
     name: "Yaiza - Église Notre-Dame des Remèdes (Iglesia de Nuestra Señora de los Remedios)",
     country: "Espagne",
@@ -12482,7 +12482,7 @@ const SPOTS_3 = [
     visiter: "Parcourir la route sinueuse LZ-30 traversant le cœur de la vallée viticole de La Geria pour contempler à perte de vue le maillage géométrique des entonnoirs de cendres noires et des murets en demi-lune protégeant les ceps de vigne. Les visiteurs font halte dans l'une des caves historiques bordant la route pour observer l'architecture traditionnelle des bodegas et déguster les vins blancs secs ou doux de Malvoisie volcanique.",
     link: ""
   },
-   {
+  {
     id: "arucas_casa_de_la_cultura_ayuntamiento",
     name: "Arucas - Maison de la Culture & Hôtel de Ville Historique (Casa de la Cultura - Ayuntamiento de Arucas)",
     country: "Espagne",
@@ -12752,7 +12752,7 @@ const SPOTS_3 = [
     visiter: "Rejoindre par la route côtière longeant les bananeraies de Gáldar l'esplanade sauvage de Punta Sardina pour approcher la tour blanche et rouge du phare et observer le déferlement spectaculaire des vagues atlantiques sur la plate-forme basaltique, tout en contemplant l'horizon marin ouvert vers l'île de Tenerife.",
     link: ""
   },
-   {
+  {
     id: "artenara_mirador_de_pinos_de_galdar",
     name: "Artenara - Belvédère de Pinos de Gáldar (Mirador de los Pinos de Gáldar)",
     country: "Espagne",
@@ -12986,7 +12986,7 @@ const SPOTS_3 = [
     visiter: "Une halte sur la place pavée devant l'église permet d'admirer l'équilibre architectural de sa façade blanche et grise dominée par le haut clocher latéral et encadrée par les sommets rocheux de Tejeda. Les visiteurs franchissent le portail pour apprécier la clarté des trois nefs, la charpente en bois de pin tea et le retable dédié à Notre-Dame du Secours.",
     link: ""
   },
-   {
+  {
     id: "galdar_drago_tricentenario_casas_consistoriales",
     name: "Gáldar - Dragonnier Tricentenaire de l'Hôtel de Ville (Drago Tricentenario de las Casas Consistoriales)",
     country: "Espagne",
@@ -13381,7 +13381,7 @@ const SPOTS_3 = [
     visiter: "Une halte sur l'aire de stationnement aménagée dans le virage de la route GC-21 permet d'accéder à la terrasse du belvédère pour contempler la vue plongeante sur le village de Teror, le dôme verdoyant de la Finca de Osorio et le littoral atlantique s'étendant jusqu'à la baie de Las Palmas.",
     link: ""
   },
-   {
+  {
     id: "santa_maria_de_guia_cenobio_de_valeron",
     name: "Santa María de Guía - Grenier Fortifié Préhispanique du Cenobio de Valerón",
     country: "Espagne",
@@ -13481,7 +13481,7 @@ const SPOTS_3 = [
     visiter: "Une halte sur la Plaza de Santiago permet de contempler la symétrie monumentale de la façade en pierre grise encadrée de ses deux tours campaniles. Les visiteurs franchissent le portail pour admirer l'ampleur des trois nefs néoclassiques, observer le maître-autel dédié à saint Jacques le Majeur, découvrir les sculptures de José Luján Pérez ainsi que les historiques fonts baptismaux en faïence verte du XVe siècle.",
     link: ""
   },
-   {
+  {
     id: "telde_el_bufadero_la_garita",
     name: "Telde - Geyser Marin d'El Bufadero de la Garita",
     country: "Espagne",
@@ -13731,7 +13731,7 @@ const SPOTS_3 = [
     visiter: "Suivre le sentier littoral aménagé en caillebotis de bois depuis l'extrémité nord de Las Canteras pour longer les falaises basaltiques de La Isleta jusqu'à la baie d'El Confital. Les promeneurs observent les mares naturelles formées dans la lave noire à marée basse, admirent les évolutions des surfeurs sur la célèbre vague droite et profitent d'une vue panoramique complète sur l'arc de cercle de la plage de Las Canteras.",
     link: ""
   },
-   {
+  {
     id: "santa_brigida_rando_pico_et_caldeira_bandama",
     name: "Santa Brígida - Randonnée du Pico & de la Caldeira de Bandama (Monumento Natural de Bandama)",
     country: "Espagne",
@@ -13822,7 +13822,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "aguimes_maisons_troglodytes_guayadeque",
     name: "Agüimes - Maisons Troglodytes du Barranco de Guayadeque (Cuevas de Guayadeque)",
     country: "Espagne",
@@ -13997,7 +13997,7 @@ const SPOTS_3 = [
     visiter: "Descendre à pied le chemin pavé depuis le parking supérieur pour déambuler dans les ruelles minuscules du village de Tufia et admirer les maisons blanches aux volets bleu marin adossées ou creusées dans la falaise. Les visiteurs profitent ensuite de la crique paisible de sable noir avant de grimper sur le promontoire voisin pour observer les vestiges des maisons préhispaniques en pierre sèche surplombant l'océan.",
     link: ""
   },
-   {
+  {
     id: "tejeda_village_el_toscon_mirador",
     name: "Tejeda - Hameau d'El Toscón & Belvédère de la Caldeira (El Toscón de Tejeda)",
     country: "Espagne",
@@ -14135,7 +14135,7 @@ const SPOTS_3 = [
     visiter: "Une halte sur l'esplanade aménagée du col le long de la route GC-60 permet d'accéder à la terrasse du belvédère et de contempler la plongée vertigineuse dans le canyon du barranco de Fataga. Les visiteurs prennent le temps d'observer les strates volcaniques colorées des parois rocheuses ainsi que l'horizon méridional ouvrant sur les dunes de Maspalomas et l'océan Atlantique.",
     link: ""
   },
-   {
+  {
     id: "tejeda_randonnee_roque_nublo",
     name: "Tejeda - Randonnée & Monolithe Sacré du Roque Nublo (Monumento Natural del Roque Nublo)",
     country: "Espagne",
@@ -14224,7 +14224,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "mogan_moulin_a_vent",
     name: "Mogán - Moulin à Vent Historique (Molino de Viento de Mogán / Molino Quemado)",
     country: "Espagne",
@@ -14281,7 +14281,7 @@ const SPOTS_3 = [
     visiter: "Une halte sur l'aire de stationnement du col le long de la route GC-60 permet de s'avancer jusqu'à la terrasse panoramique du mirador et d'observer la grande croix de pierre marquant le passage historique. Les visiteurs contemplent la vue plongeante sur le village de San Bartolomé de Tirajana au creux de la caldeira ainsi que les forêts de pins canariens s'étendant vers les sommets centraux d'Ayacata et du Roque Nublo.",
     link: ""
   },
-   {
+  {
     id: "mogan_zona_arqueologica_canada_de_los_gatos",
     name: "Mogán - Site Archéologique de la Cañada de Los Gatos (Zona Arqueológica de Cañada de Los Gatos)",
     country: "Espagne",
@@ -14511,7 +14511,7 @@ const SPOTS_3 = [
     visiter: "S'avancer jusqu'à la rambarde vitrée de la plateforme en encorbellement du Mirador del Balcón pour éprouver le vertige de l'à-pic au-dessus de l'océan Atlantique et admirer l'alignement spectaculaire des falaises de la « Queue du Dragon ». Les visiteurs profitent également de la vue plongeante sur la plaine de La Aldea de San Nicolás et scrutent l'horizon marin en direction de l'île de Tenerife.",
     link: ""
   },
-   {
+  {
     id: "gran_canaria_puerto_de_mogan",
     name: "Mogán - Port de Plaisance & Village des Pêcheurs (Puerto de Mogán)",
     country: "Espagne",
@@ -14528,7 +14528,7 @@ const SPOTS_3 = [
     era_label: "Marina Architecturale à Canaux (Années 1980), Quartier Historique des Pêcheurs & Plage Abritée",
     century: "XXe siècle",
     category: "habitation",
-    counts: {  habitation: 1  },
+    counts: { habitation: 1 },
     lat: 27.81734,
     lng: -15.76541,
     image: "https://lh3.googleusercontent.com/pw/AP1GczMMXvnk4HS1xheYkvy9N3pdxofolbvlMQ0KexcU9SpIUYB60G_OvCryOPRtz2hzBIdFiEjJrZK0-nb1PHGIrW3M0DrzW5XUR4QHg6r-Wu5bfbgGu1yu37xTYgOk58fgNVOYCbDBcU8Rj_MJ7f99bKvm8A=w1379-h919-s-no-gm?authuser=0",
@@ -14578,7 +14578,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "gran_canaria_dunes_de_maspalomas",
     name: "San Bartolomé de Tirajana - Réserve Naturelle des Dunes de Maspalomas (Dunas de Maspalomas)",
     country: "Espagne",
@@ -14638,7 +14638,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "aguimes_barranco_de_las_vacas",
     name: "Agüimes - Canyon de Tuf Volcanique du Barranco de Las Vacas (Tobas de Colores)",
     country: "Espagne",
@@ -14755,7 +14755,7 @@ const SPOTS_3 = [
     visiter: "Une halte sur l'aire aménagée le long de la route GC-651 permet d'accéder à la terrasse du belvédère d'El Guriete pour contempler la vue plongeante sur la palmeraie de La Sorrueda et le miroir d'eau du barrage de Tirajana. Les visiteurs prennent le temps d'observer de face la masse imposante du piton archéologique de La Fortaleza de Ansite et la stratification spectaculaire des falaises encadrant la caldeira.",
     link: ""
   },
-   {
+  {
     id: "aguimes_eglise_san_sebastian",
     name: "Agüimes - Église Saint-Sébastien (Iglesia Parroquial de San Sebastián)",
     country: "Espagne",
@@ -14786,7 +14786,7 @@ const SPOTS_3 = [
     visiter: "Une halte sur l'esplanade pavée de la Plaza del Rosario permet de prendre du recul pour admirer la symétrie monumentale de la façade en pierre volcanique grise et les deux tours campaniles jumelles. Les visiteurs franchissent le portail néoclassique pour découvrir l'élévation grandiose des trois nefs, lever les yeux vers la lumière zénithale de la coupole centrale et contempler les sculptures d'art sacré de José Luján Pérez conservées dans les chapelles latérales.",
     link: ""
   },
-   {
+  {
     id: "santa_cruz_tenerife_iglesia_matriz_concepcion",
     name: "Santa Cruz de Tenerife - Église Matrice de la Conception (Iglesia Matriz de Nuestra Señora de la Concepción)",
     country: "Espagne",
@@ -14922,7 +14922,7 @@ const SPOTS_3 = [
       }
     ]
   },
-   {
+  {
     id: "anaga_playa_roque_de_las_bodegas",
     name: "Santa Cruz de Tenerife - Plage du Roque de las Bodegas (Playa del Roque de las Bodegas)",
     country: "Espagne",
@@ -14992,7 +14992,7 @@ const SPOTS_3 = [
     visiter: "S'arrêter sur l'esplanade panoramique du belvédère de Benijo pour admirer la vue plongeante sur la crique de sable noir et les pitons rocheux surgissant des vagues. Les visiteurs empruntent ensuite le sentier en escaliers aménagé dans la falaise pour descendre jusqu'au rivage à marée basse, contemplant le reflet des aiguilles des Roques de Anaga sur le sable humide et la puissance spectaculaire du ressac atlantique.",
     link: ""
   },
-   {
+  {
     id: "anaga_village_taganana",
     name: "Santa Cruz de Tenerife - Village Historique de Taganana & Vallée d'Anaga",
     country: "Espagne",
