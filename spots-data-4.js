@@ -7,6 +7,173 @@
 const SPOTS_4 = [
   // ▼ INSÉRER LES NOUVEAUX POI ICI (EN HAUT DE LA LISTE) ▼
 {
+    id: "la_coudre_eglise_saint_germain",
+    name: "La Coudre (Belforêt-en-Perche) - L'Église Saint-Germain (Voûte Lambrissée & Tympan Peint)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Normandie",
+    department: "Orne (61)",
+    subdiv: "Belforêt-en-Perche",
+    altitude: 108,
+    transport: "a_pied",
+    era_group: "moderne",
+    era_label: "Sanctuaire Paroissial du Perche (XIIe-XVIIe Siècles), Voûte en Berceau Lambrissée, Tympan Peint & Retables Classiques",
+    century: "XVIIe siècle",
+    category: "religieux",
+    counts: {},
+    lat: 48.28113,
+    lng: 0.60409,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczPPgnLuC4IbZ8ziqxZqQ_KZeTqOOVnVKlpmWyL96tPB8qJ3I6PiJa06rfVZZQxUXjh-0ljOxrobtWMdbTLlV928lyVjCjA9tDbRR11sdqNXYI2l0MSOAep_bje4e-56SeS-3o1w6hnl0LlP-niGv96Uow=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOSuRseAY7KMySwWbxg2IAym6lC5TWT7nCNzpQ0RlGnZa4lg2acjUSZIpMbcXlyYw6s3q7lkFlKzk2fKWSXxhfD0rCB9jMFCWUBtUk3v0mZ3BjQZTQpbcbdhFwjl4UTZWjATExw6bIwNvcC9mBXLA86sQ=w1379-h919-s-no-gm?authuser=0",
+        caption: "La nef unique mène le regard vers un chœur plus étroit, créant une perspective rythmée par la présence massive de lustres à pampilles et d'un mobilier liturgique imposant.\n\nL’un des éléments les plus remarquables est la voûte en lambris de bois, caractéristique des églises de la région, qui forme un berceau continu sur la nef. Cette structure est renforcée par des poutres de gloire (entraits) transversales, peintes de motifs géométriques et héraldiques. Au-dessus de l'arc triomphal séparant la nef du chœur, un exceptionnel décor peint sur bois occupe le tympan, illustrant des scènes bibliques dont une Résurrection et une Nativité, encadrées par une frise ornementale bleue.\n\nLe mobilier de l’époque baroque et classique occupe une place prépondérante dans l’espace sacré. De part et d’autre de l’ouverture du chœur, deux retables latéraux en pierre ou stuc polychrome, dédiés à la Vierge et au Sacré-Cœur, présentent une architecture complexe avec colonnes, frontons interrompus et niches abritant des statues. La chaire à prêcher en bois sculpté, adossée au mur nord, ainsi que les nombreux tableaux de chemin de croix et les autels secondaires, complètent cet ensemble qui reflète l'esthétique de la Contre-Réforme."
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczNaNw5owkgcA0Uec7SjskwSfUmJ_1WR7_bTLs2JcBFJEKNktUCMXOssue3FONNhrrhzclTD7ka4HqYH50-Yg6F8wUrC6rXR-5yoTcdMhVsDCCzP_EQY0cC0nsPAdCyWb9NK592HqwSqD3xwxRpZW_RMUg=w1379-h919-s-no-gm?authuser=0",
+        caption: "Le chœur, au fond, abrite un maître-autel monumental dont le retable s'élève jusqu'à la base de la voûte. Ce dernier est orné de peintures et de dorures qui captent la lumière latérale provenant des vitraux. La présence d'une maquette de l'église au premier plan souligne l'attachement de la communauté à la préservation de son patrimoine bâti. L'atmosphère générale, entre la simplicité des murs de pierre calcaire et la luxuriance du mobilier, fait de Saint-Germain de La Coudre un exemple majeur de l'art religieux percheron."
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMQ-nP7frepPUlq-TXpcyqq9ozDGE2utYjRhdM1VvVtL1x1z_0uxDauihnrAMy4t8-a_CYJT9UhE3NLsRIGrRrCeIRa485Ua00G4yVs7H-4WXeCy0JjE4vthiaLxPmxSotGNXo1cmkSK_OJ3XIEWpLxTQ=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "Au cœur du bourg rural de La Coudre, sur la commune de Belforêt-en-Perche dans l'Orne, l'église paroissiale Saint-Germain offre un remarquable condensé de l'architecture religieuse traditionnelle du Perche normand. Son vaisseau d'origine romane en pierre calcaire blonde et grès roussard fut remanié et agrandi au fil des XVIe et XVIIe siècles, conjuguant la sobriété de ses maçonneries extérieures à une richesse décorative intérieure insoupçonnée.\n\nSous la belle voûte en berceau lambrissée de bois scandée par des entraits peints, le regard est immédiatement captivé par le tympan en bois peint de scènes sacrées couronnant l'arc triomphal, ainsi que par l'imposant ensemble de retables baroques et classiques en pierre sculptée et polychrome encadrant l'entrée du chœur et le maître-autel.",
+    visiter: "Pénétrer dans l'église Saint-Germain de La Coudre à Belforêt-en-Perche pour admirer sa voûte en lambris de bois, son tympan peint au-dessus de l'arc triomphal et ses retables baroques du XVIIe siècle.",
+    link: ""
+  },
+  {
+    id: "la_ferte_bernard_porte_saint_julien",
+    name: "La Ferté-Bernard - La Porte Saint-Julien (Ancienne Porte Fortifiée de la Ville)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Sarthe (72)",
+    subdiv: "La Ferté-Bernard",
+    altitude: 87,
+    transport: "a_pied",
+    era_group: "moyen_age",
+    era_label: "Châtelet d'Entrée Fortifié du XVe Siècle, Tours Rondes à Mâchicoulis & Anciennes Fortifications de l'Huisne",
+    century: "XVe siècle",
+    category: "monument",
+    counts: {},
+    lat: 48.18665,
+    lng: 0.65113,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczP9MHz2M2j7zwGVDglzehAcvRDwBzPwsHm8Z2pK9pkonr8zZxayqHhfHzQVpVyDrzP9iYFOTaZj5b7NLna1sab21YGTkxBfFW4Jp_2TZnURhjyeOX-8Y0zbb39kKfz2b1D6YgakUJ2d5IB4tdYL6hRe2w=w1379-h919-s-no-gm?authuser=0",
+    gallery: [],
+    description: "À l'entrée septentrionale du centre historique de La Ferté-Bernard dans la Sarthe, au bord des bras de l'Huisne qui entouraient jadis la cité d'un réseau serré de douves et de canaux, la Porte Saint-Julien dresse sa puissante silhouette défensive telle la dernière porte subsistante de l'enceinte médiévale. Les seigneurs et habitants de la ville édifièrent ce châtelet fortifié au milieu du XVe siècle, au lendemain de la guerre de Cent Ans, afin de protéger l'accès principal de la place forte.\n\nDeux tours cylindriques massives en pierre de taille flanquent le passage central voûté où subsistent les rainures de la herse et des ponts-levis, tandis que le couronnement conserve un chemin de ronde sur mâchicoulis et de hautes toitures d'ardoise en poivrière coiffées d'épis de faîtage, témoignant du prestige militaire et civique de la cité fertoise.",
+    visiter: "Contempler la Porte Saint-Julien à l'entrée du vieux centre de La Ferté-Bernard pour observer ses deux tours rondes du XVe siècle, ses mâchicoulis et les traces de ses anciens ponts-levis.",
+    link: ""
+  },
+  {
+    id: "la_ferte_bernard_eglise_notre_dame_des_marais",
+    name: "La Ferté-Bernard - L'Église Notre-Dame-des-Marais (Chef-d'Œuvre Gothique Flamboyant & Vitraux Renaissance)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Sarthe (72)",
+    subdiv: "La Ferté-Bernard",
+    altitude: 87,
+    transport: "a_pied",
+    era_group: "moderne",
+    era_label: "Chef-d'Œuvre du Gothique Flamboyant & de la Première Renaissance (XVe-XVIe Siècles), Clés Pendantes & Vitraux du XVIe Siècle",
+    century: "XVIe siècle",
+    category: "religieux",
+    counts: {},
+    lat: 48.18620,
+    lng: 0.65314,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczM6i3WQzyINWx21u9h7gVGHhdU3o2Dp45RmXi98-7YEogJTmtVK2VizIIgldw7heJ9-XN6x8kywvF2uoKVzgioXDzZRvF03oeMYxLHlT6k1aVOJan7DqCgcSsAh_7WvFoDyoeksHXo_MR2vPCy-ii9Wg=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPK-js-a8vAaRdQAZSMlwq-7NGLXhaCD7pj2x9PBTgH_S5gfJ6irf74BAqHQlXXVCm92d8O7P1ojJP0_K3tRtJJeZd5JHN8kl36GUOl5ql7iMxYaiaSgXGeMLz2QvIxoamwRQ-OX3B2l_9R8KzBiCnd3g=w1379-h919-s-no-gm?authuser=0",
+        caption: "L’espace intérieur, tel que révélé par la perspective depuis la nef, s’organise autour d’un chœur baigné de lumière, entouré d’un déambulatoire à chapelles rayonnantes dont les voûtes et les clés pendantes témoignent de la virtuosité des tailleurs de pierre de la fin du Moyen Âge.\n\nL’architecture se caractérise par un style gothique flamboyant poussé à son paroxysme, notamment dans les parties hautes du chœur et les réseaux des fenêtres. Les piliers fasciculés s'élancent sans interruption jusqu'aux voûtes d'ogives, créant un élan vertical puissant qui magnifie le volume de l'édifice. Le triforium, cette galerie intermédiaire, est ici traité avec une grande légèreté, permettant à la lumière des verrières hautes de pénétrer largement dans le vaisseau central.\n\nLe mobilier et la statuaire ajoutent une strate artistique capitale à l'édifice. À gauche de l'arc triomphal, on remarque un buffet d'orgue en bois sculpté d'une grande finesse, suspendu en nid d'hirondelle, tandis qu'à droite se dresse une chaire à prêcher monumentale. Les statues de saints, placées sur les piliers ou dans les niches des chapelles latérales, ainsi que les vitraux du XVIème siècle — considérés comme parmi les plus beaux de France pour leur richesse narrative et leurs couleurs — constituent un ensemble iconographique d'une valeur inestimable."
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczNHAG2lLtIEZJMHmOou4WUAG_6BwZIPPzMYuz3cIGy-NY4OFeHEXnLovWktbw-cpDTn4VDkue3ZWKN7jw0-j8HEbX_ygfvLwjwxJ90ztidxo_BUxaHD9MgEuTNUEadRqbhkhBfFCi7TRo_WDj0XYrBncA=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOtS_-GLDw0XRs6M1uSskjiScDvuRMaMxUn0p1JcU4Mvl39ieFGcR19Z49WLzv8i_azrzn06lHoa3_06svwt2-Tnouh1GJvxwBXzyaaERnU73vaBa9ZHo8o2csMjAA8ZHG8y0n1-jpzfHMGQkNJQ6EFHg=w788-h919-s-no-gm?authuser=0",
+        caption: "Ce vitrail de l’église Notre-Dame-des-Marais à La Ferté-Bernard constitue un témoignage exceptionnel de l’art du maître-verrier de la Renaissance, période durant laquelle cette église est devenue un véritable conservatoire de la peinture sur verre. La composition s'organise en plusieurs lancettes verticales surmontées d'un réseau flamboyant complexe, où la lumière est utilisée non seulement pour éclairer l'espace sacré mais aussi pour instruire les fidèles à travers un programme iconographique dense. Les couleurs, dominées par des rouges profonds, des bleus intenses et des jaunes d'argent éclatants, témoignent de la maîtrise technique des ateliers du XVIème siècle.\n\nAu centre de la composition, les figures hagiographiques sont représentées sous des dais architecturaux en perspective, une caractéristique stylistique qui marque l'influence des modèles de la Renaissance italienne sur l'art français de l'époque. On y distingue des figures de saints et de martyrs, reconnaissables à leurs attributs iconographiques traditionnels, comme la Vierge à l'Enfant occupant souvent une place centrale. Le réalisme des visages, le traitement des plis des tissus et la précision des détails ornementaux dans les fonds montrent une volonté d'humaniser le divin, propre à l'esprit humaniste du XVIème siècle.\n\nLa partie supérieure du vitrail, le réseau, est occupée par des motifs polylobés et des formes tourmentées typiques du gothique flamboyant, intégrant parfois des figures d'anges musiciens ou des blasons de donateurs. Cette alliance entre la structure architecturale gothique de la fenêtre et le style pictural moderne de la Renaissance crée une harmonie visuelle unique. L'utilisation du jaune d'argent permet de nuancer les détails des chevelures et des architectures sans multiplier les plombs, offrant ainsi une plus grande lisibilité aux scènes représentées.\n\nCe vitrail ne doit pas être considéré comme une œuvre isolée, mais comme une partie d'un ensemble cohérent qui fait la renommée de La Ferté-Bernard. Il reflète la prospérité de la ville à cette période et le rôle central de l'église comme vitrine du savoir-faire artisanal local."
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOiTL_JiLIItGQz8HROZL6MUmVNcLM7jNpifZdKU9xwMaZJl6YyJ3fCO12hK3H6Fquuz2OcpmAawzaXnXqK2F9zh-oglrhUqdOsCNyxhyI3EQy6cnYW4Dl48AUmhn4EeiV2eVW_Rny1t_pCzhVgkyzq6g=w1379-h919-s-no-gm?authuser=0",
+        caption: "La voûte de l’église représente l’un des sommets de la stéréotomie (l’art de la coupe des pierres) de la fin du Moyen Âge en France. Cette vue en contre-plongée révèle une structure complexe où la technique de la voûte d’ogives est poussée vers une esthétique de pure virtuosité, caractéristique du passage entre le gothique flamboyant et la première Renaissance. Le réseau de nervures ne se contente plus d'une fonction purement structurelle ; il dessine une toile d'araignée minérale dont la géométrie rigoureuse converge vers des clés de voûte richement sculptées et pendantes.\n\nL’élément le plus spectaculaire de ce plafond est sans doute la présence de ces clés pendantes, de véritables prouesses d’ingénierie qui semblent défier la gravité. Sculptées avec une finesse extrême, elles descendent du sommet de la voûte comme des stalactites de pierre, ornées de motifs végétaux ou héraldiques. Ces éléments témoignent de l'ambition des maîtres d'œuvre du XVIème siècle de transformer la structure porteuse en un objet de décoration autonome, où chaque point de rencontre des liernes et des tiercerons devient un prétexte à l'ornementation.\n\nLa lumière, filtrée par les hautes verrières de la partie supérieure, vient souligner le relief des nervures et la profondeur du triforium aveugle qui court sous les fenêtres hautes. Ce triforium, composé d'une suite de petites arcades à redents, assure une transition visuelle entre les murs nus et l'envolée des voûtes, tout en renforçant l'impression de légèreté de l'édifice. La pierre calcaire, par sa clarté, diffuse une luminosité homogène qui met en valeur la précision des assemblages et la pureté des lignes architecturales.\n\nEnfin, l'harmonie entre le plafond et les vitraux Renaissance situés juste en dessous crée un ensemble monumental d'une grande unité. Les couleurs vives des verrières se projettent sur les parois et les voussures, animant la pierre de reflets changeants selon l'heure du jour. Ce plafond n'est pas simplement une couverture, mais le couronnement d'un espace conçu comme une cité céleste de lumière."
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczNVrhzV8rjzz8JieJVwjIRO61QBuCVoyitQ1pFxeNRnbJfGPFU-0dULbNF1yg_oT27jGwZrJAFL6L2jb25VOpOXsna-ARMwMoBmYg69_t2TNVg512hdUUQq0F35NwCWYInbr2r2fF4lJYXYFv-HwCERPg=w613-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "Au cœur de la vieille ville de La Ferté-Bernard dans la Sarthe, l'église Notre-Dame-des-Marais s'impose comme l'un des joyaux les plus éblouissants de l'architecture religieuse française à la charnière du gothique flamboyant et de la première Renaissance. Fondée sur des terrains marécageux bordant l'Huisne — d'où son vocable évocateur —, l'église actuelle fut rebâtie à partir du milieu du XVe siècle puis magnifiée au XVIe siècle grâce aux campagnes dirigées par les maîtres d'œuvre Jean Texier dit Jehan de Beauce, Mathurin Delaborde et les frères Viart.\n\nSon chevet monumental hérissé de contreforts sculptés, de pinacles et de balustrades ajourées à inscriptions latines annonce la splendeur d'un intérieur baigné de lumière : sous des voûtes prodigieuses à liernes, tiercerons et clés pendantes ciselées comme des dentelles de pierre, rayonnent un buffet d'orgue suspendu en nid d'hirondelle et une collection exceptionnelle de vitraux historiés des XVe et XVIe siècles.",
+    visiter: "Visiter l'église Notre-Dame-des-Marais au centre de La Ferté-Bernard pour contempler son chevet flamboyant et Renaissance, ses voûtes à clés pendantes, son buffet d'orgue suspendu et ses célèbres verrières du XVIe siècle.",
+    link: ""
+  },
+  {
+    id: "la_ferte_bernard_vieille_ville_rue_carnot",
+    name: "La Ferté-Bernard - La Vieille Ville & Les Maisons à Pans de Bois de la Rue Carnot",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Sarthe (72)",
+    subdiv: "La Ferté-Bernard",
+    altitude: 87,
+    transport: "a_pied",
+    era_group: "moderne",
+    era_label: "Artère Historique de la Cité Fertoise (XVe-XVIe Siècles), Façades à Colombages Sculptés & Ponts sur l'Huisne",
+    century: "XVIe siècle",
+    category: "habitation",
+    counts: { habitation: 1 },
+    lat: 48.18550,
+    lng: 0.65384,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczNEotEZCjTJTRZXedkjPKEU_yi6p--wv0ESLvoU8dIMKUZGeHlLFsZJfpB3x4h--eKzweFuUrU7bpT5rCBFc0oEwjHB-SjfRPqXzKU1WlnMtt3hdJmch4BQMGtnQC-b2fsaSD37qqUIX6o_6hlwBFjwxg=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOPucIB8Msv04kVf6fAblBlioEkoEXa7BhvNgl8LuCqhOYSXqu3hBwtqVOywBzLvMM4S20sYaQsPwSkH16BaOZbuCYdMF6BjIzissEth7CONbetcLt1EsxRwBhvTlDfeQjqmIV39eSX4QS6mQO8tbQzAw=w613-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMr8B2Cw54CjaiVmjTc8lwYM_EVyBz2QNxWFWv-RUIxWnBenzRjpvZTIg0TrjDZfYlzchSErdIw6gH9Tu_5wHkFUZ3OA3ne71Gvk51Rbx97hyhM-D-A58GIRuu78ZtQMuAwUfLeBGjERwn9nzOKyM4xsQ=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMIN65aAy1-_OBzY6kjXzi4NG2C_XrmI8rnB3QFUIljWj7CYvJlaI_w7WLri-2zMTjKfg3sx0MVgxaRqWoTS9M_uA-HK1JUdDizy8kV6tFpwJ6_Tn42uyn_jfBZ3LX6RaUUH18n4-Ron0KqQySBtMSaBg=w613-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "À proximité immédiate de l'église Notre-Dame-des-Marais, la rue Carnot et les ruelles adjacentes composent le cœur marchand et résidentiel historique de La Ferté-Bernard dans la Sarthe. Surnommée la « Venise de l'Ouest » en raison des nombreux bras et canaux de l'Huisne qui irriguent le centre ancien, la cité connut un âge d'or économique aux XVe et XVIe siècles grâce à l'industrie textile, à la tannerie et au commerce fluvial.\n\nDe cette époque prospère subsistent de remarquables maisons à pans de bois aux étages en encorbellement, ornées de potelets sculptés, d'accolades moulurées et de toitures d'ardoise à pignons aigus, qui dialoguent harmonieusement avec des demeures en pierre calcaire blonde et les passerelles fleuries enjambant les cours d'eau.",
+    visiter: "Parcourir à pied la rue Carnot et les ruelles bordant les bras de l'Huisne à La Ferté-Bernard pour admirer les maisons à pans de bois sculptés des XVe-XVIe siècles et l'atmosphère de la cité.",
+    link: ""
+  },
+  {
+    id: "la_ferte_bernard_halles",
+    name: "La Ferté-Bernard - Les Halles Historiques en Bois (Place des Halles)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Sarthe (72)",
+    subdiv: "La Ferté-Bernard",
+    altitude: 87,
+    transport: "a_pied",
+    era_group: "moderne",
+    era_label: "Halle Marchande en Charpente de Chêne (XVIe Siècle), Poteaux sur Dés de Pierre & Cœur Commercial de la Cité Fertoise",
+    century: "XVIe siècle",
+    category: "monument",
+    counts: {},
+    lat: 48.18526,
+    lng: 0.65390,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczPpUcCFSBXV6RdkLLk7gdvxp_dEDxX86Dn0vX4rmQU97--nV54THcw-WwINdHlQc_z4NEcumZcDSF162a8LWCigXF6FA914kb9aKnXpm_qrqZgsEbFGvwMGHI_olvjrdVAviTmh8X14tFh391ILv6p3LA=w1379-h919-s-no-gm?authuser=0",
+    gallery: [],
+    description: "À quelques pas de la rue Carnot et de l'église Notre-Dame-des-Marais au centre de La Ferté-Bernard dans la Sarthe, les Halles historiques témoignent de la vitalité séculaire des foires et marchés de cette ville-carrefour aux confins du Maine et du Perche. Rebâties au XVIe siècle après les guerres de la fin du Moyen Âge et restaurées avec soin au fil des siècles, ces halles ouvertes reposent sur une forêt robuste de poteaux de chêne assemblés sur des dés de pierre destinés à protéger le bois de l'humidité du sol.\n\nLeur vaste charpente traditionnelle à fermes, entraits et poinçons soutient une ample toiture d'ardoise à deux pans et croupes qui abrite toujours les étals des producteurs locaux, perpétuant depuis plus de quatre cents ans la vocation marchande et conviviale de cette place centrale.",
+    visiter: "Admirer la charpente en chêne et les poteaux sur dés de pierre des Halles anciennes au cœur de La Ferté-Bernard, témoins de l'histoire commerciale de la cité depuis le XVIe siècle.",
+    link: ""
+  },
+   {
     id: "saint_cyr_la_rosiere_ecomusee_du_perche_prieure_sainte_gauburge",
     name: "Saint-Cyr-la-Rosière - L'Écomusée du Perche & L'Ancien Prieuré Sainte-Gauburge",
     country: "France",
