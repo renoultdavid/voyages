@@ -50,7 +50,7 @@ const SPOTS_4 = [
     continent: "Europe",
     flag: "🇫🇷",
     region_admin: "Corse",
-    department: "Haute-Corse",
+    department: "Haute-Corse (2B)",
     subdiv: "Rogliano",
     altitude: 166,
     transport: "a_pied",
@@ -85,10 +85,10 @@ const SPOTS_4 = [
     counts: {},
     lat: 42.95714,
     lng: 9.41725,
-    image: "https://lh3.googleusercontent.com/pw/AP1GczPA2yx9pErniT2qgHjyVshrWlyOIbJpOm3ey2xx8nfVttKYDFCSecwFTeQbsnxA3XeVna68ZZDpXUbmFv4P8tZ37ldzqwcZnQpRQtdw=w1367-h911-s-no-gm?authuser=0",
+    image: "https://lh3.googleusercontent.com/pw/AP1GczNZ-_Z3asEwfkLZt602fdDbFCy_Yhw6u0yrcPl-DrNp41AzbCXJVY3vfoT-9MFsBlZNjzV3GtfEkwTKjSxBax0CmKrLIxb_i62DHD1Sx460xz2DY5TXzVBOatHiN328-4zwjqRde0K7TzMnhcG15qXZmw=w1367-h911-s-no-gm?authuser=0",
     gallery: [
       {
-        url: "https://lh3.googleusercontent.com/pw/AP1GczM-TmHoYkDSYJCSVyWtCTjRGrlhWDe6448bCsjnUUj-7dyAKxKz_dos0-lUEmaWv8ue9eX7W2OVMB-K1eLA98GAoVHcsr4NiMTwSG8v8L7Mz09nh90s3uKe0T38o1BJVuaYLbxA_3VujqgA4Pf7fNUsA=w1367-h911-s-no-gm?authuser=0",
+        url: "https://lh3.googleusercontent.com/pw/AP1GczNZ-_Z3asEwfkLZt602fdDbFCy_Yhw6u0yrcPl-DrNp41AzbCXJVY3vfoT-9MFsBlZNjzV3GtfEkwTKjSxBax0CmKrLIxb_i62DHD1Sx460xz2DY5TXzVBOatHiN328-4zwjqRde0K7TzMnhcG15qXZmw=w1367-h911-s-no-gm?authuser=0",
         caption: ""
       }
     ],
