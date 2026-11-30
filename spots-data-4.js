@@ -7,6 +7,121 @@
 const SPOTS_4 = [
   // ▼ INSÉRER LES NOUVEAUX POI ICI (EN HAUT DE LA LISTE) ▼
 {
+    id: "ersa_moulin_mattei_col_de_la_serra",
+    name: "Ersa - Le Moulin Mattei & Le Col de la Serra (Cap Corse)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Corse",
+    department: "Haute-Corse (2B)",
+    subdiv: "Ersa",
+    altitude: 394,
+    transport: "a_pied",
+    era_group: "contemporain",
+    era_label: "Ancien Moulin à Vent du Col de la Serra (XVIIIe-XIXe Siècles) Restauré par Louis Napoléon Mattei & Belvédère Panoramique",
+    century: "XIXe siècle",
+    category: "monument",
+    counts: {},
+    lat: 42.97461,
+    lng: 9.36479,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczOEgozuzg-DBSAqC5v7O8iXpEN2p0Uqna2laKj5AWsXwJ7Y9lasETZFGv6kweeEsR_YH10ftQqm7B_4OPi7ggfRRYP0giHxIJ-bJ_pE5M9xqFnBQQZ5OZdi18snaGQ9r6mJcBWJxVmDa_UeumVHTzTKjw=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPcvYRPu9Tiia7Exv0YXtHymRM-EU-2DeOukWwRJ5YxD80rncq7Eecz8sojUqiVd2zqFjPRD1gG--mqRLL-bqr3uJSjIHS_m8K8rKVcPw6jEt8c7yKwSrva4acs7CsTnmRTL_Ol7u6K1B2S9s7vIrBGQ=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "Sur la crête venteuse du col de la Serra, à la limite entre les communes d'Ersa et de Centuri dans l'extrême nord du Cap Corse en Haute-Corse, le Moulin Mattei dresse sa tour cylindrique d'un blanc éclatant face aux deux mers. Cet ancien moulin à vent édifié vers la fin du XVIIIe ou au début du XIXe siècle pour moudre les céréales de la pointe capcorsine fut foudroyé en 1834 avant d'être racheté et restauré en 1930 par l'industriel bastiais Louis Napoléon Mattei, célèbre créateur du quinquina Cap Corse Mattei, qui en fit l'emblème publicitaire de sa maison.\n\nReconstitué avec sa toiture conique mobile et ses grandes ailes entoilées sous la gestion du Conservatoire du littoral, l'édifice occupe l'un des belvédères les plus spectaculaires de toute l'île : le regard embrasse d'un seul tenant la marine et l'îlot de Centuri sur la façade occidentale, la pointe de Barcaggio et l'île de la Giraglia au nord, ainsi que les côtes de l'archipel toscan lorsque l'atmosphère est limpide.",
+    visiter: "Gravir à pied le sentier depuis le col de la Serra sur la commune d'Ersa pour admirer la silhouette blanche du Moulin Mattei et profiter d'un panorama à 360 degrés sur la pointe du Cap Corse et le port de Centuri.",
+    link: ""
+  },
+  {
+    id: "centuri_hameau_de_cannelle",
+    name: "Centuri - Le Hameau de Cannelle & La Fontaine des Frères Palmieri (Cap Corse)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Corse",
+    department: "Haute-Corse (2B)",
+    subdiv: "Centuri",
+    altitude: 162,
+    transport: "a_pied",
+    era_group: "contemporain",
+    era_label: "Village Balcon en Schiste du Cap Corse, Maisons d'Américains, Toitures de Lauzes & Fontaine des Frères Palmieri",
+    century: "XIXe siècle",
+    category: "habitation",
+    counts: { habitation: 1 },
+    lat: 42.97130,
+    lng: 9.35907,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczO4gfHpmRWGP5Zj5lX6MNCRLARFpVsSZz1mwbeGng72X18lwdwTQmYlvsWt2S0PZupMgF4dPxVrMldQE3xhAR7hWda3-CnbPSbH4_swxP49uOr0RK3-TFhT0FJi5JntGJmFjRQeOPqA0skr387ucJ5Hgg=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMs5KcgERWBopugADOqV-Nf4KGGB8jA5nUlo49JePYSklAw4hkycdx0HOQ70nOZji0zpinXqcxEcgTz4-AgLsMxRN3nrQD--Sh4gmHN8DpOdFhr_t1znqgOpNSYDM1HJXwTDGM7p9yR3xhAuN48yb2Jhg=w1379-h919-s-no-gm?authuser=0",
+        caption: "Fontaine des frères Palmieri"
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczM0wiqpB1plSKiv9sR_LwpmM24KJImHdQ_QKActoFXQVrfSdQnR-xtprfBJSqFBMQLH-J1AIvWLCRpC5j0qzKIWvXpAp7rEwoV5GHwi1FG1F8qhizDxHWSK1oH98dGcVjn1frFzmnj2FJiVNHBpnhIBSg=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "À mi-pente entre le col de la Serra et le rivage occidental du Cap Corse, sur la commune de Centuri en Haute-Corse, le hameau de Cannelle déploie ses demeures anciennes en amphithéâtre face à la mer Méditerranée et aux couchers de soleil. Ses ruelles étroites et ses escaliers de pierre serpentent entre des maisons capcorsines traditionnelles couvertes de lauzes gris-argenté (teghje), des jardins en terrasses plantés d'agrumes et d'oliviers, ainsi que d'élégantes demeures d'« Américains » bâties au XIXe siècle par les enfants du pays partis faire fortune outre-Atlantique.\n\nAu cœur du hameau veille la fontaine monumentale des frères Palmieri, témoignage émouvant de l'attachement des émigrés capcorsins à leur village natal : offerte par ces bienfaiteurs de la commune, cette fontaine en pierre sculptée apporte l'eau fraîche des sources de la montagne au centre de la vie villageoise tout en affirmant la mémoire familiale des donateurs.",
+    visiter: "Parcourir les ruelles pavées du hameau de Cannelle sur les hauteurs de Centuri pour admirer ses maisons en schiste couvertes de lauzes, la fontaine des frères Palmieri et la vue plongeante sur la côte occidentale du Cap Corse.",
+    link: ""
+  },
+  {
+    id: "centuri_port_de_centuri",
+    name: "Centuri - Le Port de Pêche de Centuri (Portu di Centuri - Cap Corse)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Corse",
+    department: "Haute-Corse (2B)",
+    subdiv: "Centuri",
+    altitude: 4,
+    transport: "a_pied",
+    era_group: "moderne",
+    era_label: "Plus Ancien Port de Pêche Historique de Corse (Origines Antiques & Génoises), Maisons aux Toits de Lauzes & Îlot de Capense",
+    century: "XVIIe siècle",
+    category: "habitation",
+    counts: { habitation: 1 },
+    lat: 42.96587,
+    lng: 9.35006,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczOa-fva8sTVIzxfg3MydOp1-9lWhI5JXyupwXTdZzovyw4pKPVKgf6qzCFnwVVW09-JdXsKjeUbcwRHJ95jFDLRT7wl8b3fMXef1qdqhvUfaRa42qCfWgxr9lq1xHFRwaOW5wZnO7W4k8eDhO8wXI8d8w=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPewMQTcaZ-GP3IQNRSxYEuCFWViIM-_0uSjQvibmRhQt6L5igv0At4S1P3tPhPRJO-jaI0Xcuor0Kzv1JbfxCyFD_oCMpc7VBePKCfjdBzbQR6bFRMGphW_IycapgQe1LpcGaqrG1Ee8IKyYD_DR0BTg=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "Nichée dans une anse rocheuse abritée de la côte nord-occidentale du Cap Corse en Haute-Corse, la marine de Centuri passe pour le plus ancien port de pêche de l'île, déjà fréquenté dans l'Antiquité sous le nom de *Centurinon* puis aménagé au Moyen Âge et à l'époque génoise pour l'exportation du vin, de l'huile d'olive et des cédrats. Protégé des houles du large par une digue de pierre et par l'îlot rocheux de Capense qui ferme partiellement la baie, ce petit bassin aux eaux translucides abrite une flottille colorée de pointus et de barques de pêche spécialisées dans la pêche traditionnelle à la langouste.\n\nTout autour des quais étroits s'serrent des maisons de pêcheurs aux façades patinées par les embruns, coiffées de toitures en lauzes lourdes et animées par les casiers en bois empilés sur le môle, offrant l'un des tableaux maritimes les plus authentiques et préservés de Méditerranée.",
+    visiter: "Flâner le long des quais et de la digue du port de Centuri au nord-ouest du Cap Corse pour observer les barques de pêcheurs de langoustes, les maisons aux toits de lauzes et l'îlot de Capense.",
+    link: ""
+  },
+  {
+    id: "centuri_tour_genoise_de_centuri",
+    name: "Centuri - La Tour Génoise de Centuri (Torra di Centuri - Îlot de Capense & Marine)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Corse",
+    department: "Haute-Corse (2B)",
+    subdiv: "Centuri",
+    altitude: 10,
+    transport: "a_pied",
+    era_group: "moderne",
+    era_label: "Tour Ronde Génoise en Schiste (XVIe Siècle), Défense Côtière du Port de Centuri & Système de Guet Maritime",
+    century: "XVIe siècle",
+    category: "monument",
+    counts: {},
+    lat: 42.96667,
+    lng: 9.34974,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczOp0Oi3FFuMPgBVUSq4nfPKlQQV7mz_nriDWTjQU3psw9P5kMPBTHjLrh4Qhx4u08ZqQs9AJNlUGY70kcle03cXmn-VBRM6Hv5bzYQ9687sf7sBcL1Q011w3EaNIY5y3EMOEjCQPAtwS-nrG2S3vCK9iA=w1379-h919-s-no-gm?authuser=0",
+    gallery: [],
+    description: "À l'entrée septentrionale de l'anse du port de Centuri dans le Cap Corse en Haute-Corse, la tour génoise de Centuri veille sur l'accès maritime de la marine et sur le chenal la séparant de l'îlot de Capense. Érigée au XVIe siècle dans le cadre du vaste programme de fortification littorale décidé par la République de Gênes et l'Office de Saint-Georges face à la menace des corsaires barbaresques, cette tour ronde bâtie en moellons de schiste local assisés avec soin s'intègre directement au socle rocheux battu par les vagues.\n\nSa base talutée surmontée d'un cordon de pierre, sa porte d'accès placée en hauteur et sa terrasse sommitale permettaient aux guetteurs (torregiani) d'assurer la surveillance constante de la côte occidentale du Cap Corse et de communiquer par signaux de fumée ou de feu avec les tours voisines d'Agnello, de Tollare et de Morsiglia.",
+    visiter: "Rejoindre l'extrémité nord du port de Centuri pour observer de près la maçonnerie en schiste et la silhouette côtière de la tour génoise du XVIe siècle face à l'îlot de Capense.",
+    link: ""
+  },
+   {
     id: "ersa_eglise_saint_andre",
     name: "Ersa - L'Église Paroissiale Saint-André (Chjesa di Sant'Andria - Cap Corse)",
     country: "France",
