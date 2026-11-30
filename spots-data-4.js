@@ -7,6 +7,88 @@
 const SPOTS_4 = [
   // ▼ INSÉRER LES NOUVEAUX POI ICI (EN HAUT DE LA LISTE) ▼
 {
+    id: "munich_pinakothek_der_moderne",
+    name: "Munich (München) - La Pinacothèque d'Art Moderne (Pinakothek der Moderne - Kunstareal)",
+    country: "Allemagne",
+    continent: "Europe",
+    flag: "🇩🇪",
+    region_admin: "Bavière",
+    department: "Haute-Bavière",
+    subdiv: "Munich",
+    altitude: 580,
+    transport: "a_pied",
+    era_group: "contemporain",
+    era_label: "Grand Musée d'Art Moderne, de Design, d'Architecture et d'Arts Graphiques de Stephan Braunfels (2002) - Picasso, Kandinsky, Magritte & Warhol",
+    century: "XXIe siècle",
+    category: "musee",
+    counts: { musee: 1 },
+    lat: 48.14726,
+    lng: 11.57233,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczNe68H58ZVjR3axzjpSjP11BHXerdcVeVwbtSRsBgSNcpGCXdL2Pes13I6ctTlwWcjXUfjlMPZheyGHcSCTVmUDv7cPsocT3z5SUBzM8S57_40NoSyCK4GKL2DNnMgcpxn_ysxQ73u1g924_AUL0XcKbg=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMyBPGgHF-bQcq525EXEBesZCKMtbUJ1GTOI2-YmjdL_VMsSg-sZ_qo1CShccFSQsjvC1uwSAjUJEjkGNpRS6i1zabEhYmjrP-syHAUh1LC4OCgS0l34NG37THTAHfIytJTxhDiuD6BWfBbShri8-QU2A=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczNS_Qwc69HQmRNkGo0h3KIePIZuVHiURQkgHG559gMgbQ1KqRd9M50TNqSFc0HoBf2XLkPgsCy0VRKEQV9JdoymcggDte1YrLaKR5Q2zx4W3tLkUUNddbGhULHC9QpYltI7731uEmJsuUonZCpWImh_Pg=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOZHaicqnBcr062KPNTIgZOKeKbPOM4xZD-775FaxlbOyEdhn4d2z7Ci7sD5n_zRnjcNLZuzWLkNU-S3uy34gTGT9pnwCYGGwEPYmfRthxODWQO_zmsSY8HHl_sqgFV7psrg8_Y4ojdseQIj-k_8Tcamg=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMSNErhUQWC71Vl7sNTJ76WeGCwGqk6gFZRRC3sN2-cVakiBtjpgt2B2P2CsuFvmixbZBbm9YjqXVnnCt9Y2qagsqmr3PGlq4cMt0kymob9ziLzVRC34bElLKKjaaioHKDIaqA4umclfYXjkNSZAfsoAw=w754-h919-s-no-gm?authuser=0",
+        caption: "Pablo Picasso - Femme assise dans un fauteuil (Dora Maar, 1941)"
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczNlznvd4wGpg7fwpx--kAVg_21KyKEUNzt5U9Vzke_Byw32JQKiJLe7RwqAdMux36KjClauwGeahv4q-uSzr4MD7YRgL5BjYB4_rezUOuAluclK8WUB9uZgk3f05zgq7tEJ-BmntL11HreAhH93B3W64A=w957-h919-s-no-gm?authuser=0",
+        caption: "Vassily Kandinsky - Improvisation rêvée (1913)"
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPk9f5v7HDjG1XVE8gudn8Gi_D6ObYVGp3UKzVY2bIqu_F6csN515g8hULc5_-Xuv8iVTJLrGDs4ViLTYdx1gsW694dWt6QLlbFgBxV5ZxMdxSYmTNwyLhwl8TyK3zp4es1S4f5-gzAqs9hIljgL6DGOw=w893-h919-s-no-gm?authuser=0",
+        caption: "Andy Warhol - Autoportrait (1967)"
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPSxHNrCgVTB3ChYkCKh7d4J3BunJAk7GLMQXdOXl3KFRBO_GNa7RjS_CP2Yj4dRI2oMKckr9ksniSWM-9ZRpSziCNOkUDRatmaCMAyoz5s_LBhlj5s4eXLzjqDLmXa_suvZwO-f1YDgat_sG6aNRes9g=w1207-h919-s-no-gm?authuser=0",
+        caption: "René Magritte - La Clef des songes (1927)"
+      }
+    ],
+    description: "Au cœur du quartier muséal du Kunstareal dans la Maxvorstadt à Munich en Haute-Bavière, la Pinacothèque d'Art Moderne (Pinakothek der Moderne) déploie l'un des plus vastes complexes européens consacrés à la création des XXe et XXIe siècles. L'architecte allemand Stephan Braunfels conçut cet édifice monumental en béton blanc et verre, inauguré en septembre 2002, autour d'une spectaculaire rotonde centrale baignée de lumière zénithale d'où rayonnent quatre collections majeures réunies sous un même toit : l'art moderne et contemporain, le design industriel, l'architecture et les arts graphiques.\n\nDans ses galeries épurées se succèdent des œuvres capitales de l'histoire de l'art moderne, depuis l'expressionnisme allemand du Cavalier Bleu et *Improvisation rêvée* de Vassily Kandinsky jusqu'au surréalisme poétique de *La Clef des songes* de René Magritte, aux portraits de guerre de Pablo Picasso tel que *Femme assise dans un fauteuil (Dora Maar)* et aux icônes du Pop Art comme l'*Autoportrait* d'Andy Warhol, en dialogue constant avec les créations emblématiques du design international.",
+    visiter: "Parcourir les quatre départements de la Pinakothek der Moderne dans le Kunstareal à Munich pour découvrir son atrium circulaire baigné de lumière, ses collections de design et les toiles majeures de Kandinsky, Picasso, Magritte et Warhol.",
+    link: ""
+  },
+  {
+    id: "munich_museum_brandhorst",
+    name: "Munich (München) - Le Musée Brandhorst (Museum Brandhorst - Kunstareal)",
+    country: "Allemagne",
+    continent: "Europe",
+    flag: "🇩🇪",
+    region_admin: "Bavière",
+    department: "Haute-Bavière",
+    subdiv: "Munich",
+    altitude: 580,
+    transport: "a_pied",
+    era_group: "contemporain",
+    era_label: "Architecture Polychrome de Sauerbruch Hutton (2009), Trente-Six Mille Baguettes de Céramique & Collections Twombly, Warhol et Beuys",
+    century: "XXIe siècle",
+    category: "musee",
+    counts: { musee: 1 },
+    lat: 48.14811,
+    lng: 11.57407,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczOurnAJSQvda-QqTq5nqCfsAp2Y10UVISVSYj_riInMW-Cihu43tMdDp_eXtKccJ1bGalM_L2K-oLli_OiGNCA5M_SQhFArsWRw7cI-u8AOSiBhxCH20aPIoFT9g3gztE6BbDS9c2zLvyddGgpOo1YOkQ=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMfw22YeZt-SbfWNb46OeSr04siQJJSzjIvQYCd_vnbsYrepH2b_ZmMQfgVTbMEOGjAyOnAH9E5oPac2W9c_gcf1q2NnrGhGAFRaXNq0jPK709YVIUSFWjazY0FAKhGCZZ315sNd5OYF8sqUjjMGNCzCA=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "À l'angle nord-est de la Pinakothek der Moderne dans le Kunstareal de Munich en Haute-Bavière, le Musée Brandhorst (Museum Brandhorst) surprend dès le premier regard par l'éclat vibrant de sa façade polychrome qui rythme l'espace urbain. Le cabinet d'architecture berlinois Sauerbruch Hutton acheva en 2009 ce volume élancé recouvert de trente-six mille baguettes verticales en céramique émaillée déclinées en vingt-trois nuances colorées, créant un effet cinétique chatoyant qui se transforme selon l'angle de vue et la lumière du jour.\n\nConçu pour abriter la prestigieuse collection d'art moderne et contemporain constituée par Udo et Anette Brandhorst, l'édifice associe cette enveloppe vibrante à des salles d'exposition d'une grande pureté baignées d'une lumière naturelle diffusée par le plafond, où rayonne notamment le plus important ensemble européen d'œuvres de Cy Twombly aux côtés de créations majeures d'Andy Warhol, Joseph Beuys, Damien Hirst et Bruce Nauman.",
+    visiter: "Contempler depuis le Kunstareal à Munich la façade polychrome en céramique émaillée du Museum Brandhorst conçue par Sauerbruch Hutton, puis visiter ses salles lumineuses dédiées à Cy Twombly, Andy Warhol et à l'art contemporain.",
+    link: ""
+  },
+   {
     id: "munich_bmw_welt",
     name: "Munich (München) - Le BMW Welt & Le Musée BMW (Olympiapark)",
     country: "Allemagne",
