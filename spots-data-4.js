@@ -141,7 +141,7 @@ const SPOTS_4 = [
     era_label: "Sépulture Mégalithique Néolithique en Grès Local Classée Monument Historique (1930) - Forêt du Perche",
     century: "Néolithique",
     category: "archeologie",
-    counts: { archeologie: 1 },
+    counts: { megalithe: 1 },
     lat: 48.30011,
     lng: 0.63611,
     image: "https://lh3.googleusercontent.com/pw/AP1GczO03lXCnMcZ05WJPITJFCnMa4v4F2fFWu4BTqNxmM-vRwT96xOAdQKqHPNoSuMnrBlmMpS0diJSzVEw6DsDDIbYJivf7qT-uAYuSJaySbje3O9r3zxa41EOCxxuTqCXHkX1WmtKAnxgHhrYIRTswLT-tA=w1379-h919-s-no-gm?authuser=0",
