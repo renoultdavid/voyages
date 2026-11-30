@@ -171,7 +171,7 @@ const SPOTS_4 = [
     image: "https://lh3.googleusercontent.com/pw/AP1GczOEgozuzg-DBSAqC5v7O8iXpEN2p0Uqna2laKj5AWsXwJ7Y9lasETZFGv6kweeEsR_YH10ftQqm7B_4OPi7ggfRRYP0giHxIJ-bJ_pE5M9xqFnBQQZ5OZdi18snaGQ9r6mJcBWJxVmDa_UeumVHTzTKjw=w1379-h919-s-no-gm?authuser=0",
     gallery: [
       {
-        url: "https://lh3.googleusercontent.com/pw/AP1GczPcvYRPu9Tiia7Exv0YXtHymRM-EU-2DeOukWwRJ5YxD80rncq7Eecz8sojUqiVd2zqFjPRD1gG--mqRLL-bqr3uJSjIHS_m8K8rKVcPw6jEt8c7yKwSrva4acs7CsTnmRTL_Ol7u6K1B2S9s7vIrBGQ=w1379-h919-s-no-gm?authuser=0",
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPcvYRPu9Tiia7Exv0YXtHymRM-EU-2DeOukWwRJ5YxD80rncq7Eecz8sojUqiVd2zqFjPRD1gG--mqRLL-bqr3uJSjIHS_m8K8rKVcPw6jEt8c7yKwSrvaB4acs7CsTnmRTL_Ol7u6K1B2S9s7vIrBGQ=w1379-h919-s-no-gm?authuser=0",
         caption: ""
       }
     ],
