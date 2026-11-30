@@ -7,6 +7,113 @@
 const SPOTS_4 = [
   // ▼ INSÉRER LES NOUVEAUX POI ICI (EN HAUT DE LA LISTE) ▼
 {
+    id: "kitzbuehel_vieille_ville",
+    name: "Kitzbühel - La Vieille Ville Historique & Ses Façades Peintes (Vorderstadt & Hinterstadt)",
+    country: "Autriche",
+    continent: "Europe",
+    flag: "🇦🇹",
+    region_admin: "Tyrol",
+    department: "District de Kitzbühel",
+    subdiv: "Kitzbühel",
+    altitude: 753,
+    transport: "a_pied",
+    era_group: "moderne",
+    era_label: "Cité Minière Médiévale & Renaissance du Tyrol (XIIIe-XVIe Siècles), Façades Pastel à Pignons, Encorbellements & Fresques",
+    century: "XVIe siècle",
+    category: "habitation",
+    counts: { habitation: 1 },
+    lat: 47.44619,
+    lng: 12.39134,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczN7DV5eHJEmJU84upZPh1ZlptF1bxALpoKwVxE-z4Lw250KzbcbsHGjSWs9s6kuGHTs2MsuNvloq5hA0El_KYxVVzd82OqjbRSvMMFc6lp_T8jXSfxAl7bcHbUlOCk19dfGeylv-bgFFMg_oEzOWOs4tQ=w1367-h911-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMUl8USc1vemUAemwHHnAbcjdWE2910g0r6cnngk0QZf8H4XiWurqslxbxKlX7-mOj2z6QwVAWWsOVuwVrIwzgvdXU7YUpAfv5N5TfgfUaXTV9lYsRkklyT8wA5dqj1o9UoPAbc08---z5swrrjcRxy0A=w1367-h911-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPaw340GO3sEWikyEQfLylygTmfkzGgiMhrLg3fVZW9Fx3TUsWad2NxHX_h3-WcrVDLdJvlIny-j0SQoFxjYfoHbIcAUMMeVFm3HLtFtt_mEqALkpfiefWaxMwq-ztOafAM2iIhrvqiSadNiJbAPw1WWA=w1367-h911-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczM8HmERfTNYGxpRdO802Gg0BGp5KOgRITcA5TsQsfqgdAXzz34MI3o_YMLhL8RZsTKNEbnZvWlc_CGB074Unl70_g_BaOnlXkYydCnf6Vb4Gf46-xfMju1g9uQ919T0bfgbh9o6_pQRL9Ugx5J2PhjXkA=w1367-h911-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMHh7HVnlQn8lvtqSxdoYRPn8WQz5986cfMGE6DMW2ZuisjaNvbwlD94g4bAT8LH1OlqDNRv2PXOLxfRdlDEMaajlFo_sTm5XclzvWWYygZEI0WkwFClTqm_1rwC5gND2d47clmrhF9VlLcmUp_vHRbUA=w1367-h911-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "Au cœur des Alpes de Kitzbühel, dans la vallée de la Kitzbüheler Ache au Tyrol autrichien, la vieille ville historique de Kitzbühel déploie un ensemble urbain d'une élégance colorée qui témoigne de sa prospérité séculaire. Élevée au rang de ville dès 1271 par le duc Louis II de Bavière, la cité connut un essor économique remarquable aux XVe et XVIe siècles grâce à l'exploitation des riches filons d'argent et de cuivre des montagnes environnantes, attirant de puissantes familles marchandes et minières qui dotèrent le centre de demeures bourgeoises raffinées.\n\nLe long des deux artères parallèles de la Vorderstadt et de la Hinterstadt s'alignent des maisons anciennes aux façades enduites de teintes pastel vives — ocre, rose, vert amande, bleu ciel et blanc —, animées par des encorbellements en saillie (Erker), des pignons découpés, des arcades basses et des fresques murales baroques et rococo. Les hauts toits débordants en bardeaux de bois et la silhouette gothique de la tour de la porte de Jochberg et des églises voisines dialoguent harmonieusement avec le décor spectaculaire du massif du Wilder Kaiser et du Hahnenkamm en arrière-plan.",
+    visiter: "Flâner à pied dans les rues piétonnes de la Vorderstadt et de la Hinterstadt au centre de Kitzbühel pour admirer les façades pastel à pignons, les encorbellements sculptés, les enseignes en fer forgé et le panorama sur les sommets tyroliens.",
+    link: ""
+  },
+  {
+    id: "alpbach_village_traditionnel_tyrolien",
+    name: "Alpbach - Le Village Traditionnel Tyrolien aux Chalets en Bois Fleuris (Alpbachtal)",
+    country: "Autriche",
+    continent: "Europe",
+    flag: "🇦🇹",
+    region_admin: "Tyrol",
+    department: "District de Kufstein",
+    subdiv: "Alpbach",
+    altitude: 978,
+    transport: "a_pied",
+    era_group: "contemporain",
+    era_label: "Plus Beau Village d'Autriche, Architecture Rurale Homogène en Bois d'Épicéa Sombre & Balcons Fleuris de Géraniums (Alpbachtal)",
+    century: "XXe siècle",
+    category: "habitation",
+    counts: { habitation: 1 },
+    lat: 47.39858,
+    lng: 11.94400,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczN6YFEpjuSNTAFUHDjP-lSIyV6zco_BWBOpIbPEAt39Sz2X_rC79n0ZbqZ1xYgeQdoRbPZvfjgUhR0hqcNzWI1b9upxClVXBSZcasIdWkUCXdEt3OUjPi5sJfPpwiN3zI9KT0_yLOWKeGBbhZXD_IOOtQ=w1367-h911-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPJc1iqfmkpbiQaBI9fn7LNGs4KbqELI9arFjH4yw-GVFOQ-kJ_EU2k-YcM8mf2c9vzlm578bJbSYSIVWjfFPMxB1D5Y_q-I9GXoAG1XZbVNMnqtFGXJXwri_IFAYE7oYFIF0y11qDCWhJh-Wj_pHCqtQ=w1367-h911-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczNmousjyegOhxGZc5unJIHUXH4l0biiWD4Yo_JhAd8Oe75pLytt2Y7tEEEm6D9n2FRBTkQXZ4lUuD21F-oSX7GLgORGK-fVXEQCRM_FR-IXY2RR_3cUY35mTEJMnF7F8kWvr8Jyv2ogp-kosi1CmmgYhA=w1367-h911-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPZ6PH2xRueSSW2fFjhH7JiO-BfcQ1je3XehhYrkOe8c0-_-0WS1MsIwk9E5OzUmcuX4Q_7zzA-Km_i-CqlcngUbN3B3eEF38XC77W6IM93ZWg4DDihEtQiVVnjbY5j4QpxhzxnNlX5Jw_fQjO8Vg0RTw=w1367-h911-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "Blotti sur un plateau ensoleillé dominant la vallée de l'Alpbachtal au cœur du Tyrol autrichien, le village d'Alpbach jouit d'une renommée internationale comme l'un des plus beaux et harmonieux villages alpins d'Europe. Longtemps isolé des grands axes routiers jusqu'au début du XXe siècle, ce bourg montagnard a su préserver une unité architecturale exceptionnelle, consacrée dès 1953 par un arrêté municipal strict imposant à toute construction nouvelle le respect des proportions, des matériaux et du savoir-faire charpentier traditionnel de la vallée.\n\nSur un socle en pierre maçonnée blanchie à la chaux s'élèvent des étages construits en madriers de bois sombre patinés par le soleil, coiffés de larges toitures à faible pente en bardeaux lestées de pierres contre les bourrasques hivernales. En été et en automne, des milliers de jardinières débordantes de géraniums rouges et roses illuminent les balcons ouvragés face aux prairies d'alpage et aux cimes des Alpes de Kitzbühel.",
+    visiter: "Parcourir les ruelles paisibles du village d'Alpbach dans l'Alpbachtal pour admirer l'unité architecturale de ses fermes et chalets tyroliens en bois sombre, leurs balcons fleuris et le cirque montagneux environnant.",
+    link: ""
+  },
+  {
+    id: "alpbach_pfarrkirche_st_oswald",
+    name: "Alpbach - L'Église Paroissiale Saint-Oswald (Pfarrkirche St. Oswald - Baroque Tyrolien)",
+    country: "Autriche",
+    continent: "Europe",
+    flag: "🇦🇹",
+    region_admin: "Tyrol",
+    department: "District de Kufstein",
+    subdiv: "Alpbach",
+    altitude: 978,
+    transport: "a_pied",
+    era_group: "moderne",
+    era_label: "Sanctuaire Paroissial d'Origine Médiévale Métamorphosé au Style Rococo Tyrolien (1754-1757) & Fresques de Christoph Anton Mayr",
+    century: "XVIIIe siècle",
+    category: "religieux",
+    counts: {},
+    lat: 47.39839,
+    lng: 11.94434,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczPC_sXGVv1onv-RODKAfbL0WqOI29suGVmONEogwK1QuIzE_JjFa4cIzDC9P0wv4VS7auxmZ6OwqHvOub7nuhHgjK-GLyweQmnghuIJtpVbN_6BjoX0XAhy7ihPOqeVE29iRDXr00unjE4uD01ZzO4IAg=w607-h911-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczP34pQVBPJm3VjeoednMp8A8Z_TRRs89m5XqNyeHzNM01Z8q3xd7YstvSCZQktR8JuxZJ7dt795IghFoWjMcJhp8cGrxOtYd_SBX7CHMQ772ECoFtHR70xY6WUD2Ka2xnFD6UoBJYVXTNag0g5P4KL49w=w607-h911-s-no-gm?authuser=0",
+        caption: "L'église paroissiale Saint-Oswald d'Alpbach, joyau de l'art baroque tyrolien, offre une nef qui témoigne de l'exubérance décorative et de la ferveur spirituelle du XVIIIe siècle. Cet espace se caractérise par une architecture de transition où la structure médiévale d'origine a été entièrement rhabillée dans le goût rococo entre 1754 et 1757. L'impression immédiate est celle d'une clarté lumineuse, voulue pour magnifier les dorures et les fresques, créant une atmosphère de \"théâtre sacré\" typique de la Contre-Réforme dans les Alpes autrichiennes.\n\nLa voûte de la nef constitue l'élément le plus remarquable de l'ensemble, ornée de fresques magistrales réalisées par l'artiste Christoph Anton Mayr de Schwaz. Ces compositions en plein cintre, enchâssées dans des cadres de stucs délicats et de rocailles légères, illustrent des scènes de la vie de Saint Oswald, roi et martyr, ainsi que des thèmes eucharistiques. La palette de couleurs privilégie les tons pastels, les bleus célestes et les roses poudrés, conférant à la voûte une impression de profondeur infinie, comme si le toit de l'édifice s'ouvrait directement sur le divin.\n\nLe mobilier liturgique qui ponctue la nef renforce cette richesse visuelle par un contraste de matériaux. Les autels latéraux, d'une grande finesse d'exécution, servent de transition visuelle vers le chœur. On y observe une statuaire dynamique, aux drapés tourmentés et aux poses théâtrales, caractéristique du baroque tardif. Les bancs de bois sombre, aux jouées sculptées avec soin, ancrent la nef dans une tradition artisanale locale, rappelant que l'église demeure le cœur battant de la communauté villageoise d'Alpbach.\n\nL'intégration de bannières de procession et de drapeaux de confréries, visibles au premier plan, apporte une dimension vivante et anthropologique à cette nef. Ces éléments textiles, richement brodés de figures mariales et de saints protecteurs, témoignent de la continuité des traditions religieuses montagnardes. Ils rappellent que cet espace n'est pas seulement un monument d'histoire de l'art, mais un lieu de culte actif où le faste décoratif sert de cadre aux rites de passage et aux célébrations communautaires qui rythment la vie de la vallée."
+      }
+    ],
+    description: "Au centre du village d'Alpbach dans l'Alpbachtal au Tyrol autrichien, entourée d'un cimetière soigné ponctué de croix en fer forgé et de fleurs alpines, l'église paroissiale Saint-Oswald (Pfarrkirche St. Oswald) dresse sa haute tour gothique coiffée d'une fine flèche élancée au-dessus des toits en bois sombre du bourg. Dédiée au roi anglo-saxon saint Oswald vénéré dans les Alpes, cette église attestée dès le XVe siècle fut entièrement réaménagée entre 1754 et 1757 dans le style rococo tyrolien.\n\nÀ l'intérieur, la nef baignée de lumière associe l'éclat des stucs blanc et or aux fresques de plafond lumineuses peintes par Christoph Anton Mayr de Schwaz, entourant des autels sculptés baroques, des bancs en bois ouvragés et les bannières brodées des confréries montagnardes.",
+    visiter: "Visiter l'église paroissiale Saint-Oswald au cœur d'Alpbach pour admirer son clocher gothique entouré du cimetière fleuri ainsi que les fresques rococo de Christoph Anton Mayr et les autels baroques de sa nef.",
+    link: ""
+  },
+   {
     id: "ramsau_bei_berchtesgaden_malerwinkel",
     name: "Ramsau bei Berchtesgaden - Le Point de Vue du Malerwinkel & L'Église Saint-Sébastien",
     country: "Allemagne",
