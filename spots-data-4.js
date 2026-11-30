@@ -7,6 +7,288 @@
 const SPOTS_4 = [
   // ▼ INSÉRER LES NOUVEAUX POI ICI (EN HAUT DE LA LISTE) ▼
 {
+    id: "ramsau_bei_berchtesgaden_malerwinkel",
+    name: "Ramsau bei Berchtesgaden - Le Point de Vue du Malerwinkel & L'Église Saint-Sébastien",
+    country: "Allemagne",
+    continent: "Europe",
+    flag: "🇩🇪",
+    region_admin: "Bavière",
+    department: "Haute-Bavière",
+    subdiv: "Ramsau bei Berchtesgaden",
+    altitude: 665,
+    transport: "a_pied",
+    era_group: "moderne",
+    era_label: "Panorama Emblématique des Alpes de Berchtesgaden, Église Saint-Sébastien (1512) & Torrent Ramsauer Ache",
+    century: "XVIe siècle",
+    category: "monument",
+    counts: {},
+    lat: 47.60753,
+    lng: 12.89659,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczOEblFqOrogydRL_BfaKgAVuLAb5263XqfdX9pSZ7TpuABxvlc-GEYE5V_lXVyaOUlAniiRh43iHzEoTWqAGkrbu10rsscJnX-_OlurQYScuNZN20BnbF4Q8wa28BiBcrxNptvkPUOYWfTGGILE3RxQLQ=w1379-h919-s-no-gm?authuser=0",
+    gallery: [],
+    description: "Au cœur du village alpin de Ramsau bei Berchtesgaden en Haute-Bavière, le célèbre belvédère du Malerwinkel (« le coin des peintres ») compose l'un des panoramas les plus iconiques et harmonieux de toutes les Alpes bavaroises. Depuis le XIXe siècle, les paysagistes romantiques allemands de l'école de Munich — tels que Carl Rottmann, Ferdinand Waldmüller ou Wilhelm Busch — posaient leur chevalet sur cette rive verdoyante de la Ramsauer Ache pour immortaliser l'accord parfait entre l'architecture sacrée bavaroise et la majesté minérale des sommets.\n\nAu premier plan s'écoulent les eaux limpides et tumultueuses du torrent de montagne enjambé par une passerelle en bois, tandis que sur la rive opposée se dresse la silhouette blanche et élancée de l'église paroissiale Saint-Sébastien (St. Sebastian), édifiée en 1512 et coiffée de son haut clocher octogonal à dôme en oignon. En arrière-plan, les parois vertigineuses et dentelées du massif de la Reiter Alm ferment l'horizon de leurs falaises calcaires baignées de lumière.",
+    visiter: "Rejoindre le point de vue du Malerwinkel le long du torrent Ramsauer Ache à Ramsau bei Berchtesgaden pour contempler l'église Saint-Sébastien au premier plan et les sommets escarpés de la Reiter Alm en toile de fond.",
+    link: ""
+  },
+  {
+    id: "ramsau_bei_berchtesgaden_rando_tour_lac_hintersee",
+    name: "Ramsau bei Berchtesgaden - Randonnée du Tour du Lac Hintersee & Forêt Enchantée (Zauberwald)",
+    country: "Allemagne",
+    continent: "Europe",
+    flag: "🇩🇪",
+    region_admin: "Bavière",
+    department: "Haute-Bavière",
+    subdiv: "Ramsau bei Berchtesgaden",
+    altitude: 790,
+    transport: "a_pied",
+    era_group: "antiquite",
+    era_label: "Lac Glaciaire Alpin Né d'un Éboulement Géant (3500 ans), Reflets du Hochkalter & Sentier Panoramique des Alpes de Berchtesgaden",
+    century: "Temps géologiques",
+    category: "nature",
+    counts: { lac: 1, randonnee: 1 },
+    lat: 47.60628,
+    lng: 12.85339,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczMKxbtVs4_siPU_kiAO1bm91_EFmS3CLDuCwRV9iGTlGekziL2n_n6wjGwk26-vAqOi-rBYCx7bVO4C-QP6J_sIQR2h84_Bbu0xSXUM3iWYnc8xPWzRb84A10c2l47QJaK_Jd782roUnrinkWGzI2xW1g=w1378-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOwsU9ajTsli1WVjd6HsvVfqI8P-eRWXGnrAltdgX0NzVQ1QfzHUXQjHoK5ulV5XP6u016SfUIRg0MSeE2qfMfuecK7Ov3laLqstmF9tmDcyTg6VFMu1jFhLXAp6Urh-I9xGKOWR96pMGu9Z-f-QvZ3lg=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMdjt_quKkCHeXuVDL9IRSblcoqjUxKhcjHLUhm-TI1hIQpvvDm8hRmSOJhP63VMyKGpwtR3KobomZNRaGpQG1K0wfHxrMUXye6fr-vNm6eeEr_OXCCj3snFWk7_ChG6spkaeT51n_hM1JiQzJkek-6Hg=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczNKgvylITd3U0pNXE4PBWxfNJ2Hfyr7xol9ogwBTGPZeyHnFKgDFf8Xjv_ogtGyegVCLA7H3vVgyn-wpYgEfHZmBV9N8vI7JdW7gEnxDjwzjGLUjQ54EzyycUne42T4skBvH5tDH9bK1oHuquOidwIb3Q=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczON0wo4j4Dk4IwOXHqSUPtMp34DfVmxovKVG5FOmWDf5p3XgUnTodiK6ay3W1z3gLNuVEx8KL0tEJcwkxooLjMIAdZlpfkjeGnduUNQeBpAC4_KbatT7dnq0ax2eg-UBdKwLMO-My-b6HYIDKvyPGraZg=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "À l'ouest du village de Ramsau bei Berchtesgaden, au pied des murailles calcaires grandioses du massif du Hochkalter et de la Reiter Alm en Haute-Bavière, le lac Hintersee étend ses eaux cristallines aux nuances d'émeraude et de turquoise dans un cirque forestier d'une sérénité saisissante. Ce plan d'eau alpin d'une quinzaine d'hectares s'est formé il y a environ trois mille cinq cents ans à la suite d'un gigantesque éboulement rocheux détaché des pentes du Blaueis, dont les blocs colossaux couverts de mousse ont également donné naissance à la célèbre « Forêt Enchantée » (Zauberwald) qui borde son émissaire.\n\nUn sentier pédestre accessible et enchanteur fait le tour complet du lac à travers les futaies d'épicéas, les berges herbeuses et les petits îlots boisés où s'ancraient jadis les barques des peintres romantiques. Au fil de la marche, la surface miroitante du lac reflète avec une netteté cristalline les cimes enneigées, les éboulis pâles et les chalets alpins traditionnels nichés sur la rive.",
+    visiter: "Effectuer à pied le tour complet du lac Hintersee près de Ramsau bei Berchtesgaden pour admirer ses eaux translucides, ses îlots boisés et les reflets des sommets du massif du Hochkalter.",
+    link: ""
+  },
+  {
+    id: "ramsau_bei_berchtesgaden_gorges_wimbachklamm",
+    name: "Ramsau bei Berchtesgaden - Les Gorges de la Wimbachklamm (Parc National de Berchtesgaden)",
+    country: "Allemagne",
+    continent: "Europe",
+    flag: "🇩🇪",
+    region_admin: "Bavière",
+    department: "Haute-Bavière",
+    subdiv: "Ramsau bei Berchtesgaden",
+    altitude: 716,
+    transport: "a_pied",
+    era_group: "antiquite",
+    era_label: "Canyon Glaciaire Sculpté dans la Dolomie de Ramsau, Passerelles Suspendues, Parois Ruisselantes & Cascades Écumeuses",
+    century: "Temps géologiques",
+    category: "nature",
+    counts: { randonnee: 1 },
+    lat: 47.59662,
+    lng: 12.92076,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczMwQ-b4LbIDdgtIANKBgAwk3QW1scV0uQR4VAUm9oT5q6qyOOCjEAY2eNlTt8Soir1MTwD66vxJ-klKTDy2Xn4Tn1P_CpTtE-K3GIirtyZDST3Ji3g5FlUr9m35fhDXz-QRjS0QSt5m_vmkbRLWRq4Xsg=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMMdwa_VP38XoSmy-KgXZAYQVAmzwaHxw6xlXdWS-1Sz3DltkUPO-TarpVNr_z-xXvc5Jzgji6xySt86DPcPFACzSLltMUsysueEZaiKgiQyDotZEBvod2Myr8WmcQi6bULldOR3xb1PupcBOuRBofq3A=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMz18qT8k92xDNguBAu2dZnNJvb6KCiRqamcWX7hiSNDYXMsWOgVlA7AdDdZO65fs3RJidnt0lFl8XAehDpakvv-990xSXI6jAJxGUXJIU-ED3kCIsUXGAV4wZEkLDNSHUPb0vkzcqfDYew9y6OPzxANQ=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPtaaVkdKdfTgmsn2a-ZsIWbD2Om7Xk5in0VcIZ3y5qgAQovZO56bvg-tZhmTST2DHwiM1sejDXJnqeHlDOZVU08LkMlaEVt62ZYAZFsVkRUwAWXIu6WV2VNYbrNFxYFyK1ClLi7XOlGTkoJ3w79qwW-g=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOvlM0KpPJgp3beNB0k5J13PFoEiWzhGi0pqb7VLZJSdwLRbu4pZFqV91Pz95Cl9lbAS-yVpJkqQgRGMdediiNlrkDUnOyM1wI3qxYRheBF3WEcKm4UbiLaxrlCpR08WNVkdQla9yVl46AynEJs6L-vxA=w1378-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "À l'entrée de la vallée sauvage du Wimbachtal, entre les massifs colossaux du Watzmann et du Hochkalter au sein du Parc national de Berchtesgaden en Haute-Bavière, les gorges de la Wimbachklamm dévoilent un spectacle géologique d'une puissance saisissante. Au fil des millénaires depuis la fonte des glaciers quaternaires, les eaux impétueuses du torrent Wimbach ont scié une entaille étroite et vertigineuse de plus de deux cents mètres de longueur dans les assises de dolomie et de calcaire du Dachstein.\n\nDes passerelles et escaliers en bois solidement ancrés à flanc de falaise permettent de remonter au-dessus des marmites de géant et des rapides bouillonnants d'un bleu laiteux, tandis que des centaines de sources jaillissant directement des strates rocheuses moussues retombent en fins rideaux d'eau scintillants dans la pénombre fraîche du défilé.",
+    visiter: "Emprunter les passerelles en bois aménagées au-dessus du torrent dans les gorges de la Wimbachklamm près de Ramsau bei Berchtesgaden pour observer les cascades ruisselant sur les parois moussues et la force des eaux glaciaires.",
+    link: ""
+  },
+  {
+    id: "schoenau_am_koenigssee_boathouse_hangars_a_bateaux",
+    name: "Schönau am Königssee - Les Hangars à Bateaux Historiques du Königssee (Bootshäuser)",
+    country: "Allemagne",
+    continent: "Europe",
+    flag: "🇩🇪",
+    region_admin: "Bavière",
+    department: "Haute-Bavière",
+    subdiv: "Schönau am Königssee",
+    altitude: 610,
+    transport: "a_pied",
+    era_group: "contemporain",
+    era_label: "Architecture Vernaculaire en Bois sur Pilotis (Début XXe Siècle), Navigation Électrique Silencieuse & Embarcadère du Königssee",
+    century: "XXe siècle",
+    category: "habitation",
+    counts: { habitation: 1 },
+    lat: 47.58677,
+    lng: 12.98961,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczPIkw49Z-9KWs4f6uomRCa3rmqROaFN-kxUbg7fSgKUkJ3r79yZgKCmS5zqKKZoMUr0V-GNffAE-OXRzuwwCz5gUozFpHlwJOIM0Zm3e2lKvybhlylXRtBdd8emXWTXv8k-8iFGAkJsHHgiXk_wk9t6ew=w1379-h919-s-no-gm?authuser=0",
+    gallery: [],
+    description: "À l'extrémité septentrionale du lac Königssee, au débouché du village de Schönau am Königssee en Haute-Bavière, une alignée pittoresque de hangars à bateaux en bois sur pilotis (Bootshäuser) borde les eaux limpides de l'embarcadère principal. Construits pour la plupart au début du XXe siècle dans la tradition charpentière alpine bavaroise, ces édifices aux bardages de mélèze patinés par le soleil et l'humidité abritent la flotte historique des vedettes électriques en bois du lac.\n\nDepuis 1909, afin de préserver la pureté exceptionnelle de l'eau et le silence absolu du fjord alpin au sein de la réserve naturelle, seuls des bateaux à propulsion électrique silencieux sont autorisés à sillonner le Königssee. Leurs silhouettes élégantes à la proue effilée et aux boiseries vernies glissent hors de ces hangars traditionnels devant le décor monumental des sommets du Parc national de Berchtesgaden.",
+    visiter: "Flâner le long de l'embarcadère nord à Schönau am Königssee pour admirer la rangée de hangars à bateaux historiques en bois sur pilotis et l'appareillage silencieux des vedettes électriques du lac.",
+    link: ""
+  },
+  {
+    id: "schoenau_am_koenigssee_lac_du_koenigssee",
+    name: "Schönau am Königssee - Le Lac du Königssee & La Face Est du Watzmann (Parc National de Berchtesgaden)",
+    country: "Allemagne",
+    continent: "Europe",
+    flag: "🇩🇪",
+    region_admin: "Bavière",
+    department: "Haute-Bavière",
+    subdiv: "Schönau am Königssee",
+    altitude: 610,
+    transport: "bateau",
+    era_group: "antiquite",
+    era_label: "Plus Profond Fjord Alpin d'Allemagne (190 m), Parois Calcaire Vertigineuses du Watzmann & Écho Légendaire",
+    century: "Temps géologiques",
+    category: "nature",
+    counts: { lac: 1 },
+    lat: 47.55877,
+    lng: 12.97770,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczM3c-ggvrOpRyKMs4NCFf9CRwjArppXPoFKQVTAfPOsxIK1ZSiFYD9_ftq3YeqWcd_i3LWIGuq_eWyroSS4aZs_zZvCHbfg8e2qtIshLCUCqlKjvdvJRvgrbvmqRE4hZsgP_3rT0u_Eiv3VG4oTIuFOmw=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczM-Dg--cp7NK3_K9vm1Sq2gUXO-yDQ625MTe2gp13zQ2nj6nAy4sXdmm9csDgvpN0TgFJgTLieP7uGX48eE7o2HCaxS4SlsSGF3AL_Ub50Y5lZRe1rmDkeUHz3O9Qk5ja8P9VbkxofyxkZTNzCtQpE3yA=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPwwlH1rnhSwg3IOm_2ByCHJyt0CMoOHBVg4RtYZHZpDFB1ywpeuBARTq7yV9LEgpnBbcficsXtPJWjsTPqJfiQp0kO_QRNodowBiEYz1ylnhdAfTWNN0oo3ensIw4UEJvIv95yw3NhFUVAANSHpVuUxw=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOJr7xMvgwttn82CD5E1_3Wjzf76_Bqgq9c-3kVhPXswLwa9aM6JQbzGyyDq8Wgs4fiOKWpNi7xoXofJxTpDP6NFdzgbcpN3ZkiWW64wQNuqf3A5JqY2d3guZx-qxY8RWfElo4GWf2kwAP-7UAuLgpC5Q=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczO8uoMjmGK6hy9QZ8YzSV-KufjkgVEHLdOhvEWZu_hzgaQ-z7tAZNrqTwPJwcPnTtLFl_aQrjL-p0d5ontZVD9sS1bQOokCEkfIZyB0om5ne9WHHWoCTOKSmCyhM8GXZmY7D2ZlHFNdJBmV48_IrTDteA=w1378-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "Enchâssé tel un véritable fjord scandinave au cœur des Alpes de Berchtesgaden en Haute-Bavière, le lac Königssee (« lac du Roi ») s'étire sur près de huit kilomètres de longueur entre des murailles rocheuses verticales qui plongent directement dans ses eaux d'un vert émeraude profond atteignant cent quatre-vingt-dix mètres de profondeur. Creusé par les puissants glaciers de l'ère quaternaire, ce plan d'eau d'une pureté de source est dominé sur sa rive occidentale par la redoutable paroi orientale du Watzmann, la plus haute falaise des Alpes orientales s'élevant d'un seul jet sur près de deux mille mètres de dénivelé.\n\nLa traversée silencieuse à bord des vedettes électriques permet de découvrir les paysages les plus grandioses du Parc national de Berchtesgaden : la cascade du Königsbach jaillissant des hauteurs, la célèbre paroi de l'Écho (Echowand) où le batelier fait résonner les notes de bugle répercutées jusqu'à sept fois par la roche, puis la presqu'île lumineuse de Saint-Barthélemy et le fond sauvage du lac à Salet.",
+    visiter: "Embarquer sur un bateau électrique à Schönau am Königssee pour traverser les eaux émeraude du fjord alpin du Königssee au pied de la face est du Watzmann et écouter résonner l'écho contre les falaises.",
+    link: ""
+  },
+  {
+    id: "schoenau_am_koenigssee_eglise_saint_barthelemy",
+    name: "Schönau am Königssee - La Chapelle de Pèlerinage Saint-Barthélemy (St. Bartholomä - Presqu'île de Hirschau)",
+    country: "Allemagne",
+    continent: "Europe",
+    flag: "🇩🇪",
+    region_admin: "Bavière",
+    department: "Haute-Bavière",
+    subdiv: "Schönau am Königssee",
+    altitude: 610,
+    transport: "bateau",
+    era_group: "moderne",
+    era_label: "Sanctuaire Baroque aux Coupoles Rouges (1697) sur la Presqu'île de Hirschau, Ancien Pavillon de Chasse Royal & Paroi du Watzmann",
+    century: "XVIIe siècle",
+    category: "religieux",
+    counts: {},
+    lat: 47.54467,
+    lng: 12.97242,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczMQ16vJaBlnkFA2eT2-qTJxrRhwj-evJ9x1y453ZMcig1JjxoLlVh300Z4f1qUuxuX0uN5kjiHtsfkGC7g5ou8XPsb8SgJRjXr6NmkL8goIAKyr0WN9kOLi4p6Zxvs0eUatQc8v04dB0W3eo78zwnO7LA=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMs0odXcA2GsN4GOJ3pGTLBQgkMVQTGlDaZs09DDU5P2ywBmy1Y67LPAR2ZUvML7XykMDZkL3qSf4AcShDcx0ogCT8kz8i8Oj3qfXPPlWHPb4EQqbPufmvClL6rQHtvV5p0wbJZWt302pnrXGlVpwof_A=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczP43h1T6MD1sFwoRy1TdssUQ8TW0bs0gHDB4Fb88TNuP1dgqdmYxHxdo4VtQYVjpv4lJKIiukOmh3_p4akZIUktM5Zx5TYGl82RukRGTFgYSXOQOM1WS96FLgWxV6H3B_91CVxgSnrUQU8FerDh3ETPkg=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOWHZcuClG0lGT9SIfy6_DhAomL6ZKMHAqLscu7WdYaTOCbPRPBUWCRoaITlUK5VDUve97KnDEPdUTRxWYhNANj_koA3jdK5oX4B7oih7sNZf7qT2KwBsiU9w8VziN4zRI-eW9daxlAddU5aqYk580vXw=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "Sur la presqu'île alluviale de Hirschau qui s'avance dans les eaux émeraude de la rive occidentale du Königssee en Haute-Bavière, directement au pied de l'immense muraille orientale du Watzmann, la chapelle de pèlerinage Saint-Barthélemy (St. Bartholomä) offre l'une des silhouettes les plus célèbres et poétiques de toute la Bavière. Accessible uniquement par bateau ou au terme de longues randonnées alpines, ce sanctuaire fondé dès 1134 reçut sa forme baroque actuelle à partir de 1697 sur le modèle de la cathédrale de Salzbourg.\n\nSes murs d'une blancheur éclatante, articulés autour d'un plan tréflé original, sont couronnés par deux coupoles à bulbe rouge carmin et un clocheton assorti qui se détachent avec une vivacité saisissante sur le vert profond des prairies et le gris monumental de la paroi rocheuse. À l'intérieur, des stucs blancs délicats exécutés par Joseph Schmidt ornent les voûtes autour des autels dédiés à saint Barthélemy, sainte Catherine et saint Jacques, tandis que l'ancien pavillon de chasse des princes-prévôts de Berchtesgaden et des rois de Bavière jouxte le sanctuaire.",
+    visiter: "Faire escale en bateau sur la presqu'île de Saint-Barthélemy au bord du Königssee pour admirer les coupoles rouges de la chapelle baroque devant la paroi est du Watzmann et visiter son intérieur orné de stucs blancs.",
+    link: ""
+  },
+  {
+    id: "schoenau_am_koenigssee_lac_obersee",
+    name: "Schönau am Königssee - Le Lac Obersee & Les Alpages de Fischunkelalm (Parc National de Berchtesgaden)",
+    country: "Allemagne",
+    continent: "Europe",
+    flag: "🇩🇪",
+    region_admin: "Bavière",
+    department: "Haute-Bavière",
+    subdiv: "Schönau am Königssee",
+    altitude: 640,
+    transport: "a_pied",
+    era_group: "antiquite",
+    era_label: "Lac Glaciaire Sauvage au Fond du Fjord de Salet, Reflets de la Cascade Röthbachfall & Chalet d'Alpage Fischunkelalm",
+    century: "Temps géologiques",
+    category: "nature",
+    counts: { lac: 1, randonnee: 1 },
+    lat: 47.51821,
+    lng: 12.98537,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczMzhxv5EHmBWsqtUpw6GSTrzamv8RomCb7454Bu-uoNElC651tD03M2nOs6467MxvVM79B5jAYniqs18fTS2vEMtItC3F0U0VlD5uwR2dKOD8z_QFeHhFtBn7G2SOb090A7KDCPDc5snxlYV9WbcC3gug=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPCIruiFxWy_o-XxayWnKH_yk5Bhn_0-eOlouj0hGxKDaFRFjXtLwGz1vHvD5vnmG86MHrnWxcJ9KxogPOoAS7cbA52FDrQG674ORa0q6ruzT_v4WuLU428_k1I3w8VwqmhBIAwQezysomC2FApx_83HQ=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMY5pKRF8GVMsM2G2UIs8Vz5Ph1J7oxA6I7M1ibMSc8gh_jCvuXkdu98l0X5KBalDgpmFPuuY_O7ZN3DPTWI4hyEd_QjQl3h1IOlgHH05PTY7vDInSS7ErqNV72WkcOexh8oByd-j87LQ1RC-rpxlXc9w=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOAOup9tz_bZo26I9JhtGz22BucDuwivnzMpqXiNPqjf6faImMpuqkKtQ-Tr8lO4YMxFgoYJr8jl4o3_nRNgANuRpgG2hMIrjcQejZHWI4N7Il6JjkOe2y6PBi9oPU7CeR26Zn4uZMiETshuv2r-Y1NKQ=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOLFWMTE-Fq0CUukordSlN72fOD_-euBU4Tpp1i2ffI48LdArqCT9EW8wsLhwukQKJHLZkoKoCS28yk4z6PzYImntCRIL8SCX2mdIqIzlbtp97YX6H7Jakr9yAfVUpGv2794s4P9RekcizLSFBksYN8zg=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "À l'extrémité méridionale du Königssee, au-delà du débarcadère de Salet et d'une moraine glaciaire boisée couverte de blocs erratiques géants au cœur du Parc national de Berchtesgaden en Haute-Bavière, s'ouvre l'écrin sauvage et intact du lac Obersee. Jadis réuni au Königssee avant qu'un gigantesque éboulement rocheux survenu en 1172 ne sépare les deux bassins, ce lac alpin d'un peu plus d'un kilomètre de longueur brille d'une transparence absolue dans un cirque fermé de parois calcaires vertigineuses.\n\nLe sentier panoramique taillé à flanc de roche le long de sa rive orientale mène jusqu'aux prairies verdoyantes et au chalet traditionnel en bois de l'alpage de Fischunkelalm, d'où le regard embrasse un miroir d'eau immobile reflétant les falaises du Teufelshörner et le ruban argenté de la cascade du Röthbachfall, la plus haute chute d'eau d'Allemagne dévalant sur quatre cent soixante-dix mètres de hauteur.",
+    visiter: "Débarquer à Salet à l'extrémité sud du Königssee et suivre à pied le sentier longeant le lac Obersee jusqu'à l'alpage de Fischunkelalm pour contempler les reflets parfaits des falaises et de la grande cascade Röthbachfall.",
+    link: ""
+  },
+  {
+    id: "schneizlreuth_gorges_innersbachklamm",
+    name: "Schneizlreuth - Les Gorges de l'Innersbachklamm (Alpes de Chiemgau & Berchtesgaden)",
+    country: "Allemagne",
+    continent: "Europe",
+    flag: "🇩🇪",
+    region_admin: "Bavière",
+    department: "Haute-Bavière",
+    subdiv: "Schneizlreuth",
+    altitude: 590,
+    transport: "a_pied",
+    era_group: "antiquite",
+    era_label: "Défilé Calcaire Étroit Sculpté par le Torrent Innersbach, Parois Moussues, Passerelles & Vasques Émeraude",
+    century: "Temps géologiques",
+    category: "nature",
+    counts: { randonnee: 1 },
+    lat: 47.62824,
+    lng: 12.72636,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczMAlJR3yiXCgEVKT12SILXJ_tO8mTWCgBx5v98pEhuuTwp6_GkA0udvcRcNgEU_ZmBgEXgsVsi0ho951owIzAR9ZrfBW71pdsek4r9xgRmIwOqReF-6HokcNs4HG1xPcjG3IFapM0Py5Pvqzyjn9rQQXw=w613-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczO0ab_zrT4NdsluPS-jfAdfImKvfC1f791sKJVs6__0GkQmNStpV_sUEBmT8LLON7qpkCq-KD0e00L4gRby3YcWGDdSuZF70gKqnqVevRFWoRe32OQi8u51EJM8I4SrjIoGPaxa2UasoomgLRnKAyeyvw=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPeBZbxoJaFGSDLXOfDq7Er8ITlG5vG6GsekVQCqUdysBmINsi2iqhVbgwxACkEFN0VmSTTFyqzVJBWeThPOLB8f2pMt1zR2E606cNhC_e7ZpUcUwTgfTgxTchOT_VLUo8w5gsnuAzwhFQuup_XvWoTbQ=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "À la frontière entre les Alpes de Chiemgau et le pays de Berchtesgaden, près du hameau d'Unterjettenberg sur la commune de Schneizlreuth en Haute-Bavière, les gorges de l'Innersbachklamm offrent une exploration sauvage et confidentielle au cœur de la roche alpine. Au fil des millénaires, les eaux vives du torrent Innersbach descendant des pentes de la Reiter Alm ont creusé dans le calcaire un étroit goulet rocheux aux parois polies, surplombantes et tapissées de mousses et de fougères d'un vert intense.\n\nUn sentier pittoresque ponctué de petits ponts et de passerelles en bois chemine au plus près du torrent, enjambant successivement des vasques profondes d'eau translucide, des seuils rocheux et des cascades bouillonnantes où la lumière filtrant à travers la canopée crée des reflets cristallins au fond du défilé.",
+    visiter: "Remonter à pied le sentier et les passerelles en bois des gorges de l'Innersbachklamm près de Schneizlreuth pour admirer les parois calcaires sculptées par l'érosion, les cascades et les vasques limpides du torrent.",
+    link: ""
+  },
+   {
     id: "munich_pinakothek_der_moderne",
     name: "Munich (München) - La Pinacothèque d'Art Moderne (Pinakothek der Moderne - Kunstareal)",
     country: "Allemagne",
