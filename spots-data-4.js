@@ -7,6 +7,150 @@
 const SPOTS_4 = [
   // ▼ INSÉRER LES NOUVEAUX POI ICI (EN HAUT DE LA LISTE) ▼
 {
+    id: "saint_cyr_la_rosiere_ecomusee_du_perche_prieure_sainte_gauburge",
+    name: "Saint-Cyr-la-Rosière - L'Écomusée du Perche & L'Ancien Prieuré Sainte-Gauburge",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Normandie",
+    department: "Orne (61)",
+    subdiv: "Saint-Cyr-la-Rosière",
+    altitude: 160,
+    transport: "a_pied",
+    era_group: "moyen_age",
+    era_label: "Prieuré Bénédictin Fondé au XIe Siècle (1064), Église Gothique, Logis des Moines & Prieur et Écomusée du Perche",
+    century: "XIIIe siècle",
+    category: "musee",
+    counts: { musee: 1 },
+    lat: 48.32463,
+    lng: 0.65445,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczOrJ8XurOkBouFjUzk0BgpJl_PbAScClcBoHgsa2WQMxuyFBv3KyTSwWWZNTUj5bCHjcQlj9719xHtJbBlB9Bmsgv4UO-xegjPaFFS8AIllZCNWMTa_r2rjQ_rhxyLV_2L34Jk3MbSQ7b9SGBQ5WmZq7g=w1379-h919-s-no-gm?authuser=0",
+    description: "Au creux d'un vallon verdoyant du Parc naturel régional du Perche, sur la commune de Saint-Cyr-la-Rosière dans l'Orne, l'ancien prieuré bénédictin de Sainte-Gauburge forme l'un des ensembles monastiques et ruraux les mieux préservés de la région. Fondé vers 1064 sous l'impulsion des seigneurs de Bellême et rattaché à la puissante abbaye tourangelle de Saint-Père-en-Vallée de Chartres ou de Saint-Denis selon les époques, ce prieuré s'est développé pendant plus de sept siècles au cœur des terres agricoles et forestières percheronnes. Ses bâtiments en pierre calcaire blonde et grès roussard — église prieurale rebâtie au XIIIe siècle, logis des moines doté d'une élégante tourelle d'escalier et logis du prieur orné d'exceptionnelles cheminées historiées de la Renaissance — témoignent de la vitalité architecturale et spirituelle du Perche médiéval et moderne.\n\nDevenu bien national à la Révolution française puis transformé en vaste exploitation agricole durant près de deux siècles, le domaine a connu une renaissance exemplaire à partir des années 1970 en accueillant l'Écomusée du Perche. Complété en 1984 par une aile muséographique contemporaine conçue par l'architecte Michel Quitté, le site associe désormais la découverte des architectures médiévales et Renaissance à des collections ethnographiques de premier plan consacrées au cheval percheron, aux métiers de la forêt, à l'agriculture bocagère et aux savoir-faire artisanaux traditionnels.",
+    intro_page: "Au creux d'un vallon verdoyant du Parc naturel régional du Perche, sur la commune de Saint-Cyr-la-Rosière dans l'Orne, l'ancien prieuré bénédictin de Sainte-Gauburge forme l'un des ensembles monastiques et ruraux les mieux préservés de la région. Fondé vers 1064 sous l'impulsion des seigneurs de Bellême et rattaché à la puissante abbaye tourangelle de Saint-Père-en-Vallée de Chartres ou de Saint-Denis selon les époques, ce prieuré s'est développé pendant plus de sept siècles au cœur des terres agricoles et forestières percheronnes. Ses bâtiments en pierre calcaire blonde et grès roussard — église prieurale rebâtie au XIIIe siècle, logis des moines doté d'une élégante tourelle d'escalier et logis du prieur orné d'exceptionnelles cheminées historiées de la Renaissance — témoignent de la vitalité architecturale et spirituelle du Perche médiéval et moderne.\n\nDevenu bien national à la Révolution française puis transformé en vaste exploitation agricole durant près de deux siècles, le domaine a connu une renaissance exemplaire à partir des années 1970 en accueillant l'Écomusée du Perche. Complété en 1984 par une aile muséographique contemporaine conçue par l'architecte Michel Quitté, le site associe désormais la découverte des architectures médiévales et Renaissance à des collections ethnographiques de premier plan consacrées au cheval percheron, aux métiers de la forêt, à l'agriculture bocagère et aux savoir-faire artisanaux traditionnels.",
+    visiter: "Parcourir l'ancien prieuré de Sainte-Gauburge à Saint-Cyr-la-Rosière pour visiter l'église prieurale gothique, le logis des moines, les cheminées sculptées du logis du prieur ainsi que les salles ethnographiques de l'Écomusée du Perche.",
+    link: "",
+    sections: [
+      {
+        title: "Architecture extérieure du clos prieurial et clocher du XVe siècle",
+        photos: [
+          "https://lh3.googleusercontent.com/pw/AP1GczOrJ8XurOkBouFjUzk0BgpJl_PbAScClcBoHgsa2WQMxuyFBv3KyTSwWWZNTUj5bCHjcQlj9719xHtJbBlB9Bmsgv4UO-xegjPaFFS8AIllZCNWMTa_r2rjQ_rhxyLV_2L34Jk3MbSQ7b9SGBQ5WmZq7g=w1379-h919-s-no-gm?authuser=0",
+          "https://lh3.googleusercontent.com/pw/AP1GczO1BnId3H8bbOCZBLBfd9sWuwTtJB7-IzSvtGLA16Va635Xa52SDwN_AyQtjNsmWbg015LxwqCWvjnhKcmi9OVKOhM74HqKOvodGxYos8GiRVRuDSKmqXCAcEFbZxZ1MS4_QzNADWfumbrmhcH1UujC6g=w1379-h919-s-no-gm?authuser=0"
+        ],
+        text: "De l'extérieur, le site se déploie tel un clos monastique et seigneurial harmonieusement groupé autour de sa cour et de ses abords agricoles en pierre calcaire blonde et grès roussard du Perche. L'église prieurale, rebâtie au XIIIe siècle puis remaniée à la fin du Moyen Âge, se distingue par sa nef unique sobrement épaulée de contreforts et de baies en arc brisé, dominée sur son flanc sud par un puissant clocher carré de la fin du XVe siècle."
+      },
+      {
+        title: "La nef et le chevet rayonnant de l'église prieurale Sainte-Gauburge",
+        photos: [
+          "https://lh3.googleusercontent.com/pw/AP1GczMHmZPU9Zh9QxMqhCLrKnYpUb9jAJSw5386YnAPkwvtg3fGyQT4mfcfIxHPjdUkIDXa51So5Hr_qFVOf8yQUmYiwBUZEGvzD8epwqZwAJSVN1upwmcVZ6aCsvg8G-KMY734IhMLyZnCl9ACjslKTdXiFw=w1379-h919-s-no-gm?authuser=0"
+        ],
+        text: "Fondé au XIème siècle, l’édifice actuel révèle une structure complexe où la nef, bien que dépouillée de son mobilier liturgique originel, conserve une puissance évocatrice singulière. L’espace se définit par une volumétrie généreuse et une mise en œuvre soignée du matériau calcaire local, dont la patine blonde accroche la lumière naturelle de manière diffuse.\n\nL’architecture intérieure se distingue par une élévation sobre mais élégante, marquée par de grands arcs brisés qui structurent les parois latérales. On observe des vestiges de colonnettes engagées surmontées de chapiteaux à décors végétaux stylisés, typiques du XIIIème siècle, qui soutenaient autrefois des voûtes aujourd’hui disparues ou remplacées. La charpente apparente en bois, sous forme de berceau lambrissé avec entraits et poinçons, confère à l’ensemble une chaleur acoustique et visuelle, rappelant les techniques de couvrement traditionnelles des édifices religieux ruraux de cette période.\n\nLe chœur, visible dans le prolongement de la nef, s'ouvre par un chevet polygonal percé de hautes baies ogivales. Ces fenêtres sont ornées de réseaux de pierre en forme de roses polylobées, caractéristiques du style rayonnant. L’absence de vitraux colorés figuratifs laisse place à des grisailles qui magnifient la pureté des lignes architecturales. Au sol, le dallage en terre cuite et les différences de niveaux marquent la hiérarchie ancienne des espaces, entre la zone réservée aux fidèles et le sanctuaire.\n\nAujourd'hui intégrée au site de l’Écomusée du Perche, cette nef ne remplit plus de fonction cultuelle mais sert de conservatoire à la mémoire rurale et architecturale de la Normandie. Les traces d’arrachement sur les murs et les niches liturgiques encastrées témoignent des remaniements successifs subis au cours des siècles, notamment lors des guerres de Religion ou de la période révolutionnaire."
+      },
+      {
+        title: "",
+        photos: [
+          "https://lh3.googleusercontent.com/pw/AP1GczNs7SvJHEpknEyDxIzfVNA1Es5IRF0w4UHLpPOzC5CFuVy93yk0Ok14wwQ4lEw5KyDKrcsf2_z6izXvBKOWWbq8zryZhMZt5CRRh6pueFIPq4wpMYiSYYXkifX1js5FY01rVcMpnwM8F-IHnKuDEShcPw=w1379-h919-s-no-gm?authuser=0",
+          "https://lh3.googleusercontent.com/pw/AP1GczOAX4QJOsfqgscPJX1URxiIFZp1GToS_f3lZanY6e5nKkTXU9VwqjG9kRGe2FJW1YuPWlUTOix9ZbmgcfbY8CpY8b4LJAE7UC27JKwmk4PXKgz5LNgbH8CtNmCyt8sEE2pCH7cwzmjIYToTEyuJzBzVMQ=w1379-h919-s-no-gm?authuser=0"
+        ],
+        text: ""
+      },
+      {
+        title: "",
+        photos: [
+          "https://lh3.googleusercontent.com/pw/AP1GczO9q8mm5Ybuthx7bk694qeBVZy48JgXbo8oLhZnOVtF_QRElAlvbfz1YkZyjYh5pVW7lfYwEzDo1_EImcwzHBq1WYlf30T4zxR31G4jAFGT42gN_JEnPsDs4yP0lWjQKgzgTYgkloPHZ_zcruuCqwAxzw=w1379-h919-s-no-gm?authuser=0",
+          "https://lh3.googleusercontent.com/pw/AP1GczP4gWkCpAePtnUruHY7oql_Ub6lazBNDtrFO7hvCW9hWeS_FzUF5_d5oEYyKPlGJgbVj6yTNz8lCn7N7m6OA_z3UcntdKYUiyOJ4ZfdlpGdYvaWuedTk_Dt0r717LeOEzxgG-Zq8R_QrlEyaSKi3cq3PQ=w1379-h919-s-no-gm?authuser=0"
+        ],
+        text: ""
+      },
+      {
+        title: "Le logis des moines, la tourelle d'escalier et le logis du prieur",
+        photos: [
+          "https://lh3.googleusercontent.com/pw/AP1GczPWBcIjQAhg8OOrXsqVy7DFHcnjQQiF_Rlyeare16tZ9xgh_nLIUfEvoFWvzKvzHzEGix4_K-OaFLMQhDFxc0QahzSCQCwjFPVScAeo2SATN7zP0L6y2wYMZXPl3lWPf8Du6lx_TPv-CBFLfm3hbcwxlw=w1379-h919-s-no-gm?authuser=0"
+        ],
+        text: "Dans le prolongement septentrional de l'église s'articule le corps de bâtiment du logis des moines, édifié aux XIIe et XIIIe siècles puis remanié au XIVe et au XVIIIe siècle, flanqué d'une élégante tourelle d'escalier hors-œuvre de la fin du XVe ou du début du XVIe siècle dont la porte d'entrée s'orne de moulures sculptées et d'un dais abritant une statue de la Vierge. À l'ouest s'élève le logis du prieur, reconstruit au lendemain de la guerre de Cent Ans, complété par des communs ruraux et une charretterie du XIXe siècle."
+      },
+      {
+        title: "Les cheminées historiées de la Renaissance dans le logis du prieur",
+        photos: [
+          "https://lh3.googleusercontent.com/pw/AP1GczOb6lhgsWXKlDS8LhE-DjSpz17c7j2eZxAFDNxJf8u4JvMUA_UqUTE0ESuzh9GhjDiGfZZ4kXD0-HaaErGzDQLnlHhMHl2pMNuIsRV2Gfbnj9LSsJTadzjcpOWrGTW3BoeXzZNzg2p2VpkFDj3wf54e4g=w1379-h919-s-no-gm?authuser=0",
+          "https://lh3.googleusercontent.com/pw/AP1GczPoUAjJDC3WTYhjYqariAKbx9o1cs3ZtC2l5qeIs_nxKnFnPMuJvGH-7uuwQO9PzBw38fV_r15ZDodpK8PXVJVnuSrVi7BIxiJLHeAEOCq3aIWro4xS9nDzDJAKPWSmfF4Pmw3J7ZHysnmi_h0rxeeZIw=w1379-h919-s-no-gm?authuser=0"
+        ],
+        text: "Les salles du logis du prieur conservent deux exceptionnelles cheminées monumentales à manteaux historiés de la fin du XVe ou du début du XVIe siècle : l'une illustre la scène de l'Annonciation et l'autre déploie en trois séquences narratives la tentation d'Adam et Ève au Paradis terrestre ainsi que leur expulsion après le péché originel."
+      },
+      {
+        title: "L'aile muséographique contemporaine de Michel Quitté (1984)",
+        photos: [
+          "https://lh3.googleusercontent.com/pw/AP1GczN52vHQAedRUrwnul1wXctScQB2KelwYdZT5-j3Dvbkr8VwjMTb5HU0m7r6JQuMyVbAFpdD0jzjysayv6JjZ6aCiHuUUdXrJVLHzmqlBsbFOLk_F994v4XgJ1aew9DtbaadMbNWUevCX9MqjOynGNoHFQ=w1379-h919-s-no-gm?authuser=0",
+          "https://lh3.googleusercontent.com/pw/AP1GczMD7-TfMbP3-rPINNM_ym2-mSeP6Hm37cPbpgglDPoqhECteyxmCbq-pScdcFeJ--iHdkKClATGrKzOTC0qUtThejXo07Kawmajb1kpo9WA-TEgd9sGow64KWKZoOUr0tAhpQagnNWdD2C0yIKOsA91Ag=w1379-h919-s-no-gm?authuser=0"
+        ],
+        text: "À ces bâtiments anciens s'ajoute l'aile muséographique contemporaine aménagée en 1984 par l'architecte Michel Quitté, qui abrite les collections permanentes de l'Écomusée du Perche consacrées à la société paysanne, à l'artisanat et à la vie domestique du XIXe siècle aux années 1960."
+      },
+      {
+        title: "Les collections ethnographiques et les savoir-faire percherons",
+        photos: [
+          "https://lh3.googleusercontent.com/pw/AP1GczMLAl27Nlvx0JFICk84iabNrgztDqO3HGMdqjHbrP-kP6O-8PiN6RFSqexrEKACumzKWe-G4WVuBH0qw8CFQ8M7LubX-NuZY5D1-WcwhPAnZWppDdMPZcVwMM9vQI5ptF4CVkhWZJuunJ73Ir1dtlq_Qw=w1379-h919-s-no-gm?authuser=0",
+          "https://lh3.googleusercontent.com/pw/AP1GczOXkA1UOkkaZhNfiF-Vqq-NREdT4oecU6GTYaqVkvqj1xy11kQLWHOdPKOYz2C7LIuMqHjXBbGsdRWDlDQNZ47ZSbQgt1JSJY4hMVPJ1L1KVPrO6kzGqorfuU0JPqdoa0lGQla1qI9WVkNF0dDxJtbj1w=w1379-h919-s-no-gm?authuser=0"
+        ],
+        text: "Le parcours ethnographique explore les grands marqueurs de l'identité percheronne : l'élevage du célèbre cheval de trait percheron, les métiers de la forêt et du bois (bûcherons, sabotiers, charrons), l'agriculture bocagère, la culture du pommier et la fabrication du cidre, ainsi que la reconstitution d'un intérieur rural traditionnel et d'ateliers d'artisans."
+      },
+      {
+        title: "",
+        photos: [
+          "https://lh3.googleusercontent.com/pw/AP1GczOmtXzFPA0xG-Ixui_K5GEpZhB8gLTlYCMYH6gSzPiTawO0p9YMWpCUTXy-gk_5P0pBYNy9Qy3YpDfPXqRR9CgzwjQzNNA6l-ZDrwyU6rd38Nawm_TedRppwsUc_NyGlL8pcxkQSqIL-X2Yntu-CqUQ5A=w1379-h919-s-no-gm?authuser=0",
+          "https://lh3.googleusercontent.com/pw/AP1GczMDffL8kNWCJKL18eOfZ2_Tau84IYUo-m9iPhd-K7e5cH8BSoINTs1fwIgpuWS3_IMnI2HHt_LXzi_gYjeohF9sbmy-AolPICu5RZMEeXKOmR876Ov_0OXMb0Kr12mvAJ1V7BNFX2M2--fZDoB4QO6_Pg=w1379-h919-s-no-gm?authuser=0"
+        ],
+        text: ""
+      }
+    ]
+  },
+  {
+    id: "saint_cyr_la_rosiere_chapelle_de_clemence",
+    name: "Saint-Cyr-la-Rosière - La Chapelle de Clémence (Vallon du Perche)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Normandie",
+    department: "Orne (61)",
+    subdiv: "Saint-Cyr-la-Rosière",
+    altitude: 125,
+    transport: "a_pied",
+    era_group: "moderne",
+    era_label: "Petit Oratoire Rural Percheron en Pierre Calcaire et Grès Roussard, Clocheton-Mur & Cadre Champêtre",
+    century: "XVIIe siècle",
+    category: "religieux",
+    counts: {},
+    lat: 48.32496,
+    lng: 0.64223,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczOMXcy6diwHyQ2VdpF8VfdPvcVkV0tabyclYPPqwJUpI9IHt8I1wAMYOmgeKVviUG378LAnIR8JXnsKyPG6o86hUgd2k7RvdxwDNnu_yZkVA5_e1jaN3g9ldGAiHpJtQ8vHtiMTsXDF-tYIHQRf6_wGIg=w1379-h919-s-no-gm?authuser=0",
+    gallery: [],
+    description: "À proximité immédiate de l'ancien prieuré de Sainte-Gauburge, nichée au creux des prairies bocagères et des vergers de Saint-Cyr-la-Rosière dans l'Orne, la chapelle de Clémence compose un tableau bucolique emblématique du patrimoine sacré rural du Perche. Les habitants des hameaux voisins édifièrent ce modeste sanctuaire à l'époque moderne en mariant la pierre calcaire blonde et le grès roussard ferrugineux extrait des carrières locales.\n\nSa nef rectangulaire aux proportions intimes s'ouvre par un portail en plein cintre surmonté d'un petit clocheton à arcade et d'une toiture de tuiles anciennes patinées par le temps. Entourée de haies vives, de pommiers et de chemins creux, cette chapelle champêtre perpétue la mémoire des dévotions rurales et des processions qui rythmaient jadis la vie agricole des campagnes percheronnes.",
+    visiter: "Emprunter les chemins champêtres autour du prieuré de Sainte-Gauburge à Saint-Cyr-la-Rosière pour découvrir la chapelle de Clémence dans son écrin de prairies et de pommiers du Perche.",
+    link: ""
+  },
+  {
+    id: "saint_cyr_la_rosiere_dolmen_de_la_pierre_procureuse",
+    name: "Saint-Cyr-la-Rosière - Le Dolmen de la Pierre Procureuse (Mégalithe Néolithique Classé MH)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Normandie",
+    department: "Orne (61)",
+    subdiv: "Saint-Cyr-la-Rosière",
+    altitude: 225,
+    transport: "a_pied",
+    era_group: "prehistoire",
+    era_label: "Sépulture Mégalithique Néolithique en Grès Local Classée Monument Historique (1930) - Forêt du Perche",
+    century: "Néolithique",
+    category: "archeologie",
+    counts: { archeologie: 1 },
+    lat: 48.30011,
+    lng: 0.63611,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczO03lXCnMcZ05WJPITJFCnMa4v4F2fFWu4BTqNxmM-vRwT96xOAdQKqHPNoSuMnrBlmMpS0diJSzVEw6DsDDIbYJivf7qT-uAYuSJaySbje3O9r3zxa41EOCxxuTqCXHkX1WmtKAnxgHhrYIRTswLT-tA=w1379-h919-s-no-gm?authuser=0",
+    gallery: [],
+    description: "Ce monument funéraire, classé au titre des monuments historiques depuis 1930, témoigne des premières sociétés sédentaires ayant marqué le paysage de leurs rites mortuaires collectifs. Bien que partiellement ruiné par le temps et les activités humaines, il conserve une structure imposante qui permet de reconstituer mentalement l'organisation d'une sépulture à couloir.\n\nLa structure se compose d'une imposante table de couverture en grès, dont la masse est estimée à plusieurs tonnes, reposant sur des blocs verticaux appelés orthostates. Le grès utilisé est une roche locale, choisie pour sa résistance et sa disponibilité dans les affleurements environnants. La surface de la pierre, recouverte d'une mousse épaisse et de lichens, présente des irrégularités naturelles qui accentuent son caractère primitif et son intégration organique dans l'environnement forestier actuel.\n\nSur le plan archéologique, ce dolmen était initialement recouvert d'un tumulus, un tertre composé de terre et de pierres sèches qui dissimulait entièrement la chambre funéraire. Ce dispositif visait à protéger les restes des défunts et les offrandes déposées lors des cérémonies de passage. Aujourd'hui dénué de son enveloppe de terre, le monument laisse apparaître sa \"carcasse\" de pierre, offrant une coupe transversale saisissante sur les techniques de levage et d'assemblage maîtrisées par les bâtisseurs du Néolithique.\n\nLe site de la Pierre Procureuse fait également partie de l'imaginaire local, associé à de nombreuses légendes percheronnes qui ont contribué à sa préservation au fil des siècles. Ces récits populaires, souvent liés à des forces surnaturelles ou à des trésors cachés, reflètent la fascination constante exercée par ces architectures monumentales dont l'origine est restée mystérieuse pour les populations rurales jusqu'à l'avènement de l'archéologie moderne.",
+    visiter: "Suivre les sentiers boisés au sud de Saint-Cyr-la-Rosière dans l'Orne pour observer le dolmen néolithique de la Pierre Procureuse, sa dalle de couverture en grès moussu et ses orthostates classés Monument historique.",
+    link: ""
+  },
+   {
     id: "ersa_moulin_mattei_col_de_la_serra",
     name: "Ersa - Le Moulin Mattei & Le Col de la Serra (Cap Corse)",
     country: "France",
