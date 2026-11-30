@@ -7,6 +7,88 @@
 const SPOTS_4 = [
   // ▼ INSÉRER LES NOUVEAUX POI ICI (EN HAUT DE LA LISTE) ▼
 {
+    id: "evron_basilique_notre_dame_de_l_epine",
+    name: "Évron - La Basilique Notre-Dame-de-l'Épine (Ancienne Abbatiale Bénédictine)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Mayenne (53)",
+    subdiv: "Évron",
+    altitude: 113,
+    transport: "a_pied",
+    era_group: "moyen_age",
+    era_label: "Abbatiale Fondée au VIIe Siècle, Nef Romane du XIe Siècle, Grand Chœur Gothique Rayonnant du XIIIe Siècle & Relique du Saint-Lait",
+    century: "XIIIe siècle",
+    category: "religieux",
+    counts: {},
+    lat: 48.15639,
+    lng: -0.40284,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczOxGIiA5X3Fr7t6OONM2bPjje95IHBN9cR4SrM3v8zQ1yL47iicJ7Roq786OA9oWCVKunn6P5xZrobamLIBQUX8dOeRP3127VEpGke2HhOwxhl3bueqA6WVzRFF0r-26Z92-3dhn5CoGIrfnyGBrTfu_Q=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOfnidmBS0Dbf4RQucygvvDRJcdHLPIGK_Y0RzvfPpS_efO9iTgrpsvVsLxFfzIPiBxBrmRUR47AFSDwm2cEplZ14GhYRvH-bhHiiPURThvqEGMhbccuu_9A7HnmaKVXKeWSzwE1cHReHXFfbvuJKp1dQ=w1379-h919-s-no-gm?authuser=0",
+        caption: "Cette vue de la nef révèle la transition brutale et fascinante entre la rigueur de l’art roman et l’élan du gothique rayonnant. L’espace se divise en deux parties distinctes : au premier plan, une nef romane massive aux murs épais et aux arcs en plein cintre, et au fond, un chœur gothique d’une légèreté et d’une hauteur vertigineuses, baigné par la lumière des vitraux.\n\nLa partie romane de la nef se caractérise par ses grandes arcades en plein cintre reposant sur des piliers carrés très sobres. Les murs conservent des traces de peintures murales anciennes, rappelant que les intérieurs médiévaux étaient souvent colorés. La charpente, autrefois apparente, est ici dissimulée par des voûtes plus tardives, mais l'aspect général reste celui d'une église de pèlerinage robuste, conçue pour accueillir les foules venant vénérer la relique du Saint-Lait.\n\nLe passage vers le chœur constitue une rupture architecturale majeure. On quitte la pénombre et la masse du XIème siècle pour entrer dans la verticalité du XIIIème siècle. Les piliers s'affinent, se transformant en faisceaux de colonnettes qui s'élancent sans interruption jusqu'à la voûte. Cette partie gothique, inspirée par les grandes cathédrales d'Île-de-France, utilise de grandes baies vitrées et une rose terminale pour transformer le sanctuaire en un espace de lumière immatérielle, contrastant avec la matérialité de la nef."
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOq7k46h70nSHxczCn1q9TTYhFYXnpw3J9ivTcZswk_XTqZLKr5JpbpYY2yJL4t8oFKY6AFlCqk823swUTIfAYPIx5H4rQg2W6fvjeUvIlMQVWtVNlYI6zhGZAGCIBoixy79l4vcy5Xba4XVJe0g74BOg=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPgS4NcfodvWJx5xwT8OUPYPj2aN8C1Ul-0VSUQilE2fV9l0g0IHcFVtmz_qPj4WZLArrQEQd7tFfp9GS9Hf0q4fz9M2t2dXIhoDvHjeQEjR35jcZnwgCCNWYsSBL9KEnHB9xbM9UxB-uiV6mvjDzxZnA=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOa4sBfL7oE6BwjXq_p-1rAUXVoJW9eZlnnniNPsKazQM4YpARkI2m4QFBJ47ae4fa-S8qk8BKAPbI--0yELoXQhnWNQ9wGWR4TWXfTFjx52qcZkLQfEmRbov0ZIILkalZq-mzifHwqjNvBYOktCGyAkw=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczNcekP0Q0XLt3q8l6zkcJ-epAP-eHK-i21HnnV4CyAbxtPnXkbCVCJfxGqnEF6wT2w7GV4fdFgFbtPAkAeZXdfpszhwg8w3wsh7I7YV-LbQxi2jfxWbcWKdb7HugghymAAh9yK9YQVYnYJUJ-eHFoNbsw=w613-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczO-M6SsOwLdawvXFtJyzqBV8zb2YYI4B6RJUCFzMwqGC6huZxgNaaPkkCOEV_zIhoOanZrXidlOiQV-oQVZP7HyrBJOgVj5Zo5m9Je9KiffmOqr6FlxxQZ7sfAiwFqWPXTy9dJ7_-PHriCA4Svc_mBThA=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPy_YDroWb877cCmUf9RR4jidrAR-Sy87u_nK_V5y0MdAx0Nd-A9SM07Imeuu-KYX9Imd1dEL3mQcvWBuM31Yph-30iqFRK75Q8cX-YuN0BMoTZMhTr1iCE61naYC_PJVL4JA-ETkMQWwD89_blIETy_Q=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "Au cœur de la cité d'Évron dans la Mayenne, l'imposante basilique Notre-Dame-de-l'Épine déploie l'architecture monumentale d'une ancienne abbaye bénédictine qui fut durant des siècles l'un des plus grands sanctuaires de pèlerinage du Maine. Fondée selon la tradition au VIIe siècle autour de reliques insignes rapportées de Terre sainte — dont celle du Saint-Lait de la Vierge Marie et de la Sainte Épine — puis relevée à la fin du Xe siècle par le vicomte Raoul de Beaumont, l'église abbatiale offre un saisissant raccourci de l'évolution architecturale médiévale.\n\nSa nef romane massive du XIe siècle, aux arcades en plein cintre et piliers quadrangulaires conservant des traces de fresques anciennes, débouche brusquement sur un chœur gothique rayonnant du XIIIe siècle d'une élévation vertigineuse inspirée des grandes cathédrales d'Île-de-France. Ce sanctuaire baigné de lumière par ses hautes verrières et son déambulatoire abrite également une remarquable collection de tapisseries d'Aubusson, des stalles sculptées et la statue en argent doré de Notre-Dame de l'Épine.",
+    visiter: "Parcourir la basilique Notre-Dame-de-l'Épine à Évron pour observer le contraste spectaculaire entre sa nef romane du XIe siècle et son chœur gothique rayonnant du XIIIe siècle, ainsi que ses tapisseries d'Aubusson et son mobilier sacré.",
+    link: ""
+  },
+  {
+    id: "evron_chapelle_saint_crepin",
+    name: "Évron - La Chapelle Romane Saint-Crépin & Ses Fresques (Basilique Notre-Dame-de-l'Épine)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Mayenne (53)",
+    subdiv: "Évron",
+    altitude: 113,
+    transport: "a_pied",
+    era_group: "moyen_age",
+    era_label: "Oratoire Roman Primitif du XIe-XIIe Siècle, Abside en Cul-de-Four & Fresque du Christ en Majesté Entouré du Tétramorphe",
+    century: "XIIe siècle",
+    category: "religieux",
+    counts: {},
+    lat: 48.15655,
+    lng: -0.40250,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczMx0-Rk7q_RUAUby8q9N4onax6welbOZN10_BIGW79mUfp-KBc_BkotvfCRipGfKumnzbBkH3hayQuoBFc11FntU00QMepNJ5Kj8CTers-EBKGqohtjgGf-VbLfdWRB2YiRzIF4Dowb5LtRisjgFMH0ZQ=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczNLSyxqbsMdZicqS5eOuP7jljiGAOgyFJU2Erb27U13FpnuI9XSmOQRZzuxBMQOKsAUEnR2sPjTEBVEay2nhkfiUo9vwa4PoR6ZN-rIE3KzpOftQ7E3rUAZvPvQvm7t2C8dKHGPfBXIEiR34BGp-cDvoA=w1379-h919-s-no-gm?authuser=0",
+        caption: "La fresque de la chapelle Saint-Crépin, située au sein de la basilique d'Évron, est l'un des exemples les plus achevés de la peinture murale romane dans l'ouest de la France. Dominant l'espace de l'abside, cette œuvre s'organise selon une composition théocentrique rigoureuse, conçue pour manifester la puissance divine aux fidèles. Le Christ en Majesté, ou Pantocrator, occupe le centre de la conque, trônant dans une mandorle perlée qui symbolise la séparation entre le monde terrestre et le monde céleste. Sa main droite est levée en signe de bénédiction tandis que sa main gauche soutient le Livre, affirmant son rôle de juge et de maître de l'Univers.\n\nAutour de la figure centrale, le Tétramorphe déploie les symboles ailés des quatre évangélistes, créant une dynamique visuelle qui converge vers le Christ. On y distingue l'homme (saint Matthieu), le lion (saint Marc), le bœuf (saint Luc) et l'aigle (saint Jean), chacun portant parfois un phylactère ou un livre. Cette iconographie, directement inspirée des visions de l'Apocalypse, est complétée par des figures d'anges et de saints en prière sur les registres latéraux, intégrant ainsi l'histoire humaine dans le temps de l'éternité divine.\n\nLa technique picturale utilise une palette restreinte mais puissante de pigments naturels, où les terres d'ombre et de Sienne s'allient aux ocres pour souligner les volumes et les drapés. Le style se caractérise par un graphisme ferme, des visages aux yeux dilatés et une expressivité typique de l'art roman, cherchant davantage à transmettre une vérité spirituelle qu'à reproduire une réalité naturaliste. Au sommet de la voûte, un motif végétal rayonnant en forme de palmier ou d'arbre de vie vient couronner la scène, symbolisant la régénération et le paradis retrouvé.\n\nLa conservation de cet ensemble est remarquable, malgré les siècles et l'humidité inhérente aux parties basses de l'édifice. Les restaurations successives ont permis de stabiliser les couches de peinture tout en respectant la patine originelle, offrant ainsi au visiteur une immersion rare dans la spiritualité du Moyen Âge central. Cette fresque transforme la modeste chapelle en une véritable vision du cosmos médiéval, où l'architecture et l'image fusionnent pour créer un espace de méditation absolue."
+      }
+    ],
+    description: "La chapelle Saint-Crépin, joyau caché de la basilique Notre-Dame de l’Épine à Évron, constitue l'un des témoignages les plus précieux de l'art roman en Mayenne. Cet espace, situé en contrebas de l'édifice actuel, frappe par son atmosphère archaïque et la densité de son décor peint. L’architecture se définit par une abside semi-circulaire voûtée en cul-de-four, soutenue par une série d'arcatures aveugles reposant sur de courtes colonnettes. La mise en œuvre de la pierre, aux joints marqués et à la teinte chaude, renforce le caractère intime et sacré de cette petite unité architecturale primitive.\n\nLe programme iconographique est dominé par une peinture murale monumentale occupant la conque de l'abside. Elle représente un Christ en Majesté (Christ Pantocrator) inscrit dans une mandorle, entouré du Tétramorphe (les symboles des quatre évangélistes). Malgré l'usure du temps, la vigueur du trait et la palette de pigments naturels — ocres, rouges et terres — permettent de distinguer la hiérarchie des figures. Ce décor visait à transformer l'architecture en un livre ouvert pour les pèlerins, illustrant la puissance divine trônant sur le monde.\n\nLa structure basse de la chapelle est rythmée par cinq petites niches ou arcades plein cintre, dont l'une s'ouvre sur une étroite fenêtre axiale laissant filtrer une lumière ténue. Les chapiteaux des colonnettes présentent des décors géométriques et végétaux simples, caractéristiques du premier art roman. La voûte d'arêtes qui précède l'abside montre un appareillage de pierre très régulier, témoignant du soin apporté à la construction de cet espace qui servait probablement de lieu de vénération de reliques spécifiques avant les grands agrandissements gothiques de la basilique.\n\nAujourd'hui protégée par une grille en fer forgé ouvragée, la chapelle Saint-Crépin demeure un lieu de recueillement où le temps semble s'être arrêté. Elle offre un contraste saisissant avec la verticalité lumineuse du chœur gothique situé au-dessus, rappelant les racines profondes et l'ancienneté du site d'Évron. La conservation de ces fresques romanes, rares dans la région, fait de cette chapelle un point d'arrêt obligatoire pour l'étude de la peinture médiévale française.",
+    visiter: "Accéder à la chapelle romane Saint-Crépin en contrebas de la basilique Notre-Dame-de-l'Épine à Évron pour contempler son abside en cul-de-four et les remarquables peintures murales romanes du Christ en Majesté entouré du Tétramorphe.",
+    link: ""
+  },
+   {
     id: "la_coudre_eglise_saint_germain",
     name: "La Coudre (Belforêt-en-Perche) - L'Église Saint-Germain (Voûte Lambrissée & Tympan Peint)",
     country: "France",
@@ -85,7 +167,7 @@ const SPOTS_4 = [
     counts: {},
     lat: 48.18620,
     lng: 0.65314,
-    image: "https://lh3.googleusercontent.com/pw/AP1GczM6i3WQzyINWx21u9h7gVGHhdU3o2Dp45RmXi98-7YEogJTmtVK2VizIIgldw7heJ9-XN6x8kywvF2uoKVzgioXDzZRvF03oeMYxLHlT6k1aVOJan7DqCgcSsAh_7WvFoDyoeksHXo_MR2vPCy-ii9Wg=w1379-h919-s-no-gm?authuser=0",
+    image: "https://lh3.googleusercontent.com/pw/AP1GczM6i3WQzyINWx21u9h7gVGHhd4U3o2Dp45RmXi98-7YEogJTmtVK2VizIIgldw7heJ9-XN6x8kywvF2uoKVzgioXDzZRvF03oeMYxLHlT6k1aVOJan7DqCgcSsAh_7WvFoDyoeksHXo_MR2vPCy-ii9Wg=w1379-h919-s-no-gm?authuser=0",
     gallery: [
       {
         url: "https://lh3.googleusercontent.com/pw/AP1GczPK-js-a8vAaRdQAZSMlwq-7NGLXhaCD7pj2x9PBTgH_S5gfJ6irf74BAqHQlXXVCm92d8O7P1ojJP0_K3tRtJJeZd5JHN8kl36GUOl5ql7iMxYaiaSgXGeMLz2QvIxoamwRQ-OX3B2l_9R8KzBiCnd3g=w1379-h919-s-no-gm?authuser=0",
