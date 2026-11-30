@@ -13,7 +13,7 @@ const SPOTS_4 = [
     continent: "Europe",
     flag: "🇫🇷",
     region_admin: "Corse",
-    department: "Haute-Corse",
+    department: "Haute-Corse (2B)",
     subdiv: "Ersa",
     altitude: 176,
     transport: "a_pied",
