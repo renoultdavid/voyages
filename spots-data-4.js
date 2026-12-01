@@ -207,7 +207,7 @@ const SPOTS_4 = [
         caption: ""
       },
       {
-        url: "https://lh3.googleusercontent.com/pw/AP1GczMnGyhgU0ABpXwis3kyVMjw7AteTpz3Tx4B330MMNzz_-UnYc89uAEbF1XUbnAIAnd1ijQzRQu8mU769NNATNYmHd1nIiHb63pb9HBcjdU2m6ZmJDRAUyaGJ5yw_5QKfbH_FhYRAMANkzpHh5HmogZZQ=w1379-h919-s-no-gm?authuser=0",
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMnGyhgU0ABpXwis3kyVMjw7AteTpz3Tx4B330MMNzz_-UnYc89uAEbF1XUbnAIAnd1ijQzRQu8mU769NNATNYmHd1nIiHb63pbq9HBcjdU2m6ZmJDRAUyaGJ5yw_5QKfbH_FhYRAMANkzpHh5HmogZZQ=w1379-h919-s-no-gm?authuser=0",
         caption: ""
       },
       {
