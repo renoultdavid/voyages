@@ -81,7 +81,7 @@ const SPOTS_4 = [
       {
         title: "",
         photos: [
-          "https://lh3.googleusercontent.com/pw/AP1GczNMXfKT2RXOHHdNGGevjb1EPjF17f_OToFzSYwhBnuzGOLF70XiLWGDXokuc_gv26HDs4IRvsLj5e-2Ee_833wanYabvccG1D8W3RuFvLyo6v5-HJDL1Tq29xEekEY5cBokT9qD_fWTiBxVS3M6cgkDw=w1379-h919-s-no-gm?authuser=0",
+          "https://lh3.googleusercontent.com/pw/AP1GczNMXfKT2RXOHHdNGGevjb1EPjF17f_OToFzSYwhBnuzGOLF70XiLWGDXokuc_gv26HDs4IRvsLj5e-2Ee_833wanYabvccG1D8W3RuFvLyo6v5-HJDL1Tq29xEekEY5cBokT9qD_fWTiBxVSy3M6cgkDw=w1379-h919-s-no-gm?authuser=0",
           "https://lh3.googleusercontent.com/pw/AP1GczMQUebTvpFTHFQCX4c6KiqEbFrLwf6IiUdf8ptOAltzQTZrcaUgiBrUqx9ahzJdXvYPRrgiMNJmLS8CrwSJjDoIf_8oy66vTHveJT0ZR1PDzORnZQFrJCgw7FDHDmJaUY4lZcvzG70IUxMnjJ1JVgcygw=w1379-h919-s-no-gm?authuser=0"
         ],
         text: ""
