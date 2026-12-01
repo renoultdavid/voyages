@@ -7,6 +7,313 @@
 const SPOTS_4 = [
   // ▼ INSÉRER LES NOUVEAUX POI ICI (EN HAUT DE LA LISTE) ▼
 {
+    id: "batz_sur_mer_le_grand_blockhaus",
+    name: "Batz-sur-Mer - Le Musée du Grand Blockhaus (Poste de Direction de Tir & Poche de Saint-Nazaire)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Loire-Atlantique (44)",
+    subdiv: "Batz-sur-Mer",
+    altitude: 5,
+    transport: "a_pied",
+    era_group: "contemporain",
+    era_label: "Poste de Commandement de Tir du Mur de l'Atlantique (1942), Camouflage en Villa Balnéaire & Mémoire de la Poche de Saint-Nazaire",
+    century: "XXe siècle",
+    category: "musee",
+    counts: { musee: 1 },
+    lat: 47.27059,
+    lng: -2.46918,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczPodTdMwgem-ps8xoOyKcbmPmyu0u1f4AVVKeHLO_cpu0oQaVx-dpfwh6QaGZVKjKYM_qEDK0jhusl9j6U_WK3VBTV0tBjkBUn0-0GMWjxDDIHqiHV4JPHrsHugnQHBffC0x4Yyo2G7KD3m0NHNBw6CwQ=w1379-h919-s-no-gm?authuser=0",
+    description: "Dressé face à l'océan Atlantique sur la Côte Sauvage de Batz-sur-Mer en Loire-Atlantique, le Grand Blockhaus occupe un ancien poste de direction de tir de la marine allemande (type Regelbau S414) édifié en 1942 par l'Organisation Todt dans le cadre du Mur de l'Atlantique. Cet ouvrage monumental en béton armé constituait le cerveau optique et télémétrique d'une puissante batterie d'artillerie lourde chargée d'interdire tout débarquement allié et de verrouiller les accès maritimes du grand port stratégique et de la base sous-marine de Saint-Nazaire.\n\nTransformé en un musée historique d'une grande rigueur documentaire, ce bunker spectaculaire sur cinq niveaux permet de découvrir de l'intérieur le fonctionnement concret d'une forteresse côtière autonome de la Seconde Guerre mondiale, son ingénieux camouflage architectural en fausse villa balnéaire ainsi que l'histoire dramatique de la Poche de Saint-Nazaire — ultime territoire français libéré seulement le 11 mai 1945, trois jours après la capitulation générale de l'Allemagne.",
+    intro_page: "Dressé face à l'océan Atlantique sur la Côte Sauvage de Batz-sur-Mer en Loire-Atlantique, le Grand Blockhaus occupe un ancien poste de direction de tir de la marine allemande (type Regelbau S414) édifié en 1942 par l'Organisation Todt dans le cadre du Mur de l'Atlantique. Cet ouvrage monumental en béton armé constituait le cerveau optique et télémétrique d'une puissante batterie d'artillerie lourde chargée d'interdire tout débarquement allié et de verrouiller les accès maritimes du grand port stratégique et de la base sous-marine de Saint-Nazaire.\n\nTransformé en un musée historique d'une grande rigueur documentaire, ce bunker spectaculaire sur cinq niveaux permet de découvrir de l'intérieur le fonctionnement concret d'une forteresse côtière autonome de la Seconde Guerre mondiale, son ingénieux camouflage architectural en fausse villa balnéaire ainsi que l'histoire dramatique de la Poche de Saint-Nazaire — ultime territoire français libéré seulement le 11 mai 1945, trois jours après la capitulation générale de l'Allemagne.",
+    visiter: "Visiter le Musée du Grand Blockhaus sur la Côte Sauvage à Batz-sur-Mer pour explorer ses cinq niveaux souterrains et aériens reconstitués, observer son camouflage extérieur et découvrir le parc d'artillerie retraçant l'histoire de la Poche de Saint-Nazaire.",
+    link: "",
+    sections: [
+      {
+        title: "Architecture monolithique en béton armé et camouflage en villa balnéaire",
+        photos: [
+          "https://lh3.googleusercontent.com/pw/AP1GczPodTdMwgem-ps8xoOyKcbmPmyu0u1f4AVVKeHLO_cpu0oQaVx-dpfwh6QaGZVKjKYM_qEDK0jhusl9j6U_WK3VBTV0tBjkBUn0-0GMWjxDDIHqiHV4JPHrsHugnQHBffC0x4Yyo2G7KD3m0NHNBw6CwQ=w1379-h919-s-no-gm?authuser=0",
+          "https://lh3.googleusercontent.com/pw/AP1GczPuuW9473BhrW6Rlj9QZEXemltYp65_qpSH02AOoR1y0-ryJCLTKaSoo4corfs_CPsPSbdrNOHtQVdvkA9npwESOwquZ3QNd1dKIk5lyElQTpGMtmNVR3lxgEU3vZioPq7OE1thORw5Bcbw_ZNOAy3dzA=w1379-h919-s-no-gm?authuser=0"
+        ],
+        text: "De l'extérieur, le monument impressionne par sa masse monolithique de béton armé longue de vingt-cinq mètres et haute de dix-sept mètres, dont la construction exigea la coulée continue de mille huit cents mètres cubes de béton et cent vingt-cinq tonnes d'acier afin de doter les murs extérieurs et les dalles de couverture d'une épaisseur de deux mètres. Trop visible sur la lande côtière face à l'océan, cet immeuble fortifié fut camouflé dès février 1943 en une vaste villa balnéaire bourgeoise : ses façades grises reçurent un enduit orné de fausses fenêtres peintes en trompe-l'œil à volets et meneaux — dont subsistent encore de larges traces authentiques — tandis qu'une double toiture factice en bois dissimulait sa silhouette militaire jusqu'à son démontage par les habitants au lendemain de la Libération."
+      },
+      {
+        title: "Le parc extérieur d'artillerie et les défenses antichars",
+        photos: [
+          "https://lh3.googleusercontent.com/pw/AP1GczOY20Lmlbt4gLaEU4DBpbp-ObnvcwJR8uGd7quScONXKtCtmv6bZRk_6N_sufc8bjboPRTsPdc5Yq4qHoRBdp5Pz2au1QsM3zsHWH-YyrSD8Dlzijt3xvOomxW5OqRzKDXw4vQ73nPhR3axP5F7uuKJEw=w1379-h919-s-no-gm?authuser=0",
+          "https://lh3.googleusercontent.com/pw/AP1GczOBFYz4aTcHKkN6T4_0ez7c9SElKxa4RYl5ar371f3Lwly3BueZtl6fI0tdNDYQozS5piYcWd3ezICrscz2OP67PHQSd66RFAmScYjyHx4RKn5FPxRq7FpeIFlD42-mQR7TSfE6CiQ2VHvZP2MSzfZCMQ=w1379-h919-s-no-gm?authuser=0"
+        ],
+        text: "Les abords immédiats du bunker forment un véritable parc d'artillerie en plein air où sont présentés des tétraèdres antichars en béton autrefois alignés sur les plages, un canon antiaérien allemand de 88 mm Flak de 1943, un blindé obusier américain M8 de 75 mm ayant combattu autour de la poche, ainsi que l'imposant tube de vingt-quatre tonnes d'un canon côtier français de 240 mm Schneider modèle 1893-1896 Colonies similaire à ceux que commandait l'ouvrage."
+      },
+      {
+        title: "Entrée blindée et vie en autarcie de la garnison",
+        photos: [
+          "https://lh3.googleusercontent.com/pw/AP1GczMgo4Pcif78CPGYorbfhuxfMWWiwJlUUz8HzKJC-1foE3wXgu1xtcYoJEvUC9Nothu-G_wXIRlfRs5PfpfJH7WWtDLIUyhY-cTZ5KUVFyJg4YXT1bWwsx_MR4FRXYTIYN7how4jGDgJrxQ849REJwBFFw=w613-h919-s-no-gm?authuser=0",
+          "https://lh3.googleusercontent.com/pw/AP1GczO3ZHcFvHmyyo10umwJUnNmsEXQPoOPahEeOBQUsQPOqSNQ8Vw-LeQLZkFz6tHH0Ggyrr2bOq3DRwVGTTOzWyRBEydbQmSrTMLq8-1U5DaObqRRq8VlaVZ3j-1OT2iIcpCyh5YJPA2r77jtUwoXCa5leA=w1379-h919-s-no-gm?authuser=0"
+        ],
+        text: "Le franchissement de l'entrée fortifiée, défendue par une caponnière intérieure et de lourdes portes blindées étanches aux gaz, introduit dans un volume de près de trois cents mètres carrés exceptionnellement déployé sur cinq niveaux superposés reliés par d'étroits escaliers métalliques. Conçu pour abriter en totale autarcie une garnison permanente d'une vingtaine d'artilleurs de marine grâce à ses groupes électrogènes, son système de filtration d'air, son chauffage central, ses réserves d'eau et son infirmerie, l'intérieur restitue l'atmosphère oppressante du quotidien sous le béton à travers douze scènes grandeur nature peuplées de mannequins en tenue d'époque."
+      },
+      {
+        title: "Des soutes inférieures aux postes d'observation télémétriques",
+        photos: [
+          "https://lh3.googleusercontent.com/pw/AP1GczP1RTnjraKk_xCFPQxQajkiJgj_Hr8cEraaAbr8-2WrJGw_xxZcid8ONC2kkUZi66cbVxUeDaKlmFsmGWnVDec3VVlrWmxXQMVka_OiwFdZ9tZ5lXAVndm5OSFtJ9DuqKgyRV-Vu0KavZ5oyKMin1Dxkw=w1379-h919-s-no-gm?authuser=0",
+          "https://lh3.googleusercontent.com/pw/AP1GczNpV09KMBt4g-7-uKYAYjoeuZUjrYtJudL-Z7qtqEiZ6SbH4MCwlCc1vIG88SSr7IutgNfarW534pcoiCNB8fpbfdARjQDEAF5oRMvolMgM43zfKVNXPOAYfdn7dw6_xZaP4RhTrRLFIAMBLsnhW3G6Zw=w1379-h919-s-no-gm?authuser=0"
+        ],
+        text: "La progression verticale mène successivement de la salle des machines, des soutes à vivres et de l'armurerie du niveau inférieur jusqu'au poste de commandement radio, au chambrage exigu de six marins équipé de couchettes superposées et au bureau-chambre de l'officier commandant le poste, avant d'atteindre les visières d'observation blindées des étages supérieurs. Là, derrière d'étroites fentes panoramiques embrassant l'océan du Croisic jusqu'à l'embouchure de la Loire, les télémètres stéréoscopiques et les tables de calcul permettaient de déterminer avec précision la distance et la trajectoire des navires ennemis, sous la protection ultime de la plateforme sommitale d'artillerie antiaérienne."
+      },
+      {
+        title: "Les collections historiques et la mémoire de la Poche de Saint-Nazaire",
+        photos: [
+          "https://lh3.googleusercontent.com/pw/AP1GczOpQafEvGknp1PWnQyb-ijdDjEZ9vcDWo8runO-sQpqBtUFXYsLwF5xTJxhrXo_bvWTHhfjlGHnOVskymDXWMzEIXclsxtdw6DvEVUiSXy7KgeUQ7Bn1UjpgzORSpjEGR7HazGCdz3wQSJc4E4msQU_Pg=w1379-h919-s-no-gm?authuser=0",
+          "https://lh3.googleusercontent.com/pw/AP1GczMkCHtAG3njWwYHAqsQb_jesNuIXtc5elY8hVffznaTFXkr8rJA1aePNHG8XNWK58WhQvd4R_GOwFNd260xZt-a6d9prZDXaWS6nv6SiUPPDUyxs8tEEL-YdcbZqI8Swr2O1WJPlPtHPeAV-4q5wBRCYQ=w1379-h919-s-no-gm?authuser=0"
+        ],
+        text: "Au fil des niveaux, la scénographie muséale rassemble une collection remarquable d'objets authentiques, d'armes, d'uniformes, d'affiches et de documents d'archives retraçant les neuf mois de siège de la Poche de Saint-Nazaire entre août 1944 et mai 1945, la vie quotidienne des cent trente mille civils pris au piège et l'engagement des combattants des Forces françaises de l'intérieur et des troupes américaines."
+      },
+      {
+        title: "",
+        photos: [
+          "https://lh3.googleusercontent.com/pw/AP1GczPkfpQgnLazVqVoAPaL1beCFxjqLJ1dq3naUto8dfQ0TFid9B-Wf_mhhtbyqIfLIxvfeG7vUf8SlX8ddU1yWxawEdwwXVCw_OXcbJhpWbuLKZZoNpSv56V-TYkC98Z_wjFp5CYynBDTNm38_01Yg52_8w=w1379-h919-s-no-gm?authuser=0",
+          "https://lh3.googleusercontent.com/pw/AP1GczMr4MxVHXxgNWhzbiAUjFpXNFQNxY5LV4uQvbk7eG9Q5pb07-70ZrwsaccGMHSU9GKSJStaxKcrcMrCwY-Flo5UE0-qIh7_9KN3TrScHJVPx-bXBbpBHw7qkcAz9G1jLkEG7bsaTItpPuOFwjCC_3PgmQ=w1379-h919-s-no-gm?authuser=0"
+        ],
+        text: ""
+      },
+      {
+        title: "",
+        photos: [
+          "https://lh3.googleusercontent.com/pw/AP1GczNMXfKT2RXOHHdNGGevjb1EPjF17f_OToFzSYwhBnuzGOLF70XiLWGDXokuc_gv26HDs4IRvsLj5e-2Ee_833wanYabvccG1D8W3RuFvLyo6v5-HJDL1Tq29xEekEY5cBokT9qD_fWTiBxVS3M6cgkDw=w1379-h919-s-no-gm?authuser=0",
+          "https://lh3.googleusercontent.com/pw/AP1GczMQUebTvpFTHFQCX4c6KiqEbFrLwf6IiUdf8ptOAltzQTZrcaUgiBrUqx9ahzJdXvYPRrgiMNJmLS8CrwSJjDoIf_8oy66vTHveJT0ZR1PDzORnZQFrJCgw7FDHDmJaUY4lZcvzG70IUxMnjJ1JVgcygw=w1379-h919-s-no-gm?authuser=0"
+        ],
+        text: ""
+      }
+    ]
+  },
+  {
+    id: "le_croisic_rocher_de_l_ours",
+    name: "Le Croisic - Le Rocher de l'Ours & La Pointe du Croisic (Côte Sauvage)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Loire-Atlantique (44)",
+    subdiv: "Le Croisic",
+    altitude: 5,
+    transport: "a_pied",
+    era_group: "antiquite",
+    era_label: "Formation Granitique Zoomorphe Sculptée par l'Érosion Marine à l'Extrémité Occidentale de la Presqu'île du Croisic",
+    century: "Temps géologiques",
+    category: "nature",
+    counts: { randonnee: 1 },
+    lat: 47.28853,
+    lng: -2.53619,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczNAqArhjbcetQ4KuTBpC9aK5JIZvhmN98Gv4hJyqcGYzbFdE3AzAN22-ngRXvc8MzTGszkEigf0GYUiHjH-W5FHjHotnduBeT-t6MckFyWzf_4AgfgGvs2poVKISAeHz5Zk2Qprpym97jvpyEMVLjBltg=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMyVJH68vJ7U4LrZQSI4NXPa7NLPSX8gURA4htoDQcZt2A1mcFk3Oc5xy_8Jhxn46e3PiexW4zDfjECp5U_jojZBMg9FOyBLTDcvz6dmDdgiPQKHGX2uF_ThZKqoXC8hb5NtWvQojT65ULg3yNGWODCPw=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMo3T7f2h1S4PrIgin5kL_h1E2tvPRoQodlxtcQihKU-7wwzI-omFAIQqOnjtmF-FAH-Mf940HVzqfSdvL5J4CFjK8Lm1q8YUfwXvzLvgGPQbj4k-nV2UIvqEIiLUxKtBb3GJTcYvyrZGt6NbAdwycmUQ=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "À l'extrémité occidentale de la presqu'île du Croisic en Loire-Atlantique, au point de rencontre entre les houles puissantes de l'océan Atlantique et les eaux abritées du Traict, le Rocher de l'Ours dresse sa silhouette massive et pittoresque au milieu des platiers granitiques battus par les vagues. Cet imposant bloc de granit leucogranitique hercynien doit son appellation populaire à son profil naturel évoquant nettement un ours massif assis ou dressé face au large, patiemment sculpté au fil des millénaires par l'action mécanique du ressac, du vent chargé d'embruns et de l'érosion différentielle le long des diaclases de la roche.\n\nAccessible par le sentier côtier qui longe la pointe du Croisic et ses pelouses maritimes rases parsemées de bruyères et d'ajoncs, ce belvédère minéral embrasse un horizon maritime exceptionnel s'étendant des phares du Four et de la Banche jusqu'aux côtes de la presqu'île de Rhuys et de Belle-Île par temps clair, illustrant avec force le caractère sauvage de la pointe guérandaise.",
+    visiter: "Parcourir le sentier littoral à la pointe occidentale du Croisic pour observer la silhouette granitique du Rocher de l'Ours sculptée par les vagues et contempler l'immensité de l'océan Atlantique.",
+    link: ""
+  },
+  {
+    id: "le_croisic_eglise_notre_dame_de_pitie",
+    name: "Le Croisic - L'Église Notre-Dame-de-Pitié (Gothique Flamboyant & Ex-Voto Marins)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Loire-Atlantique (44)",
+    subdiv: "Le Croisic",
+    altitude: 7,
+    transport: "a_pied",
+    era_group: "moyen_age",
+    era_label: "Grande Église Paroissiale Gothique Flamboyante en Granit (XVe-XVIe Siècles), Clocher-Tour de 56 m & Maquettes Ex-Voto",
+    century: "XVIe siècle",
+    category: "religieux",
+    counts: {},
+    lat: 47.29454,
+    lng: -2.51343,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczPHe6-SR3vmmXTmrKBsTCmEM11IcSIxjRJNk3TOiic2laV9WiTTIbsZ4pLIwRU789nvhQ0RHKHx_wPluRbWIOyWs8RBw_IfjPP1pQHPlJqSFDMoYv-Lmj3tNwnocIhLl1wmUZnkqedAgMslnDjzDeKH_A=w613-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczNMo4z-3X_8n_sLNvRwdDammBJLXdE1h52rX2cw9BQ8mZ8QSKt_1yRBmWuqRfZ9caP0zoPyZMVwmQEz6HZRNNoikf9Ud7DSSqFFLxUc_k-66dWvLRInNo5vBN_WkpN6AbZsjuMV4cT9h6aDEhevRXRHZA=w1379-h919-s-no-gm?authuser=0",
+        caption: "Sa nef se distingue par une élévation impressionnante et l'utilisation du granite, qui confère à l'espace une atmosphère de force et de pérennité. Les grandes arcades en arc brisé reposent sur de puissants piliers fasciculés, dont les moulures pénètrent directement dans les arcs sans l'intermédiaire de chapiteaux, une caractéristique typique de l'architecture flamboyante bretonne qui accentue l'élancement vertical du vaisseau.\n\nLe chœur de l'église, baigné par la lumière filtrant à travers de vastes baies, constitue le point focal de la perspective. On y admire une remarquable verrière dont le réseau de pierre en partie haute forme des mouchettes et des soufflets, dessinant des motifs complexes de cœurs et de flammes. Ces vitraux colorés, associés aux voûtes d'ogives dont les nervures se croisent avec élégance au sommet, témoignent de la richesse de la paroisse à la fin du Moyen Âge, alors portée par le dynamisme du commerce maritime et du sel.\n\nFidèle à la tradition des cités portuaires, l'intérieur de Notre-Dame-de-Pitié abrite plusieurs ex-voto marins, sous forme de maquettes de navires suspendues dans les airs. Ces vaisseaux miniatures, souvent gréés avec une grande précision, sont les témoins silencieux de la foi des marins croisicais. Ils étaient offerts à la Vierge ou aux saints patrons pour implorer une protection lors des campagnes de pêche ou pour remercier d'un retour sain et sauf après une fortune de mer. Ces objets renforcent le caractère spirituel unique de l'édifice, véritable refuge pour ceux qui affrontaient l'océan."
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczNvXY-U4UthzMaMu1z6fanVKKqyRyxl0IhPOHkKdLQ7O9WNSt40PTpteMRXQamNRSvq0fjY51FxWPEFf64dgOPhe77aH8xX48CqQZ48pT4rDrvHKbqnyEmS37fF4DoD6PR2c481wRYIx6ihSRRGW6ZL1g=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "À quelques pas des quais du port au cœur de la cité historique du Croisic en Loire-Atlantique, l'imposante église paroissiale Notre-Dame-de-Pitié affirme par la noblesse de son granit et l'ampleur de ses volumes la prospérité maritime de la ville à la fin du Moyen Âge et à la Renaissance. Édifiée à partir de la fin du XVe siècle et achevée au XVIe siècle — puis dotée au début du XVIIIe siècle d'une puissante tour occidentale coiffée d'un lanternon s'élevant à cinquante-six mètres pour servir d'amer aux navires —, cette vaste église-halle à trois nefs classée Monument historique déploie un répertoire gothique flamboyant d'une grande pureté.\n\nSes grands piliers fasciculés sans chapiteaux soutiennent directement des voûtes d'ogives élancées et de larges verrières aux réseaux sinueux, tandis que le maître-autel baroque et les maquettes de navires ex-voto suspendues dans la nef rappellent la ferveur séculaire des marins, armateurs et pêcheurs croisicais.",
+    visiter: "Visiter l'église Notre-Dame-de-Pitié près du port du Croisic pour admirer sa tour-amer en granit, ses piliers fasciculés gothiques flamboyants, ses grandes verrières et les maquettes de navires ex-voto suspendues dans la nef.",
+    link: ""
+  },
+  {
+    id: "le_croisic_port_de_peche_et_plaisance",
+    name: "Le Croisic - Le Port Historique & Les Quais des Armateurs (Traict du Croisic)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Loire-Atlantique (44)",
+    subdiv: "Le Croisic",
+    altitude: 1,
+    transport: "a_pied",
+    era_group: "moderne",
+    era_label: "Grand Port Historique du Sel & de la Pêche (XVIe-XVIIIe Siècles), Quais de Granit, Chambres de Commerce & Îlots des Jonchères",
+    century: "XVIIe siècle",
+    category: "habitation",
+    counts: { habitation: 1 },
+    lat: 47.29547,
+    lng: -2.51228,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczMeUN0rHKl2v0DhBSd6iMbYExnppRmsUwNJCh-phNfdBDwb9H2RqQsmOD0AjzYoMaIPoCIH3b6sf5ZSVEyaQT32Mt3M0Chx1LMaGPjminS9zmgbNTMMzGSxmu9eMMwhk_2aJmWkcOSi4j2KaK9MvWY3Vw=w1379-h919-s-no-gm?authuser=0",
+    gallery: [],
+    description: "Abrité des tempêtes du large au débouché naturel des vastes bassins à marée des Traicts qui alimentent les marais salants de Guérande, le port du Croisic en Loire-Atlantique fut durant plusieurs siècles l'un des principaux ports marchands et morutiers de la façade atlantique française. Dès le Moyen Âge et surtout aux XVIe et XVIIe siècles, le commerce florissant de l'« or blanc » guérandais expédié vers l'Europe du Nord fit la fortune des armateurs et négociants croisicais, qui aménagèrent ces longs quais en pierre de granit bordés de somptueuses demeures à pignons et de hauts hôtels particuliers.\n\nFace aux bassins où se balancent aujourd'hui chalutiers, fileyeurs et voiliers de plaisance se dressent les singuliers îlots artificiels des Jonchères — tels le mont Esprit et le mont Lénigo — édifiés au fil des siècles par l'accumulation des pierres de lest déchargées par les navires étrangers venus charger le sel de Guérande, composant un paysage portuaire d'une authenticité rare.",
+    visiter: "Flâner le long des quais en granit du port du Croisic pour observer l'activité des bateaux de pêche, les façades des anciens hôtels d'armateurs et les îlots artificiels du mont Esprit et du mont Lénigo.",
+    link: ""
+  },
+  {
+    id: "le_croisic_vieille_ville",
+    name: "Le Croisic - La Vieille Ville Historique & Les Demeures des Armateurs",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Loire-Atlantique (44)",
+    subdiv: "Le Croisic",
+    altitude: 3,
+    transport: "a_pied",
+    era_group: "moderne",
+    era_label: "Cité Maritime & Marchande Bretonne (XVe-XVIIIe Siècles), Maisons à Pans de Bois, Hôtels d'Armateurs en Granit & Place Dinan",
+    century: "XVIIe siècle",
+    category: "habitation",
+    counts: { habitation: 1 },
+    lat: 47.29389,
+    lng: -2.51110,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczNW-WuR6FmjwJB7ygTaNB19vE1aSJhTOyYsTjlhkOTJSL7YuhRxnnmAXln-r3PD7O0tQVCd6uNO1XstVMpDsZQ93tSuyCtGod8T4jrNTgac1_0_01wn1aAY4LRfAy-CugXIU_FtlTt_CDkZGVvoMlEpPw=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczNGsjUWHrPVDMsWNuY1QlIwIHR_oTSKj8ZSnwrUmcWkp1h-vcTmAhbbB9kIdWT5vJZ4rygnw8jnBEUP7wocXbiSVUIonCHWFbP0J8rsZAKvcoB20OzUj0AaBiCznKDFpw01-RLogvWHENvO30X2ViAlJw=w613-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOk2wSNU1i64UT7vPWS8V_uMduTM4NylFeh-fZwDB_KYJtWDEUOevOrqT4vXLApno832H3AVVm2OBsAuuvDa8UhVs7u-zBX-VM202bohHY3sNum5jI2BkoAY_73ieoOxhXiqQPWQFRbKg21R6TEJUD2Nw=w613-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMnGyhgU0ABpXwis3kyVMjw7AteTpz3Tx4B330MMNzz_-UnYc89uAEbF1XUbnAIAnd1ijQzRQu8mU769NNATNYmHd1nIiHb63pb9HBcjdU2m6ZmJDRAUyaGJ5yw_5QKfbH_FhYRAMANkzpHh5HmogZZQ=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPAtiVkG1_kS1wWVF3BgEtc7gj31QgqhV8MXK8Ce98vpQUVxPaRrQuNYoLDlI2O-BWORYet35Gz3A3mpAf_ELSUOJRf-fwxuWSmOV2GvqBX5dBXiav1Y6f2dVncg_dkeX-3Joc_GuWQ2Ftas4TrLMTNAg=w613-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOKX5ApxaqKIhcE4Yo43gQezeQ90Xmzm8u_uP8GRwZdnliExq3QDxEaPoplXHB8mJq-MIFfPpXNAikX7ba8Wf4lMYQDI5utWFTs28nOg6O1DaI2-grxNfPekT5sBZVhcYd8nKI-xKFRz7A6IBzLRRyCPA=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "En retrait immédiat des quais du port, le lacis étroit et pittoresque des ruelles de la vieille ville du Croisic en Loire-Atlantique conserve le charme authentique d'une cité maritime bretonne façonnée par le négoce du sel et la pêche hauturière. Entre la place Dinan, la rue Saint-Christophe et les venelles pavées conduisant vers l'église Notre-Dame-de-Pitié se succèdent d'élégantes maisons à pans de bois des XVe et XVIe siècles aux encorbellements moulurés, des demeures de capitaines marchands en granit blond dotées de lucarnes sculptées et de portes en accolade, ainsi que de nobles hôtels particuliers classiques des XVIIe et XVIIIe siècles tels que l'hôtel d'Aiguillon.\n\nLes jardins clos de murs de pierre sèche d'où débordent camélias, mimosas et hortensias adoucissent la sévérité minérale du granit, témoignant de la douceur microclimatique de cette presqu'île baignée par l'océan Atlantique et chargée d'histoire.",
+    visiter: "Parcourir à pied les ruelles pavées du centre ancien du Croisic autour de la place Dinan et de l'église Notre-Dame-de-Pitié pour admirer ses maisons à pans de bois, ses lucarnes sculptées et ses hôtels particuliers en granit.",
+    link: ""
+  },
+  {
+    id: "batz_sur_mer_kervalet_chapelle_saint_marc",
+    name: "Batz-sur-Mer - La Chapelle Saint-Marc & La Croix Médiévale de Kervalet",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Loire-Atlantique (44)",
+    subdiv: "Batz-sur-Mer",
+    altitude: 9,
+    transport: "a_pied",
+    era_group: "moyen_age",
+    era_label: "Croix Monumentale en Granit du XIIIe Siècle & Chapelle Historique des Paludiers de Kervalet (XVe-XVIe Siècles)",
+    century: "XIIIe siècle",
+    category: "religieux",
+    counts: {},
+    lat: 47.27976,
+    lng: -2.46072,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczP1IWgxh28HvLAYVh_-WJqpMz8_gPTDi2bNN-HxXzRXrMETahg2Caxxr-smrQ8GdBiUFs5MfgNRw1Nxn5NotYSk73uRWVy9uoIum90rScL86ewoKXTLhwcODaE525Vawvp0SSoLrllckbKz4VsxPgGQkw=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczO0je1OgSaLSwfgL4pv-qYcg4Pn_2mugPepuF9f7U7pd96DUOj46wjDRqsjQnpy3i5SyutR3cawuLgAgsPDSFirVl5SIg5VNAtlFXK8n61BdwC0SbFVOyvPnCbKBY_kpv0poFoURqjSUV5kjnObZ-VoqQ=w613-h919-s-no-gm?authuser=0",
+        caption: "Cette croix en granite, d'une grande sobriété, est un témoignage précieux de la statuaire religieuse médiévale en Bretagne. Elle se dresse sur un socle massif, présentant une silhouette robuste qui a bravé les siècles et les embruns, affirmant la foi des habitants de la presqu'île guérandaise à l'époque du Moyen Âge central.\n\nLa sculpture se caractérise par un traitement archaïque et naïf du Christ en croix, typique de la production locale de cette période. Le corps du Christ est sculpté en léger relief directement dans la masse du granite, les bras étendus à l'horizontale suivant la ligne du croisillon. La tête est droite, et les jambes sont représentées parallèlement, sans le déhanchement qui apparaîtra plus tard dans l'art gothique plus évolué. Cette représentation, dite du \"Christ triomphant\", met davantage l'accent sur la divinité du personnage que sur ses souffrances physiques.\n\nL'implantation de cette croix au cœur du village de Kervalet souligne son rôle de repère spirituel et social. Au XIIIe siècle, ces monuments servaient souvent à délimiter des espaces protégés, à marquer des carrefours ou à servir de station lors des processions religieuses. Le granite, matériau ingrat et dur à tailler, explique la simplification des formes et l'aspect massif de l'œuvre, qui s'intègre parfaitement aux murs de pierres sèches et aux maisons de saulniers environnantes.\n\nMalgré l'érosion naturelle qui a émoussé les détails de la sculpture, la croix de Kervalet conserve une force évocatrice intacte. Elle fait partie de ce patrimoine vernaculaire qui jalonne les chemins de la côte sauvage, rappelant que chaque village de la presqu'île possédait ses propres symboles de protection. Elle demeure aujourd'hui l'un des plus anciens vestiges de l'art religieux de la commune, épargnée par les remaniements architecturaux des siècles suivants."
+      }
+    ],
+    description: "Au cœur du village paludier historique de Kervalet, blotti en bordure immédiate des marais salants sur la commune de Batz-sur-Mer en Loire-Atlantique, la chapelle Saint-Marc et sa célèbre croix médiévale en granit composent un ensemble patrimonial d'une authenticité émouvante. La chapelle actuelle, reconstruite à la fin du XVe siècle ou au début du XVIe siècle et restaurée au XVIIe siècle pour desservir les communautés de saulniers de Kervalet et de Trégaté, présente une nef unique en granit sobrement épaulée de contreforts et surmontée d'un petit clocheton-mur.\n\nDevant l'édifice se dresse la remarquable croix monumentale en granit taillé du XIIIe siècle classée Monument historique, figurant en faible relief un Christ triomphant aux bras horizontaux d'une facture romane et archaïque saisissante, qui servait jadis de repère spirituel et de station de procession au milieu des maisons de pierre sèche et des salines.",
+    visiter: "Découvrir au centre du village de Kervalet à Batz-sur-Mer la chapelle Saint-Marc des paludiers ainsi que la croix médiévale en granit du XIIIe siècle dressée sur sa petite place.",
+    link: ""
+  },
+  {
+    id: "batz_sur_mer_hameau_paludier_de_kervalet",
+    name: "Batz-sur-Mer - Le Village Paludier Historique de Kervalet (Marais Salants de Guérande)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Loire-Atlantique (44)",
+    subdiv: "Batz-sur-Mer",
+    altitude: 9,
+    transport: "a_pied",
+    era_group: "moderne",
+    era_label: "Village de Saulniers Bretons du Bassin Salicôle de Guérande (XVIe-XVIIIe Siècles), Maisons en Granit & Venelles en Pierre Sèche",
+    century: "XVIIe siècle",
+    category: "habitation",
+    counts: { habitation: 1 },
+    lat: 47.27963,
+    lng: -2.46086,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczPzqaJxohZrLG-tknXHYM36kXOL7qw4C4P2MPChzpphZhOL5vRO34JvFxIMZDG-99u1qzvYKluReO5aJvwkwHZ0vXLwRQi4rFZcpt8ujx3PiPvDyI1Tw9d0KyEmZ3xmO3xl5i9c8MavXUrZF-MD1Hvfgw=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOt8fSxK7kLWbPshdsbdt1tzYAhi_3lOUupwTWuV9kbb3tEMkl890YqL8pHLFmmX1Gv0LgKrfDhp-gL_lonDmNEZGrAFnat1AQFVWwzR7nJNLDd9J29pUb8CNxLmuWjLWl_IsgbymGg468f-M3annIaYQ=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczN5chTSAAXVCYcRNagjLkgRUWrSKLcNdwMQDapnvxduQE2-PAVH0Rj3D4kuNo2KMmdXOY3w8rozdGeIDu60R1HTnsCQZ8uaiXkOdjW8EDO3Kj39aQyNxH9gPu69cxIwudR7x6iwNkcd_kICjL1ixTtIxw=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPc31Iu30GbnKi71v3AH9bszjVLywqAy0LnzcicE-bQomVs2r9ExnuvW259o7rdKbz4qyFUriajGFYQsVggmVoM4i90p5OFsU_prSQ8ux3kn8SmFgnv-eg4QTmLbjLufbBcfY4WeqLdNF3woq6mdUX46Q=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "À la lisière septentrionale des terres hautes de Batz-sur-Mer en Loire-Atlantique, juste au contact des premiers bassins des marais salants de Guérande, le village de Kervalet offre l'ensemble le plus homogène et préservé d'architecture rurale paludière de toute la presqu'île. Ses ruelles sinueuses bordées de murets en pierre sèche desservent d'authentiques maisons de saulniers bâties aux XVIe, XVIIe et XVIIIe siècles en moellons et pierre de taille de granit local, caractérisées par leurs façades basses enduites à la chaux blanche, leurs linteaux de fenêtres chanfreinés, leurs escaliers extérieurs en pierre donnant accès aux greniers à grain et leurs puits communautaires.\n\nCet habitat groupé traditionnel, tourné vers le labeur ancestral du sel marin et entouré de figuiers, de mimosas et de roses trémières, conserve intacte l'atmosphère paisible et identitaire des villages bretons du pays blanc.",
+    visiter: "Parcourir à pied les ruelles étroites et fleuries du village de Kervalet à Batz-sur-Mer pour admirer les maisons traditionnelles des paludiers en granit, les puits anciens et l'ouverture directe sur les marais salants.",
+    link: ""
+  },
+  {
+    id: "guerande_marais_salants_et_salines",
+    name: "Guérande & Batz-sur-Mer - Les Marais Salants de Guérande (Pays Blanc)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Loire-Atlantique (44)",
+    subdiv: "Guérande",
+    altitude: 1,
+    transport: "a_pied",
+    era_group: "moyen_age",
+    era_label: "Paysage Culturel Salicôle Millénaire (Depuis le IXe Siècle), Bassins d'Évaporation, Œillets & Récolte Artisanale du Sel Marin",
+    century: "IXe siècle",
+    category: "nature",
+    counts: {},
+    lat: 47.29555,
+    lng: -2.45491,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczNwkbNQy5nM8hYKbVwTtdhgJlYw4xs6eB96ezyQ_c5FbVhNUCTxYLn0N2VSV3kPpn5aQ3s9FNIFcGt-BtzjIuG-RVFVc-8qHFU9CH836mx0b7osgV3WOr8CkuphlijDIB-bUVnR3VHULv7W95x0jfW9LA=w1379-h919-s-no-gm?authuser=0",
+    gallery: [],
+    description: "Entre les coteaux fortifiés de Guérande, les villages paludiers de Kervalet, Saillé et Trégaté et les ports du Croisic et de La Turballe en Loire-Atlantique, les marais salants de Guérande déploient sur près de deux mille hectares une mosaïque géométrique fascinante de bassins d'argile façonnée de main d'homme depuis plus d'un millénaire. Attestée dès le IXe siècle dans le cartulaire de l'abbaye de Redon, cette ingénieuse architecture hydraulique utilise uniquement le jeu naturel des marées, le soleil et le vent pour acheminer l'eau de mer des Traicts à travers un labyrinthe de vasières, de cobiers, de fares et d'adernes jusqu'aux œillets de récolte.\n\nSur ces carreaux d'argile imperméable, les paludiers perpétuent les gestes ancestraux à l'aide du las en bois pour cueillir le gros sel gris au fond des bassins et de la lousse pour écumer délicatement à la surface la précieuse fleur de sel blanche, composant un écosystème remarquable classé site protégé et refuge majeur pour l'avifaune littorale.",
+    visiter: "Sillonner les routes et sentiers traversant les marais salants entre Kervalet, Saillé et Guérande pour observer l'architecture géométrique des salines, les mulons de sel blanc et le travail traditionnel des paludiers.",
+    link: ""
+  },
+   {
     id: "batz_sur_mer_grotte_des_korrigans",
     name: "Batz-sur-Mer - La Grotte des Korrigans & Les Falaises Granitiques de la Côte Sauvage",
     country: "France",
