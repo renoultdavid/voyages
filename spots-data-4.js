@@ -7,6 +7,30 @@
 const SPOTS_4 = [
   // ▼ INSÉRER LES NOUVEAUX POI ICI (EN HAUT DE LA LISTE) ▼
 {
+    id: "le_croisic_baie_du_scall",
+    name: "Le Croisic - La Baie du Scall & La Côte Sauvage (Presqu'île Guérandaise)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Loire-Atlantique (44)",
+    subdiv: "Le Croisic",
+    altitude: 2,
+    transport: "a_pied",
+    era_group: "antiquite",
+    era_label: "Crique Sableuse et Rocheuse Abritée sur la Côte Sauvage du Croisic, Granit Sculpté & Eaux Limpides de l'Atlantique",
+    century: "Temps géologiques",
+    category: "plage",
+    counts: { plage: 1 },
+    lat: 47.26366,
+    lng: -2.44992,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczMZq8ejc-IwvsaaulqwwWnKy1aGVEv13J4G0p-dzEPuvaisbcz1DOd2yqv8tIa0w9D1gZ6xpHIoavp4HSkKfp21WtKVyBmb_KFAnrW35ds8_h4zPHBhgaMHO6aIb47ue5fVdYznoOcEpM7Zqbs_CMwn7A=w1379-h919-s-no-gm?authuser=0",
+    gallery: [],
+    description: "Sur le littoral méridional de la presqu'île du Croisic en Loire-Atlantique, le long de la célèbre Côte Sauvage reliant la pointe du Croisic à Batz-sur-Mer, la baie du Scall ouvre une échancrure lumineuse et abritée au milieu des platiers granitiques battus par l'océan Atlantique. Cette crique naturelle dessinée par l'érosion marine dans le socle de granit hercynien associe une grève de sable fin blond à de vastes massifs rocheux découpés, creusés de vasques à marée basse et tapissés d'algues brunes et de berniques.\n\nUn sentier côtier aménagé le long des falaises basses et des pelouses maritimes balayées par les embruns permet de contourner l'anse en embrassant du regard l'horizon océanique, les rochers sculptés par les vagues et les villas balnéaires historiques de la fin du XIXe siècle qui ponctuent le rivage de la presqu'île guérandaise. À marée haute comme à marée basse, les reflets turquoise et émeraude des eaux limpides contrastent avec les teintes ocres et gris-rosé du granit littoral, offrant l'un des paysages marins les plus caractéristiques de la côte d'Amour.",
+    visiter: "Suivre le sentier des douaniers le long de la Côte Sauvage au Croisic pour découvrir l'anse sableuse et les rochers granitiques de la baie du Scall face à l'océan Atlantique.",
+    link: ""
+  },
+   {
     id: "jublains_fort_romain",
     name: "Jublains - La Forteresse Romaine de Noviodunum (Complexe Défensif & Entrepôt Impérial)",
     country: "France",
