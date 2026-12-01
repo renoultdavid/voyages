@@ -7,6 +7,153 @@
 const SPOTS_4 = [
   // ▼ INSÉRER LES NOUVEAUX POI ICI (EN HAUT DE LA LISTE) ▼
 {
+    id: "batz_sur_mer_grotte_des_korrigans",
+    name: "Batz-sur-Mer - La Grotte des Korrigans & Les Falaises Granitiques de la Côte Sauvage",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Loire-Atlantique (44)",
+    subdiv: "Batz-sur-Mer",
+    altitude: 1,
+    transport: "a_pied",
+    era_group: "antiquite",
+    era_label: "Cavité Marine Naturelle Creusée par l'Érosion dans le Granit de la Côte Sauvage, Légendes Celtiques & Estran Rocheux",
+    century: "Temps géologiques",
+    category: "nature",
+    counts: {},
+    lat: 47.26219,
+    lng: -2.44813,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczO-tOYjZ0bFbdH_dxjtyuCHNKbo2A56DipwJXBqiwFeG3dnJRZbtSYLQ_p6W9UCcALfbWiKKmxtgOurvZE_eIb1thyb5EdTO-RcUoTy5muePAxjlkuD-HTaITENQbnQLDunk7LCQUJmx0A51tGR9urGKg=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOaNW-dvKfhbK_UpQC8LUue-dzj8KQ7KYLknGT_rsLIFA-JpizgN9uLokb6RzLFNtSAVixIpSPNVCCSWkDfvdbyZxofZM3hDKiYybxvrCzN9bDJyVGoMp6MfkWBsIm3oqDgYDUwzag-ezTXTkqeBft87A=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "Sur le rivage déchiqueté de la Côte Sauvage à Batz-sur-Mer, à la limite occidentale de la commune tout près de la baie du Scall en Loire-Atlantique, la grotte des Korrigans ouvre sa profonde entaille rocheuse au pied des escarpements granitiques battus par les marées de l'océan Atlantique. Façonnée au fil des millénaires par l'action conjuguée des vagues et des failles naturelles du socle cristallin armoricain, cette cavité marine haute et étroite se découvre pleinement à marée basse lorsque l'estran rocheux tapissé de varech et de coquillages se retire.\n\nDans l'imaginaire populaire de la presqu'île guérandaise, cet antre sombre et résonnant du ressac passait pour la demeure des korrigans — ces petits êtres facétieux et redoutés du folklore breton —, donnant naissance au récit traditionnel de la « Pierre qui vire » ou des trésors cachés sous le promontoire, tandis que le sentier côtier surplombant le gouffre offre un point d'observation saisissant sur le déferlement des houles atlantiques.",
+    visiter: "Descendre à marée basse sur l'estran rocheux de la Côte Sauvage à Batz-sur-Mer pour observer l'ouverture granitique de la grotte des Korrigans et suivre le sentier littoral surplombant les falaises.",
+    link: ""
+  },
+  {
+    id: "batz_sur_mer_baie_de_la_vierge",
+    name: "Batz-sur-Mer - La Baie de la Vierge & Les Promontoires Granitiques de la Côte Sauvage",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Loire-Atlantique (44)",
+    subdiv: "Batz-sur-Mer",
+    altitude: 10,
+    transport: "a_pied",
+    era_group: "antiquite",
+    era_label: "Anse Rocheuse Pittoresque de la Côte Sauvage de Batz-sur-Mer, Aiguilles de Granit Sculptées & Sentier des Douaniers",
+    century: "Temps géologiques",
+    category: "nature",
+    counts: { randonnee: 1 },
+    lat: 47.26047,
+    lng: -2.44098,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczOXn2KvLxt31_s5ZQjfBHGmmQ5a-i9Yj-juNx3dxLX0Bje1AmAvffgWb5clfh_8qagf7nstK-uHTWeZ8ljdJVE8uFIeTS-DDWNO6l-elzooJrKZwsVextFhD3QS2p-OIrbhMCaHH6tGHmegbRE9JnendA=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczN3uPHaZA98P7VUiVQ5yTuCAC3uPlJ-IvPXnE81ia3uO-FjG1Fc-07v_VjL1EFACQ1PIgIhki0eRgasZpusaOPEQMjN3zXQ7JW8NMzwEo1a7SgziioK4Mg7zLrLx_Zkp7fHNxWwcO3q7IXJRUfC3dVwlQ=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczN8hVk299MlkelM_e4EfaXrYYjIa02AI6Q_Ej4Xf1xKviNUGVQm9EjgytyZSCieljDi1lwkEchZtewPR2eZ2-bWIkH8QkkAVQHm6UtiJ1f8DS557-RkPGjNnIUTwDvYqy1_XrLVrjZq7Gm9gu-M52oVhQ=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPbd-8OcTHJf7u6ekhp41PnEzyUfJQoSVBrGPM9kj7tlkQBNMR0tFgC2p8DMH6l_cXCce9xjnZgOZ2UYg3tzrRv6q-XDLlWCdPIZotVYASou23MRxoqb5px05Df0ndH1_9yozuSEPATyOSs9dcrwTKEBA=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "Au cœur de la Côte Sauvage de Batz-sur-Mer en Loire-Atlantique, entre la pointe de la Pierre Plate et la plage Valentin, la baie de la Vierge déploie l'un des paysages côtiers les plus spectaculaires de la presqu'île guérandaise. Dans cette anse ouverte aux vents du large, l'érosion différentielle du granit a découpé un chaos pittoresque de promontoires, d'écueils isolés et de blocs rocheux aux formes tourmentées où les vagues de l'Atlantique viennent se briser en gerbes d'écume blanche.\n\nEn retrait de la grève de sable blond et de galets s'étendent des pelouses aérohalines rases constellées d'arméries maritimes et de criste marine, dominées par les élégantes villas balnéaires édifiées entre la fin du XIXe siècle et la Belle Époque. Le cheminement le long des falaises permet d'admirer les variations incessantes de la lumière sur l'océan, les eaux limpides aux reflets émeraude dans les criques abritées et la silhouette des rochers sculptés qui donnent à ce secteur son caractère sauvage et préservé.",
+    visiter: "Parcourir le sentier côtier autour de la baie de la Vierge à Batz-sur-Mer pour contempler les formations granitiques sculptées par l'océan, les criques sableuses et le panorama sur la Côte Sauvage.",
+    link: ""
+  },
+  {
+    id: "batz_sur_mer_chapelle_notre_dame_du_murier",
+    name: "Batz-sur-Mer - Les Ruines de la Chapelle Notre-Dame-du-Mûrier (Gothique Flamboyant)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Loire-Atlantique (44)",
+    subdiv: "Batz-sur-Mer",
+    altitude: 19,
+    transport: "a_pied",
+    era_group: "moyen_age",
+    era_label: "Sanctuaire Votif Gothique Flamboyant en Granit (XVe-XVIe Siècles), Nef à Ciel Ouvert & Culte Marial des Marins et Paludiers",
+    century: "XVe siècle",
+    category: "religieux",
+    counts: {},
+    lat: 47.27684,
+    lng: -2.48059,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczNXUlSAXaKIQ_cGQiPl2A2DzafE2-uklhOx4jMdOHcqfAR4oPvamm0t6TRI_zmV4rpa5i-C29RmGkkUX5s_RUiIGrAVdlfIwh0o8FD34xf_tfbU-Wfg4r6jSXTP1uZz6WHFX9_ci1IFd0kSLoDOhvjnBg=w1379-h919-s-no-gm?authuser=0",
+    gallery: [],
+    description: "À quelques pas au sud-ouest de l'église Saint-Guénolé au cœur du bourg historique de Batz-sur-Mer en Loire-Atlantique, les ruines majestueuses à ciel ouvert de la chapelle Notre-Dame-du-Mûrier dressent leurs hauts murs de granit blond et gris face au ciel océanique. Ce sanctuaire votif fut édifié à la fin du XVe siècle et au début du XVIe siècle, à l'apogée de la prospérité de la presqu'île guérandaise portée par le commerce du sel et le négoce maritime, en accomplissement d'un vœu formulé par le seigneur Jean de Rieux après avoir échappé à un naufrage.\n\nDépouillée de sa toiture et de ses voûtes à la suite d'un terrible ouragan survenu en 1819 puis laissée ouverte aux éléments, cette vaste chapelle gothique flamboyante classée Monument historique conserve l'intégralité de ses élévations extérieures et intérieures : de puissants contreforts couronnés de pinacles, de larges fenêtres au réseau flamboyant finement ciselé et un chevet plat percé d'une immense baie d'axe, composant un décor romantique et solennel au cœur de la cité paludière.",
+    visiter: "Contempler juste à côté de l'église Saint-Guénolé au centre de Batz-sur-Mer les hautes murailles à ciel ouvert et les réseaux gothiques flamboyants de la chapelle Notre-Dame-du-Mûrier.",
+    link: ""
+  },
+  {
+    id: "batz_sur_mer_eglise_saint_guenole",
+    name: "Batz-sur-Mer - L'Église Saint-Guénolé & Son Clocher-Phare (Bourg Historique)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Loire-Atlantique (44)",
+    subdiv: "Batz-sur-Mer",
+    altitude: 20,
+    transport: "a_pied",
+    era_group: "moyen_age",
+    era_label: "Grande Église Gothique Flamboyante en Granit (XVe-XVIe Siècles), Tour-Amer de 57 m, Ex-Voto Marin & Maître-Autel Baroque",
+    century: "XVIe siècle",
+    category: "religieux",
+    counts: {},
+    lat: 47.27733,
+    lng: -2.48007,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczM8-Oc7yQK-asPoBJiSR1ep_nCIrjDzwDJVddJTb5XE1XzZOcgrCCTm8WQxSVMMCkzWB34Me-HLPMeaTowtMsxR0QJ-OIS6bHlmOYFdGedQruQN2R5XivPvwKtmdirC5-dd8eqVudC6D2AUX675eBkzHQ=w613-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOLYCuh-yapqUiSPC8bYWBZry6FeKPx8REdkauE5UhgyGdM5kyqfquFkP_T2pBfht4iCOEswMHy-vl5L_GAoKDo-PTtmbQkpdZcvoZo6lw1RywusacKavDWDr0jKlqv1C2xfVizDWASlomQ4brGGbvt5Q=w1379-h919-s-no-gm?authuser=0",
+        caption: "La nef de l'église Saint-Guénolé de Batz-sur-Mer constitue un exemple majestueux de l'architecture gothique flamboyante en Bretagne. Édifiée principalement au XVe et XVIe siècles, elle se caractérise par ses volumes amples et sa structure de pierre sombre, typique du granite local. Les grandes arcades en arc brisé reposent sur de puissants piliers cylindriques massifs, dépourvus de chapiteaux sculptés, ce qui confère à l'édifice une sobriété et une force monumentale propre aux grandes églises littorales de la région.\n\nLa charpente de la nef est un élément remarquable, adoptant la forme d'une carène de navire renversée. Cette structure en bois, souvent peinte ou lambrissée, rappelle le lien indéfectible entre la communauté paroissiale et le monde maritime. La perspective vers le chœur est rythmée par la répétition des travées et l'élévation des voûtes d'ogives dans les bas-côtés, créant un jeu d'ombre et de lumière qui met en valeur la profondeur du vaisseau central.\n\nUn détail iconographique singulier attire l'œil dans cette nef : la présence d'un ex-voto marin suspendu à la voûte. Il s'agit d'une maquette de navire à voiles, témoignage de la dévotion des marins et de leurs familles à Saint Guénolé. Ces objets étaient offerts pour solliciter une protection divine avant un départ en mer ou en remerciement d'avoir survécu à une tempête ou un naufrage. Ce navire, flottant au milieu de l'espace sacré, souligne l'identité de Batz-sur-Mer comme bourgade de marins et de saulniers."
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMl_IkncCkyeQrWOZjVPQumPN0wEIeLpYhDnVVMQc9vKfg3VCZK_wZa6QW1CIDPVJaO2hZJthvymAQK35j82Iw159KjwfU_kTN15-hInt3_wXOvTgWPmcS6ovUSH8603J9IRkjFO0DjP5kNqMyve_Pm0Q=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMqdRmDN8wEveKSPzkCgJ_SQmJ2l7m1wU3tXYWzEjCMykErdMhBtsoJrlRicSU6hjgBT6aRdCDtYZ5TwG5b1tNh3EYkTGLHeqF61fMTALYTqUGCaKcspIo5LxEYLoCa7XBcT7potoAST_yDcxYuyoqd_A=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczO06K3zcTDjylc3tTPIwxj1_epaNa5XlhOgYrOhQp40a4LlUbCVVaVgyqDhOkn2dYaHM2tPRETvj_U-2l9jAypUzO9b9OR-Ak3pzMA90uoGRpWrY8Ri-Umb7MORtkfpJGUcfkj37ALa1eblFXYLqGKQlw=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczNME8nMLLfiA7t7qE3kq20HBm5hI75AKqCzHT7lV1X0Y-L9ya_ymmDNSUYNUjdi-W8-C5e2VSEJfWTQ87iBc8c8HgIQhVD2EbIdZGApY_n2qolBLP4rQ5XlxZoheeYigzRiP5I9JWlbTGm1QySunuertw=w1379-h919-s-no-gm?authuser=0",
+        caption: "Au fond de la perspective, le maître-autel baroque richement sculpté et doré contraste avec la nudité des piliers de granite de la nef. Ce dialogue entre la rudesse de la pierre médiévale et l'exubérance du décor classique illustre les phases successives d'embellissement de l'église. La nef reste le cœur battant de ce monument, dont la tour imposante servait autrefois de phare et de repère pour les navires croisant au large des marais salants."
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMEvV3JZOGx4rnZq3-Qd2EqH2WyEJkf0DkIRtrdjooUgvzuMC-CVTqhP5_NPHKXhifxQdjViKGMb7ps4qMpuykUoWew7xoJIsbwp9YvNX-q-yVMDrfR16GI_FbRw-5vhQhR3_qcOngH6ZTgo6hsroyk9Q=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczNIRzpUADCBDKY4-Fd2Zrj_myD-prqngJ62UunF-r-H2xV5b6dcqB5WBJK2UVorxk9e9USh_R1h9R5aSKPJ3u_NVith6buac4Vjoics1hBO4G_d0jZWjMfdDwYTs5_3P8MFlETqHgpg3sQr9tvHNZouAw=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczNjXdTevmZQJMYosv-JszG7lcyhVPoSGg0c03pHjrcogJvRgEOw5vS5W0ZgPhFaWslKBME5QtCih3K7XRmJv1Djr6tqW1o6sckP-Ov4Z_CqVeNs1Vz3yLWNGOUYcHhmWrkuVGsbNpaTguTWulJUXBPX8w=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "Dominant l'ensemble des marais salants de Guérande et l'horizon atlantique depuis le centre du bourg de Batz-sur-Mer en Loire-Atlantique, l'église paroissiale Saint-Guénolé affirme la puissance maritime et salinière de cette ancienne île bretonne. Les maîtres maçons érigèrent ce vaste vaisseau en granit local aux XVe et XVIe siècles, avant d'élever au XVIIe siècle sa puissante tour occidentale coiffée d'un lanternon culmine à cinquante-sept mètres de hauteur, qui servit durant des siècles d'amer indispensable et de phare aux navigateurs croisant au large des récifs de la Côte Sauvage.\n\nÀ l'intérieur, la nef ample et sobre scandée par de massifs piliers cylindriques sans chapiteaux s'élève sous une remarquable charpente en carène de navire renversée à laquelle est suspendu un ex-voto marin, conduisant le regard vers un somptueux maître-autel baroque doré et des retables sculptés qui témoignent de la dévotion des marins et des paludiers envers saint Guénolé.",
+    visiter: "Visiter l'église Saint-Guénolé au cœur de Batz-sur-Mer pour observer sa tour-amer monumentale de 57 mètres, sa nef en granit à piliers cylindriques, sa charpente en carène de navire, son ex-voto marin et son maître-autel baroque.",
+    link: ""
+  },
+   {
     id: "le_croisic_baie_du_scall",
     name: "Le Croisic - La Baie du Scall & La Côte Sauvage (Presqu'île Guérandaise)",
     country: "France",
