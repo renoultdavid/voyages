@@ -7,6 +7,231 @@
 const SPOTS_4 = [
   // ▼ INSÉRER LES NOUVEAUX POI ICI (EN HAUT DE LA LISTE) ▼
 {
+    id: "jublains_fort_romain",
+    name: "Jublains - La Forteresse Romaine de Noviodunum (Complexe Défensif & Entrepôt Impérial)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Mayenne (53)",
+    subdiv: "Jublains",
+    altitude: 149,
+    transport: "a_pied",
+    era_group: "antiquite",
+    era_label: "Forteresse Gallo-Romaine de la Cité des Diablintes (IIe-IIIe Siècles), Bâtiment Central Fortifié, Enceinte & Grands et Petits Thermes",
+    century: "IIIe siècle",
+    category: "archeologie",
+    counts: { archeologie: 1 },
+    lat: 48.25400,
+    lng: -0.49832,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczMSfX44UC4x1ncUJ4ymas-jFm1JrqIs-vBjLpkolSR18oP3Fci4II1VoED11RKhL__ZgYV4X0lVpSHeyAywUw3z3S3F2H2aCy6JYn0nf_IV0lTLcXC_5rur2kYoD3L0AtuKwpT9DDIby0JQt4p146ABMg=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPBook7fwRl-myJ3dtugXu-HLFo52tl6It1pLfIINPYbp7U58p4TlVevwHSSl_MhJGAvZ6eff3EnoAUpNNGdguG7Ft8GVanvejbrxmiPWEc9UeLmEZIMWcO1geGuQ6x0hIhiBXZaqyFNP4HEBIhbQgs7Q=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczP-J6_ljQbg1Tko6APr0zvCyB3AWM6sUmL64VW-IpKShfBTo967OYEoB374w3D3W2a51U1HkNCWlEfaJbfl9UMiWIV4vYILspp97kPS0WY9hhzu9ztjOaugOq7HfnInGVw0DsJKHpnjUBgQyPsqK0wdEw=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczN49NSeforgHhh8dnakjP_RctrTHp23S8eEKTjqOyU0C2vJe1qR7LV91p8FYDXsmKhigDPn7Gg_tCL8YKBJRxkjzZ3H4M2nGXc12Wyd5Dq2Ar5kqwFu3_WWMwm3qTFB-BKb2vcdPHFPpya-uJjE_af8CQ=w1379-h919-s-no-gm?authuser=0",
+        caption: "Au sud-ouest se déploient les « grands thermes », un complexe complet de six salles destiné aux dignitaires ou aux officiers de ce centre de collecte et de stockage impérial, qui reproduit le parcours balnéaire classique associant vestiaire (apodyterium), salle froide (frigidarium) dotée d'un bassin dallé, salle tiède (tepidarium) et salle chaude (caldarium). Au nord-est s'élèvent les « petits thermes », sans doute réservés au personnel subalterne ou à la garnison, dont le plan resserré réunit deux pièces seulement : une chaufferie faisant office de vestiaire et une étuve chauffée par le sol."
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczMorqZKc0s2zFY837jrwGXXRqtB_6y-vCxQCVfk54NV65BFfJuuUSnviSxX1sqZ_rdqp2QT1aycDgF7m6owxnaRtCmRE97Qt0_WPAqkjLJSV8LDg98XJiSwCr40EmuzWVG3TWAnNGd6FY60xI8YdFr7jQ=w1379-h919-s-no-gm?authuser=0",
+        caption: "Dans chacun de ces deux édifices, les fouilles archéologiques ont dégagé avec une netteté spectaculaire les foyers extérieurs (praefurnia) ainsi que les alignements de pilettes en briques du système d'hypocauste permettant à l'air chaud de circuler sous les dalles suspendues."
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczN3E-P6_C6dCWu-quOkFBmD25egjI9kqyVSNXW-gDe-ls_nxb13OK27xvNGmx2e2-vOGypn56UV2tJod0L3OO-YGZD9PMv4_J2nVqw4bb6e572PljkDupkBI76wKEUmw3rpe_687EEe9jYwQPvP2Gao9g=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "À la limite méridionale de l'antique cité gallo-romaine de *Noviodunum*, chef-lieu du peuple gaulois des Diablintes sur l'actuelle commune de Jublains dans la Mayenne, la forteresse romaine constitue le monument militaire et logistique le mieux conservé de tout l'ouest de la Gaule. L'histoire de ce site exceptionnel s'articule en plusieurs phases de construction monumentale entre la fin du IIe et la fin du IIIe siècle après Jésus-Christ, à une époque où le pouvoir impérial renforçait le contrôle fiscal, l'approvisionnement militaire et la défense des provinces armoricaines face aux troubles intérieurs et aux incursions maritimes.\n\nAu cœur du dispositif s'élève un vaste bâtiment central quadrangulaire à cour intérieure et quatre tours d'angle saillantes, bâti en petit appareil de granite soigneusement assisé et entouré dans un second temps d'une levée de terre palissadée puis d'une puissante enceinte extérieure en pierre flanquée de tours semi-circulaires. Loin d'être un simple camp de garnison ordinaire, cet édifice hautement sécurisé servait vraisemblablement d'entrepôt impérial (horreum) destiné à recueillir et stocker les impôts en nature — blé, métaux ou numéraire — perçus sur le territoire des Diablintes avant leur acheminement vers les armées du Rhin ou de Bretagne.\n\nDans l'espace compris entre le bâtiment central et la courtine extérieure subsistent les vestiges remarquablement lisibles des grands thermes du sud-ouest et des petits thermes du nord-est, dont les bassins dallés, les foyers extérieurs et les pilettes d'hypocauste en terre cuite permettent de comprendre concrètement le fonctionnement quotidien des installations balnéaires destinées aux officiers et au personnel de cette place forte impériale.",
+    visiter: "Parcourir les vestiges monumentaux de la forteresse romaine de Jublains pour observer son bâtiment central fortifié, sa double enceinte flanquée de tours ainsi que les pilettes d'hypocauste des grands et petits thermes.",
+    link: ""
+  },
+  {
+    id: "jublains_musee_archeologique_departemental",
+    name: "Jublains - Le Musée Archéologique Départemental de Jublains (Collections des Diablintes)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Mayenne (53)",
+    subdiv: "Jublains",
+    altitude: 149,
+    transport: "a_pied",
+    era_group: "antiquite",
+    era_label: "Collections Archéologiques de la Mayenne (De la Préhistoire au Haut Moyen Âge), Trésors Monétaires, Fresques & Mosaïques Romaines",
+    century: "IIe siècle",
+    category: "musee",
+    counts: { musee: 1 },
+    lat: 48.25461,
+    lng: -0.49751,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczPHKU4DIQRdqxLwekAN0ItQ_Lo7HaEUMsWS26OPs0XcNeLbJ6KIccIklOpWhx4jdStthJAyysCS0B6v-wFrrzQD7pv7otvL4KbLV-mwBQIna9bQY3mWZCR7MCNvn_XhAalKCIXew7CRsKUm6rPIl-iMBw=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPl5hMgL4IevuZFcnfy4kZVrgTbNf9PqSwZBPhgD-WaA6z2Z_l_vDrPlg6MqpiOYQOrm8mKMiqWu0ePE5yskFZK_iLIbSANPNGT2_0b-T8QgE4TLuvpyZgRGanqdMM36VwJqaow47kGvNG4Bx6pq1P5xw=w1379-h919-s-no-gm?authuser=0",
+        caption: "Cette vitrine du Musée archéologique départemental de Jublains présente un ensemble exceptionnel d’objets en alliage cuivreux rattachables à l’âge du Bronze, période s’étendant approximativement de 2200 à 800 avant notre ère. Ces artefacts, principalement des haches à talon et des parures annulaires, témoignent de la maîtrise de la métallurgie et de la complexité des structures sociales de l’époque. La patine verte caractéristique qui recouvre ces pièces est le résultat de l’oxydation naturelle du bronze au fil des millénaires dans le sol, soulignant l’ancienneté de ce dépôt archéologique."
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczN8PedE02fsKLM-bw30Xpnb1AnZxcwqG0xNMc5SvCJkTf4LQiQB4uD5YPtVZEilmC_AxmS_x-M3aFldeKCHe7HNpwCfHrn5Bft9DgK_5o6SS80FVklTyOB7Wk6SV3ygvD_k-yW7IbJ3593Yij_KxtFNog=w1379-h919-s-no-gm?authuser=0",
+        caption: "Ce dépôt se compose d'un vase en terre cuite commune, à la panse globulaire, qui servait de contenant pour des milliers de monnaies de bronze ou de billon (alliage de cuivre et d'argent). La découverte de tels ensembles est souvent liée à des périodes d'instabilité politique ou économique, où les propriétaires préféraient enfouir leurs économies pour les protéger, sans jamais avoir pu revenir les chercher."
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPJ-EC3u5e_19Q39En0iQ0Zzn7RfpeG7K37IuyBp-giSy3IpgApysVlK-49_NO0uDg1Bknyi99HpHr3WmYdOryfn0RRCy6mHGS0b6h80Men-z6ltdcFZ7LseBy1brvsi3jB3YQ_wTxp_KxvSB4uTvzgEA=w1030-h919-s-no-gm?authuser=0",
+        caption: "Cette mosaïque est un exemple remarquable de l'iconographie aquatique très prisée durant le 2ème siècle après J.-C. (IIe siècle). Elle représente un hippocampe, une créature mythologique hybride possédant une tête et un poitrail de cheval, mais se terminant par une longue queue de poisson serpentiforme. Ce fragment appartenait vraisemblablement au pavement d'un établissement thermal ou d'une pièce d'apparat d'une grande demeure (domus), le thème de l'eau étant quasi systématique dans les espaces dédiés au bain ou à la réception."
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOnAcBQZOp0W3lbQXSTdouzlN9W7Ir_WePSF7tJxCsiWiMKzzEezW3-i3js1bi4AbNnZNWs_5xFsKAkrAysTdMtvYHwJ1SDuBv6MCRpurk1LsDSvsD9qEaEdc02XhAwQ_fZhtSjxm9YEpHCLATStyNRVA=w613-h919-s-no-gm?authuser=0",
+        caption: "Taillée dans un bloc massif de granite, cette borne millière servait à la fois de repère de distance et d'outil de propagande impériale le long des voies romaines qui convergeaient vers Noviodunum, le chef-lieu de la cité des Diablintes. Elle date du 3ème siècle après J.-C. (IIIe siècle)."
+      },
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOykKkaUWxzQZiRcOcBZx6UY6TJkK2hL6Jg9l9UcLbBG8C3ZUDPrzLM-AzoZopw9ukoKr2iqoc6Uka8a5fmKhi0w1K3e63H5CPQ2PzGigFyfA5fLfgnos05LkhIrAcYJamWNqL22bMHEFT_r3jmlcdLvA=w1379-h919-s-no-gm?authuser=0",
+        caption: "Cette fresque murale est un témoignage raffiné de l'art de la peinture à fresque en Gaule romaine durant le 2ème siècle après J.-C. (IIe siècle). Elle représente un oiseau, probablement un faisan ou une perdrix, traité avec un naturalisme remarquable. L'animal est figuré de profil, marchant sur une bande de sol verdâtre, se détachant avec éclat sur un fond sombre, presque noir, qui était très prisé dans la décoration intérieure romaine pour faire ressortir les couleurs vives."
+      }
+    ],
+    description: "À l'entrée immédiate de l'enceinte de la forteresse romaine de Jublains dans la Mayenne, le Musée archéologique départemental occupe un bâtiment contemporain sobre et lumineux conçu pour dialoguer directement avec les vestiges monumentaux de l'antique *Noviodunum*. Cet établissement de référence rassemble et met en valeur le fruit de près de deux siècles de recherches et de fouilles archéologiques conduites sur le chef-lieu de la cité des Diablintes et à travers l'ensemble du département de la Mayenne, depuis les premières occupations préhistoriques et les dépôts métalliques de l'âge du Bronze jusqu'au haut Moyen Âge.\n\nLe parcours muséographique éclaire avec clarté la naissance, l'organisation urbaine et le rayonnement religieux de la cité gallo-romaine grâce à des maquettes de restitution, des inscriptions lapidaires, d'imposantes bornes milliaires en granite et d'importants trésors monétaires enfouis lors des crises du IIIe siècle. Parmi les pièces maîtresses présentées dans les vitrines figurent d'exceptionnels décors intérieurs issus des demeures patriciennes et des édifices publics locaux, tels que la mosaïque à l'hippocampe du IIe siècle ou les raffinées peintures murales à fond noir figurant des oiseaux et des motifs végétaux.\n\nPar cette présentation vivante et rigoureuse, le musée offre la clé de compréhension indispensable pour relier entre eux la forteresse, les thermes, le théâtre et le grand sanctuaire extra-urbain de la Fortune dispersés dans le paysage actuel du village.",
+    visiter: "Visiter le Musée archéologique départemental à l'entrée de la forteresse de Jublains pour découvrir les dépôts de l'âge du Bronze, les bornes milliaires, les trésors monétaires, la mosaïque à l'hippocampe et les fresques gallo-romaines de Noviodunum.",
+    link: ""
+  },
+  {
+    id: "jublains_vestiges_temple_de_la_fortune",
+    name: "Jublains - Le Sanctuaire Gallo-Romain dit « Temple de la Fortune »",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Mayenne (53)",
+    subdiv: "Jublains",
+    altitude: 151,
+    transport: "a_pied",
+    era_group: "antiquite",
+    era_label: "Grand Sanctuaire Civique Gallo-Romain (Ier-IIe Siècles), Podium Monumental & Péribole à Galeries de la Cité des Diablintes",
+    century: "IIe siècle",
+    category: "archeologie",
+    counts: {},
+    lat: 48.26068,
+    lng: -0.49879,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczMzey9NKREh6NqjT_igeb0ZvhYO11ERbHpll4nD_Xq8MHPaHevJKAKCNvuqJXhUWHTNH-JALbHFQ1d7vF_7RxaBN6_kL8jOViFOCCwReidw8A8brZDeteatzJpoSS134Opro0bAyIAgCndPp-0IM52OiQ=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczPB2QtzRac1etnR9v2vNUUaj6i-LgoAXjxjP19hqIF08gSbEG3FXltCubCxLpGBUJNarPfL8a4BMMvHX5Ie36KjfWSvH6AlS_P8fmzpmNrSYkXq0AhQ5KWUJWqh1Oira8BnxGezTIAETbyluBmTggkitQ=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "À la lisière septentrionale de l'antique agglomération de *Noviodunum*, dans un cadre champêtre paisible au nord du bourg actuel de Jublains dans la Mayenne, s'élèvent les vestiges imposants du grand sanctuaire gallo-romain traditionnellement désigné sous le nom de « Temple de la Fortune ». Implanté sur un point haut dominant les vallons environnants afin d'être visible de loin par les voyageurs et les pèlerins, ce vaste complexe religieux constituait le principal lieu de culte civique du peuple des Diablintes.\n\nLes fouilles archéologiques ont mis en évidence une superposition d'aménagements témoignant de la continuité sacrée du site : un premier sanctuaire gaulois en bois et terre de la fin de l'âge du Fer fut remplacé au Ier siècle après Jésus-Christ par un grand temple en pierre de plan centré (fanum) entouré d'une galerie péristyle, avant d'être reconstruit au début du IIe siècle sous une forme encore plus monumentale à l'époque flavienne ou antonine. Le temple proprement dit se dressait alors sur un haut podium carré en grand appareil de granite précédé d'un escalier axial et entouré d'une vaste cour sacrée (péribole) bordée de portiques à colonnades.\n\nCe sanctuaire périurbain, consacré à une divinité tutélaire de la cité assimilée à la Fortune ou à une déesse-mère celtique, jouait un rôle central dans les grandes fêtes religieuses et civiques réunissant l'ensemble de la population diablinte autour de ses magistrats.",
+    visiter: "Rejoindre l'extrémité nord du bourg de Jublains pour parcourir l'esplanade archéologique du Temple de la Fortune et observer les soubassements en granite de son haut podium et de son péribole gallo-romain.",
+    link: ""
+  },
+  {
+    id: "jublains_stele_gauloise",
+    name: "Jublains - La Stèle Funéraire Gauloise en Granite (Second Âge du Fer)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Mayenne (53)",
+    subdiv: "Jublains",
+    altitude: 155,
+    transport: "a_pied",
+    era_group: "antiquite",
+    era_label: "Monolithe Funéraire Celte en Granite Taillé (IVe-IIIe Siècles av. J.-C.), Mémoire des Diablintes & Réemploi Médiéval",
+    century: "IIIe siècle av. J.-C.",
+    category: "archeologie",
+    counts: {},
+    lat: 48.25586,
+    lng: -0.49514,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczONtQR0PqQIrmRI9A50D2AXniL_VXsLNijVIBMk_bSJtMjJZME9HzXBQEr57Q1kJ6dgdmsxz6wGHyhcL54Czsr7Wadjl1qK6tD18Ts3wV7XqrVpCqIsKTJSjRpd8OyCQa_8HwuvWeHv0ydmhRLSXJXr9w=w613-h919-s-no-gm?authuser=0",
+    gallery: [],
+    description: "Cette stèle en granite, située à l'extérieur près du Musée archéologique de Jublains, est un monument funéraire remarquable datant du 4ème ou 3ème siècle avant notre ère. Ce monolithe appartient à la culture du Second âge du Fer, correspondant à la véritable civilisation gauloise. Sa forme oblongue et sa taille soignée en font un exemple typique des stèles monumentales de l'Ouest de la Gaule, destinées à signaler une tombe ou l'emplacement d'un cimetière.\n\nSur le plan archéologique, ces pierres sont révélatrices des pratiques funéraires des peuples celtes de la région. On dénombre environ une vingtaine de stèles de ce type dans le nord du département de la Mayenne. Leur fréquence augmente significativement à mesure que l'on progresse vers l'ouest et la Bretagne, marquant une spécificité culturelle forte des populations armoricaines. Ces monuments étaient initialement érigés au-dessus de sépultures à incinération ou à inhumation pour honorer la mémoire des défunts de haut rang.\n\nL'histoire de cette stèle particulière est également liée à l'évolution religieuse du territoire. Découverte en 1878 contre un mur de l'église, elle illustre le phénomène de christianisation des monuments païens au Moyen Âge. À cette époque, de nombreuses stèles gauloises ont été déplacées et réutilisées près des édifices chrétiens, soit pour sanctifier d'anciens lieux de culte, soit simplement par opportunisme architectural, les considérant comme des blocs de pierre de construction déjà taillés.\n\nAujourd'hui, ce monument dépouillé de toute inscription — les Gaulois privilégiant la tradition orale — contraste avec les bornes milliaires romaines bavardes. Il reste l'un des rares témoins visibles de la cité des Diablintes avant l'arrivée des Romains et la fondation de Noviodunum. Sa sobriété et sa masse imposante rappellent la pérennité des traditions locales qui ont perduré bien après l'intégration de la région dans l'Empire romain.",
+    visiter: "Observer aux abords de l'église Saint-Gervais-et-Saint-Protais au centre de Jublains ce monolithe funéraire gaulois en granite taillé des IVe-IIIe siècles av. J.-C., témoin rare de la civilisation celte des Diablintes.",
+    link: ""
+  },
+  {
+    id: "jublains_eglise_saint_gervais_et_saint_protais",
+    name: "Jublains - L'Église Saint-Gervais-et-Saint-Protais (Édifiée sur les Grands Thermes Publics)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Mayenne (53)",
+    subdiv: "Jublains",
+    altitude: 155,
+    transport: "a_pied",
+    era_group: "moyen_age",
+    era_label: "Sanctuaire Paroissial Médiéval & Moderne Superposé aux Thermes Publics Gallos-Romains de Noviodunum",
+    century: "XIIe siècle",
+    category: "religieux",
+    counts: {},
+    lat: 48.25598,
+    lng: -0.49505,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczP4fa0X_K89MfiWrGrN_7KQ552TWZpDdm3hSp7xBZm-vazswCJMQV2bDMbuh_rawxgBk5NHcWDVTsw4uYwJ8YSjCA1Axq7Yk5_hWiDvqd0U2q6vc170evPDUCbtzc64rY3iH2RyUqN7ZWmlBPrJimxeyw=w613-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczOQX2mYmG0HDf0jjn_uE8galyAJR9sUDURJBPZA7UQop_gqMWzVqtJOkLxbNcmRThJvZlV3pgqGvBkh22WrYJhOdTYG0Bg6GhPj84CGZAla32XYA0KYMx53uma3m1rzhoPhG3JbacTOsyaOBgvB8VBuYg=w613-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "Au centre même du bourg actuel de Jublains dans la Mayenne, l'église paroissiale Saint-Gervais-et-Saint-Protais offre l'un des exemples les plus saisissants de continuité monumentale et d'occupation urbaine entre l'Antiquité gallo-romaine et le Moyen Âge chrétien. Les premiers bâtisseurs chrétiens implantèrent en effet cet édifice cultuel directement au-dessus des puissantes maçonneries des grands thermes publics de la cité romaine de *Noviodunum*, réemployant dans ses murs et ses fondations les moellons de granite, les briques romaines et les blocs architecturaux extraits des ruines monumentales voisines.\n\nCet enracinement stratigraphique remarquable se manifeste concrètement par la présence, tout contre l'édifice et jusque sous son chœur et son presbytère, des salles balnéaires chauffées par hypocauste de l'époque impériale. À travers ses élévations romanes et ses remaniements successifs, son clocher et ses baies ouvertes sur la place du village, l'église Saint-Gervais-et-Saint-Protais incarne la permanence historique du cœur civique de Jublains à travers deux millénaires.",
+    visiter: "Contempler au cœur du village de Jublains l'église Saint-Gervais-et-Saint-Protais, édifiée directement sur les vestiges des thermes publics romains de Noviodunum dont les salles affleurent tout autour de son chevet.",
+    link: ""
+  },
+  {
+    id: "jublains_thermes_romains_publics",
+    name: "Jublains - Les Grands Thermes Publics Gallos-Romains de Noviodunum",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Mayenne (53)",
+    subdiv: "Jublains",
+    altitude: 155,
+    transport: "a_pied",
+    era_group: "antiquite",
+    era_label: "Complexe Thermal Monumental du Ier-IIe Siècle au Cœur de la Ville Antique, Salles sur Hypocauste & Vestiges sous l'Église",
+    century: "IIe siècle",
+    category: "archeologie",
+    counts: {},
+    lat: 48.25608,
+    lng: -0.49492,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczPMRe5-I_YzNkHeAdv5DP95TdwMav9uSFMD_l7M8sEHpW3jb5695YzbmSgrt9JedFoKdPsMwLQcVZC5DJ6cxQM74pVYOHH2g2XCGsq5nMz4nJriEliZq_enoyF8TCaiFOZI4EM9_wUcOEnqHDJcjw8AUw=w1379-h919-s-no-gm?authuser=0",
+    gallery: [
+      {
+        url: "https://lh3.googleusercontent.com/pw/AP1GczO25bR081NUd-CspLVu1sHO8UNlaBQolMDTVEBNLKnSnGEgt2PEhlVLBLzrexTugSAtk0SzsNAImfg1uOyB8oAHXhp0-NUBVzlX4AUFP7Xbj86Rps98wplT0ebsZ5QloRaVhmOD4Dyhm9uVinyY_LI0rg=w1379-h919-s-no-gm?authuser=0",
+        caption: ""
+      }
+    ],
+    description: "Immédiatement accolés au flanc et au chevet de l'église Saint-Gervais-et-Saint-Protais, au centre géographique de l'ancienne capitale des Diablintes à Jublains dans la Mayenne, les thermes publics gallo-romains témoignent de l'adoption rapide des modes de vie et de l'urbanisme impérial romain en Gaule occidentale. Érigé dès la fin du Ier siècle après Jésus-Christ et agrandi au cours du IIe siècle en même temps que le forum voisin, ce vaste établissement balnéaire civique était alimenté en eau courante par un aqueduc captant les sources situées au nord de la ville.\n\nLes vestiges dégagés à ciel ouvert et protégés sous abri laissent lire avec une grande précision l'ordonnance des murs en petit appareil régulier de granite ponctué d'arases de briques rouges caractéristiques de l'architecture gallo-romaine. On y reconnaît les différentes salles du parcours thermal traditionnel — vestiaires, salle froide (frigidarium), salle tiède (tepidarium) et salle chaude (caldarium) dotée d'un système de chauffage par le sol sur pilettes d'hypocauste — qui faisaient de ce monument un foyer majeur de sociabilité quotidienne pour les citoyens de *Noviodunum*.",
+    visiter: "Observer autour de l'église Saint-Gervais-et-Saint-Protais au centre de Jublains les maçonneries en pierre et arases de briques des grands thermes publics gallo-romains de Noviodunum.",
+    link: ""
+  },
+  {
+    id: "jublains_theatre_gallo_romain",
+    name: "Jublains - Le Théâtre Gallo-Romain de Noviodunum (Édifice de Spectacles)",
+    country: "France",
+    continent: "Europe",
+    flag: "🇫🇷",
+    region_admin: "Pays de la Loire",
+    department: "Mayenne (53)",
+    subdiv: "Jublains",
+    altitude: 143,
+    transport: "a_pied",
+    era_group: "antiquite",
+    era_label: "Grand Théâtre Gallo-Romain du Ier-IIe Siècle (Diamètre de 80 m), Cavea Adossée au Coteau & Panorama sur la Campagne Mayennaise",
+    century: "IIe siècle",
+    category: "archeologie",
+    counts: {},
+    lat: 48.25463,
+    lng: -0.49412,
+    image: "https://lh3.googleusercontent.com/pw/AP1GczM4Tl_kd_EO0U61Sj8wQSAEgXmdFdWYfz_Cu5hzhhvPilKHgZD7JH_ba4l2pflUAQqHuO_pxkxCjLuivkLxbLATNHZIgyPjrO6gxiN4qeGrBMZFm8Tflb1uOly9Fczgo5GG6YQt4_ToCOMORTYjcCwZ3Q=w1379-h919-s-no-gm?authuser=0",
+    gallery: [],
+    description: "À l'extrémité sud-est du plateau occupé par l'antique *Noviodunum*, en contrebas du bourg de Jublains dans la Mayenne, le théâtre gallo-romain s'inscrit avec une harmonie remarquable dans la pente naturelle du vallon. Les architectes romains mirent à profit la déclivité du coteau pour adosser directement les gradins semi-circulaires (cavea) d'un diamètre d'environ quatre-vingts mètres, réduisant ainsi l'ampleur des substructions maçonnées nécessaires pour accueillir plusieurs milliers de spectateurs venus de toute la cité des Diablintes.\n\nÉdifié au cours du Ier siècle après Jésus-Christ puis monumentalement rebâti en pierre au IIe siècle, l'édifice associe des murs rayonnants en petit appareil de granite, une vaste aire centrale plane (orchestra) et un bâtiment de scène rectangulaire tourné vers le sud-est, d'où le regard embrasse aujourd'hui un paysage apaisant de prairies bocagères et de collines boisées. Ce monument de spectacles complétait avec le forum, les thermes et les sanctuaires la parure monumentale d'une véritable capitale de cité romaine en Armorique.",
+    visiter: "Descendre vers le vallon sud-est du bourg de Jublains pour parcourir l'hémicycle verdoyant du théâtre gallo-romain, observer ses murs en granite et contempler la vue ouverte sur le bocage mayennais.",
+    link: ""
+  },
+   {
     id: "evron_basilique_notre_dame_de_l_epine",
     name: "Évron - La Basilique Notre-Dame-de-l'Épine (Ancienne Abbatiale Bénédictine)",
     country: "France",
